@@ -1,0 +1,361 @@
+/* ═══════════════════════════════════════════════════
+   PREMIUM UI — gabrielmota.dev
+   ═══════════════════════════════════════════════════ */
+
+/* ─── 1. Scroll Progress Bar ─── */
+#scrollProgressBar {
+  position: fixed;
+  top: 0; left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, #702FFF 0%, #505CFD 45%, #00CFFF 100%);
+  z-index: 99999;
+  border-radius: 0 3px 3px 0;
+  pointer-events: none;
+  will-change: width;
+}
+
+/* ─── 2. Desktop Navigation ─── */
+.premium-nav {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-right: 16px;
+}
+
+.premium-nav-link {
+  position: relative;
+  padding: 8px 14px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #000248;
+  text-decoration: none !important;
+  letter-spacing: 0.015em;
+  transition: color 0.25s ease;
+  white-space: nowrap;
+}
+
+.premium-nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 3px; left: 14px; right: 14px;
+  height: 2px;
+  background: linear-gradient(90deg, #702FFF, #505CFD);
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.premium-nav-link:hover,
+.premium-nav-link.is-active {
+  color: #702FFF;
+  text-decoration: none !important;
+}
+
+.premium-nav-link:hover::after,
+.premium-nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+.premium-nav-cta {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 22px;
+  margin-left: 8px;
+  background: linear-gradient(135deg, #702FFF 0%, #505CFD 100%);
+  color: #fff !important;
+  border-radius: 100px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-decoration: none !important;
+  letter-spacing: 0.01em;
+  transition: opacity 0.2s, transform 0.22s cubic-bezier(0.22,1,0.36,1), box-shadow 0.25s;
+  box-shadow: 0 4px 18px rgba(112,47,255,0.42);
+  white-space: nowrap;
+}
+
+.haeder-default.sticky .premium-nav-cta {
+  background: linear-gradient(135deg, #702FFF 0%, #505CFD 100%);
+}
+
+.premium-nav-cta:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(112,47,255,0.52);
+  color: #fff !important;
+  text-decoration: none !important;
+}
+
+/* Glassmorphism sticky header */
+.haeder-default.sticky {
+  background: rgba(255,255,255,0.94) !important;
+  backdrop-filter: blur(24px) saturate(1.6) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(1.6) !important;
+  box-shadow: 0 2px 40px rgba(0,2,72,0.07), 0 1px 0 rgba(112,47,255,0.09) !important;
+}
+
+/* ─── 3. Service Card Upgrades ─── */
+.service-number {
+  position: absolute;
+  top: 18px;
+  right: 28px;
+  font-size: 3.75rem;
+  font-weight: 900;
+  color: rgba(112,47,255,0.055);
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+  letter-spacing: -0.04em;
+  transition: color 0.45s ease;
+  z-index: 0;
+}
+
+.axil-service:hover .service-number,
+.axil-service.active .service-number {
+  color: rgba(112,47,255,0.11);
+}
+
+/* Gradient accent line at top of card */
+.card-accent-line {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #702FFF, #505CFD 60%, #00CFFF);
+  border-radius: 0 0 3px 3px;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 4;
+  pointer-events: none;
+}
+
+.axil-service:hover .card-accent-line,
+.axil-service.active .card-accent-line {
+  transform: scaleX(1);
+}
+
+/* Service feature tags */
+.service-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 14px;
+  margin-bottom: 4px;
+}
+
+.svc-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.7rem;
+  padding: 4px 11px;
+  border-radius: 100px;
+  background: rgba(112,47,255,0.07);
+  color: #702FFF;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+  border: 1px solid rgba(112,47,255,0.12);
+  transition: background 0.25s, border-color 0.25s;
+  line-height: 1;
+}
+
+.axil-service:hover .svc-tag,
+.axil-service.active .svc-tag {
+  background: rgba(112,47,255,0.13);
+  border-color: rgba(112,47,255,0.24);
+}
+
+/* ─── 4. Portfolio Carousel Header ─── */
+.pf-carousel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px 24px;
+}
+
+@media (min-width: 992px) {
+  .pf-carousel-header {
+    padding: 0 64px 28px;
+  }
+}
+
+.pf-counter-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.pf-counter-current {
+  font-size: 2.6rem;
+  font-weight: 900;
+  color: #fff;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  display: inline-block;
+  min-width: 3.2rem;
+  transition: opacity 0.25s;
+}
+
+.pf-counter-sep {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.3);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.pf-counter-total {
+  font-size: 0.82rem;
+  color: rgba(255,255,255,0.4);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.pf-progress-track {
+  flex: 1;
+  max-width: 200px;
+  height: 2px;
+  background: rgba(255,255,255,0.12);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-left: 20px;
+}
+
+.pf-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #702FFF, #00CFFF);
+  border-radius: 2px;
+  transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  width: 14.29%;
+}
+
+/* ─── 5. Premium Stats Grid (replaces followers list) ─── */
+.premium-stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 44px;
+  padding-top: 36px;
+  border-top: 1px solid rgba(112,47,255,0.08);
+}
+
+@media (max-width: 575px) {
+  .premium-stats-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+.premium-stat-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 26px 18px 22px;
+  text-align: center;
+  border: 1px solid rgba(112,47,255,0.08);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.35s cubic-bezier(0.22,1,0.36,1), box-shadow 0.35s, border-color 0.3s;
+  cursor: default;
+}
+
+.premium-stat-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(140deg, rgba(112,47,255,0.04) 0%, transparent 55%);
+  pointer-events: none;
+}
+
+.premium-stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 44px rgba(112,47,255,0.1);
+  border-color: rgba(112,47,255,0.16);
+}
+
+.stat-icon-wrap {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 14px;
+  font-size: 1.3rem;
+  color: #702FFF;
+  background: linear-gradient(135deg, rgba(112,47,255,0.1), rgba(80,92,253,0.07));
+  transition: transform 0.3s cubic-bezier(0.22,1,0.36,1), background 0.3s;
+}
+
+.premium-stat-card:hover .stat-icon-wrap {
+  transform: scale(1.1) rotate(4deg);
+  background: linear-gradient(135deg, rgba(112,47,255,0.18), rgba(80,92,253,0.13));
+}
+
+.stat-value {
+  font-size: 2.1rem;
+  font-weight: 900;
+  color: #000248;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  display: block;
+}
+
+.stat-label {
+  font-size: 0.78rem;
+  color: #757589;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  margin-top: 6px;
+  display: block;
+}
+
+/* ─── 6. Benefits List – Icon Upgrade ─── */
+.list-benefits li .title-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.list-benefits li .title-item .benefit-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, #702FFF, #505CFD);
+  border-radius: 50%;
+  color: #fff;
+  font-size: 0.88rem;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(112,47,255,0.3);
+  transition: transform 0.3s cubic-bezier(0.22,1,0.36,1), box-shadow 0.3s;
+}
+
+.list-benefits li:hover .benefit-icon {
+  transform: scale(1.1);
+  box-shadow: 0 6px 18px rgba(112,47,255,0.4);
+}
+
+/* ─── 9. Smooth scrolling anchor offset (account for sticky header) ─── */
+[id] {
+  scroll-margin-top: 90px;
+}
+
+/* ─── 7. Smooth section scroll for nav links ─── */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ─── 8. Slide counter flash on change ─── */
+@keyframes counterPop {
+  0%   { transform: scale(0.75); opacity: 0.5; }
+  60%  { transform: scale(1.08); }
+  100% { transform: scale(1);    opacity: 1;   }
+}
+
+.pf-counter-current.pop {
+  animation: counterPop 0.4s cubic-bezier(0.22,1,0.36,1) forwards;
+}
