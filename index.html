@@ -1,2025 +1,1087 @@
 ﻿<!doctype html>
-<html class="no-js" lang="pt-br">
+<html lang="pt-br">
 
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="x-ua-compatible" content="ie=edge">
-  <title>Gabriel Mota - Criação de Sites, Landing Pages e Sistemas</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <!-- Favicon -->
+  <title>Gabriel Mota — Criação de Sites, Landing Pages e Sistemas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0a">
+
   <link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.ico">
 
   <!-- SEO -->
   <meta name="description"
-    content="Desenvolvedor web em Pindamonhangaba, com +15 anos de experiência. Crio sites, landing pages e sistemas seguros e performáticos.">
-  <meta name="rating" content="General">
-  <meta name="language" content="pt-br">
-  <meta name="target_country" content="br">
-  <meta name="country" content="Brazil">
-  <meta name="robots" content="index, follow">
-  <meta name="googlebot" content="index, follow">
-  <meta name="audience" content="all">
-  <meta name="resource-type" content="document">
-  <meta name="classification" content="Internet">
-  <meta name="distribution" content="Global">
-  <meta name="dc.title" content="www.gabrielmota.dev">
-  <meta name="copyright" content="Gabriel Mota">
-  <meta name="doc-class" content="Completed">
+    content="Desenvolvedor web full stack. Crio sites, landing pages, e-commerces e sistemas sob medida — rápidos, seguros e otimizados para o Google.">
   <meta name="author" content="Gabriel Mota">
-  <meta property="og:title" content="Gabriel Mota - Criação de Sites, Landing Pages e Sistemas">
-  <meta property="og:description"
-    content="Desenvolvedor web em Pindamonhangaba, com +15 anos de experiência. Crio sites, landing pages e sistemas seguros e performáticos.">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="pt-br">
+  <link rel="canonical" href="https://www.gabrielmota.dev/">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Gabriel Mota — Criação de Sites, Landing Pages e Sistemas">
+  <meta property="og:description"
+    content="Desenvolvedor web full stack. Crio sites, landing pages, e-commerces e sistemas sob medida — rápidos, seguros e otimizados para o Google.">
   <meta property="og:url" content="https://www.gabrielmota.dev">
+  <meta property="og:site_name" content="Gabriel Mota">
   <meta property="og:email" content="fala@gabrielmota.dev">
-  <meta property="og:phone_number" content="+55 12 992336903">
-  <meta property="og:image" content="https://gabrielmota.dev/assets/images/favicon.png">
-  <meta property="og:site_name" content="Gabriel Mota - Criação de Sites, Landing Pages e Sistemas">
+  <meta property="og:image" content="https://gabrielmota.dev/assets/images/slider/gabriel1.png">
+  <meta name="twitter:card" content="summary_large_image">
 
-  <!-- Schema JSON-LD -->
   <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Gabriel Mota - Criação de Sites, Landing Pages e Sistemas",
-        "url": "https://www.wesleysouza.dev",
-        "sameAs": [
-          "https://www.linkedin.com/in/wesley-souza-dev",
-          "https://www.linkedin.com/in/wesley-souza-dev"
-        ],
-        "jobTitle": "Desenvolvedor Web FullStack",
-        "description": "Mais de 15 anos criando sites, blogs, e-commerces e sistemas responsivos e seguros para empresas e profissionais. Expertise em Wordpress, Laravel, Vue.js e React.js."
-      }
-    </script>
-  <!-- END SEO -->
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Gabriel Mota",
+      "url": "https://www.gabrielmota.dev",
+      "jobTitle": "Desenvolvedor Web Full Stack",
+      "worksFor": { "@type": "Organization", "name": "SoftTech Inovations" },
+      "address": { "@type": "PostalAddress", "addressLocality": "Taboão da Serra", "addressRegion": "SP", "addressCountry": "BR" },
+      "sameAs": [
+        "https://www.instagram.com/devgabriux/",
+        "https://www.linkedin.com/in/gabriel-mota-5a0a80353/",
+        "https://www.youtube.com/@devgabriux",
+        "https://github.com/gpm0x"
+      ],
+      "description": "Mais de 5 anos criando sites, landing pages, e-commerces e sistemas responsivos e seguros para empresas e profissionais."
+    }
+  </script>
 
-  <script defer="" src="assets/js/gsap.min.js"></script>
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://api.fontshare.com/v2/css?f%5B%5D=satoshi@300,400,500,700,900&f%5B%5D=erode@400&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;500;600&display=swap">
 
-  <!-- ========== Global site tag (gtag.js) - Google Analytics ========== -->
-  <script async="" src="gtag/js?id=G-FS64MZC4NX"></script>
+  <link rel="stylesheet" href="assets/css/gm.css?v=3.1.3">
+
+  <!-- Trinco de animação: segura os elementos que vão ser revelados antes do JS
+       chegar. Se o script falhar ou demorar, o trinco abre sozinho em 2,5s e a
+       página aparece inteira. Legibilidade nunca fica refém de animação. -->
+  <script>
+    (function () {
+      var raiz = document.documentElement;
+      raiz.classList.add("anima");
+      setTimeout(function () {
+        if (!raiz.dataset.jsPronto) raiz.classList.remove("anima");
+      }, 2500);
+    })();
+  </script>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FS64MZC4NX"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag() {
-      dataLayer.push(arguments);
-    }
+    function gtag() { dataLayer.push(arguments); }
     gtag("js", new Date());
-
     gtag("config", "G-FS64MZC4NX");
   </script>
-  <!-- end Google Analytics -->
-
-  <!-- CSS
-	============================================ -->
-  <!-- Bootstrap CSS -->
-  <!-- preload -->
-  <link rel="preload" href="assets/css/vendor/bootstrap.min.css" as="style">
-  <link rel="preload" href="assets/css/css.css" as="style">
-  <link rel="preload" href="assets/css/style.css?ver=2.0.0" as="style">
-
-  <!-- normal -->
-  <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
-  <link rel="stylesheet" href="assets/css/css.css" media="print" onload="this.media = 'all'">
-  <link rel="stylesheet" href="assets/css/plugins/slick.css" media="print" onload="this.media = 'all'">
-  <link rel="stylesheet" href="assets/css/plugins/font-awesome.css" media="print" onload="this.media = 'all'">
-  <link rel="stylesheet" href="assets/css/plugins/icomoon.css" media="print" onload="this.media = 'all'">
-  <link rel="stylesheet" href="assets/css/plugins/plugins.css" media="print" onload="this.media = 'all'">
-  <link rel="stylesheet" href="assets/css/style-1.css">
-
-  <style>
-    /* ─── Intro Loader (Pagani-inspired) ─── */
-    body.is-loading {
-      overflow: hidden !important;
-    }
-
-    #page-loader {
-      position: fixed;
-      inset: 0;
-      z-index: 99999;
-      overflow: hidden;
-    }
-
-    .pl-panel {
-      position: absolute;
-      left: 0;
-      width: 100%;
-      height: 50%;
-      background: #0d0d0d;
-      will-change: transform;
-      z-index: 1;
-    }
-
-    .pl-panel--top {
-      top: 0;
-    }
-
-    .pl-panel--bottom {
-      bottom: 0;
-    }
-
-    .pl-content {
-      position: absolute;
-      inset: 0;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      z-index: 2;
-      pointer-events: none;
-    }
-
-    .pl-logo-wrap {
-      opacity: 0;
-      transform: scale(0.82);
-      margin-bottom: 30px;
-      will-change: opacity, transform;
-    }
-
-    .pl-logo-wrap svg {
-      width: 68px;
-      height: 68px;
-      display: block;
-      border-radius: 12px;
-    }
-
-    .pl-name {
-      font-family: 'DM Sans', Helvetica, sans-serif;
-      font-size: clamp(1rem, 3vw, 1.55rem);
-      font-weight: 200;
-      color: #ffffff;
-      letter-spacing: 0.3em;
-      text-transform: uppercase;
-      opacity: 0;
-      transform: translateY(14px);
-      margin: 0;
-      line-height: 1;
-      will-change: opacity, transform;
-    }
-
-    .pl-line {
-      width: 0;
-      height: 1px;
-      background: #702FFF;
-      margin: 20px 0;
-      box-shadow: 0 0 12px rgba(112, 47, 255, 0.55);
-      will-change: width;
-    }
-
-    .pl-subtitle {
-      font-family: 'DM Sans', Helvetica, sans-serif;
-      font-size: clamp(0.52rem, 1.5vw, 0.68rem);
-      font-weight: 300;
-      color: rgba(255, 255, 255, 0.35);
-      letter-spacing: 0.55em;
-      text-transform: uppercase;
-      opacity: 0;
-      transform: translateY(8px);
-      margin: 0;
-      will-change: opacity, transform;
-    }
-
-    .pl-counter {
-      position: absolute;
-      bottom: 40px;
-      right: 48px;
-      font-family: 'DM Sans', Helvetica, sans-serif;
-      font-size: 0.7rem;
-      font-weight: 300;
-      color: rgba(255, 255, 255, 0.2);
-      letter-spacing: 0.12em;
-      opacity: 0;
-      line-height: 1;
-      will-change: opacity;
-    }
-  </style>
 </head>
 
-<body class="is-loading">
+<body>
+  <a class="sr-only skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <!-- Intro Loader -->
-  <div id="page-loader" aria-hidden="true">
-    <div class="pl-panel pl-panel--top"></div>
-    <div class="pl-panel pl-panel--bottom"></div>
-    <div class="pl-content">
-      <div class="pl-logo-wrap" id="plLogoWrap">
-        <svg width="68" height="68" viewBox="0 0 404 404" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <rect width="404" height="404" rx="30" fill="#702FFF" />
-          <path
-            d="M346.517 197.376C351.397 187.083 345.452 174.925 334.332 172.456L298.558 164.512C290.69 162.765 282.632 166.542 278.941 173.707L228.718 271.186C223.399 281.509 229.267 294.073 240.597 296.62L279.952 305.469C288.047 307.289 296.322 303.257 299.876 295.76L346.517 197.376Z"
-            fill="url(#plt0)" />
-          <path
-            d="M246.33 197.376C251.209 187.083 245.264 174.925 234.144 172.456L198.37 164.512C190.502 162.765 182.445 166.542 178.753 173.707L128.53 271.186C123.212 281.509 129.08 294.073 140.41 296.62L179.765 305.469C187.859 307.289 196.134 303.257 199.688 295.76L246.33 197.376Z"
-            fill="url(#plt1)" />
-          <path
-            d="M157.017 118.582C152.692 106.962 161.314 94.6027 173.713 94.6504L211.681 94.7966C218.93 94.8245 225.433 99.2603 228.105 106L298.702 284.073C303.319 295.719 294.738 308.353 282.209 308.353H239.993C232.582 308.353 225.951 303.746 223.366 296.801L157.017 118.582Z"
-            fill="url(#plt2)" />
-          <path
-            d="M57.6661 118.582C53.3404 106.962 61.9629 94.6027 74.361 94.6504L112.33 94.7966C119.579 94.8245 126.082 99.2603 128.754 106L199.35 284.073C203.968 295.719 195.386 308.353 182.858 308.353H140.641C133.23 308.353 126.6 303.746 124.014 296.801L57.6661 118.582Z"
-            fill="url(#plt3)" />
-          <defs>
-            <linearGradient id="plt0" x1="324.997" y1="161.788" x2="251.864" y2="308.378"
-              gradientUnits="userSpaceOnUse">
-              <stop stop-color="white" />
-              <stop offset="1" stop-color="#B3B3B3" />
-            </linearGradient>
-            <linearGradient id="plt1" x1="224.81" y1="161.788" x2="151.677" y2="308.378" gradientUnits="userSpaceOnUse">
-              <stop stop-color="white" />
-              <stop offset="1" stop-color="#B3B3B3" />
-            </linearGradient>
-            <linearGradient id="plt2" x1="180.432" y1="82.0314" x2="273.248" y2="321.925"
-              gradientUnits="userSpaceOnUse">
-              <stop stop-color="#EEEEEE" />
-              <stop offset="1" stop-color="white" />
-            </linearGradient>
-            <linearGradient id="plt3" x1="81.08" y1="82.0314" x2="173.897" y2="321.925" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#EEEEEE" />
-              <stop offset="1" stop-color="white" />
-            </linearGradient>
-          </defs>
-        </svg>
-      </div>
-      <p class="pl-name" id="plName">Gabriel Mota</p>
-      <div class="pl-line" id="plLine"></div>
-      <p class="pl-subtitle" id="plSubtitle">Desenvolvedor Web</p>
+  <!-- Luminária: atmosfera fixa atrás de tudo, nunca sobre o texto -->
+  <div class="lampada" aria-hidden="true"></div>
+
+  <!-- Loader -->
+  <div id="loader" aria-hidden="true">
+    <p class="loader-name">Gabriel Mota</p>
+    <div class="loader-bar"><span></span></div>
+    <p class="loader-pct"><span data-pct>0</span>%</p>
+  </div>
+
+  <!-- ============ Header ============ -->
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Gabriel Mota — voltar ao início">
+      <span class="brand-mark" aria-hidden="true">GM</span>
+      <span class="brand-name">Gabriel Mota</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navegação principal">
+      <a href="#inicio">Home</a>
+      <a href="#trabalhos">Projetos</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <a class="nav-cta"
+      href="https://wa.me/5511966456376?text=Ol%C3%A1%2C%20Gabriel.%20Vi%20seu%20site%20e%20quero%20falar%20sobre%20um%20projeto."
+      target="_blank" rel="noopener">
+      <span>Vamos conversar</span>
+      <span aria-hidden="true">↗</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer">
+      <span></span>
+    </button>
+  </header>
+
+  <!-- ============ Menu mobile ============ -->
+  <div class="drawer" id="drawer">
+    <button class="drawer-close" type="button" aria-label="Fechar menu">✕</button>
+    <nav aria-label="Navegação mobile">
+      <a href="#trabalhos"><i>01</i> Projetos</a>
+      <a href="#servicos"><i>02</i> Serviços</a>
+      <a href="#sobre"><i>03</i> Sobre</a>
+      <a href="#contato"><i>04</i> Contato</a>
+    </nav>
+    <div class="drawer-foot">
+      <a href="https://wa.me/5511966456376" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.instagram.com/devgabriux/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://github.com/gpm0x" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/gabriel-mota-5a0a80353/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
-    <div class="pl-counter" id="plCounter"><span id="plCount">0</span>%</div>
   </div>
-  <!-- End Intro Loader -->
 
-  <!-- Custom cursor -->
-  <div class="cursor-ring" aria-hidden="true"></div>
-  <div class="cursor-dot" aria-hidden="true"></div>
+  <main id="conteudo">
 
-  <div class="main-content">
-    <!-- Start Header -->
-    <header class="ax-header haeder-default header-style-four light-logo-version header-transparent axil-header-sticky">
-      <div class="header-wrapper">
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-4 col-md-6 col-sm-6 col-8 header-left d-flex align-items-center">
-              <div class="logo logo-svg">
-                <a title="Gabriel Mota - Criação de Sites, Landing Pages e Sistemas"
-                  alt="Gabriel Mota - Criação de Sites, Landing Pages e Sistemas"
-                  class="d-flex align-items-center gap-2 gap-lg-3" style="max-width: 250px; max-height: 70px">
-                  <svg width="50" height="50" viewBox="0 0 404 404" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect width="404" height="404" rx="30" fill="#702FFF"></rect>
-                    <path
-                      d="M346.517 197.376C351.397 187.083 345.452 174.925 334.332 172.456L298.558 164.512C290.69 162.765 282.632 166.542 278.941 173.707L228.718 271.186C223.399 281.509 229.267 294.073 240.597 296.62L279.952 305.469C288.047 307.289 296.322 303.257 299.876 295.76L346.517 197.376Z"
-                      fill="url(#paint0_linear_133_373)"></path>
-                    <path
-                      d="M246.33 197.376C251.209 187.083 245.264 174.925 234.144 172.456L198.37 164.512C190.502 162.765 182.445 166.542 178.753 173.707L128.53 271.186C123.212 281.509 129.08 294.073 140.41 296.62L179.765 305.469C187.859 307.289 196.134 303.257 199.688 295.76L246.33 197.376Z"
-                      fill="url(#paint1_linear_133_373)"></path>
-                    <path
-                      d="M157.017 118.582C152.692 106.962 161.314 94.6027 173.713 94.6504L211.681 94.7966C218.93 94.8245 225.433 99.2603 228.105 106L298.702 284.073C303.319 295.719 294.738 308.353 282.209 308.353H239.993C232.582 308.353 225.951 303.746 223.366 296.801L157.017 118.582Z"
-                      fill="url(#paint2_linear_133_373)"></path>
-                    <path
-                      d="M57.6661 118.582C53.3404 106.962 61.9629 94.6027 74.361 94.6504L112.33 94.7966C119.579 94.8245 126.082 99.2603 128.754 106L199.35 284.073C203.968 295.719 195.386 308.353 182.858 308.353H140.641C133.23 308.353 126.6 303.746 124.014 296.801L57.6661 118.582Z"
-                      fill="url(#paint3_linear_133_373)"></path>
-                    <defs>
-                      <linearGradient id="paint0_linear_133_373" x1="324.997" y1="161.788" x2="251.864" y2="308.378"
-                        gradientUnits="userSpaceOnUse">
-                        <stop stop-color="white"></stop>
-                        <stop offset="1" stop-color="#B3B3B3"></stop>
-                      </linearGradient>
-                      <linearGradient id="paint1_linear_133_373" x1="224.81" y1="161.788" x2="151.677" y2="308.378"
-                        gradientUnits="userSpaceOnUse">
-                        <stop stop-color="white"></stop>
-                        <stop offset="1" stop-color="#B3B3B3"></stop>
-                      </linearGradient>
-                      <linearGradient id="paint2_linear_133_373" x1="180.432" y1="82.0314" x2="273.248" y2="321.925"
-                        gradientUnits="userSpaceOnUse">
-                        <stop stop-color="#EEEEEE"></stop>
-                        <stop offset="1" stop-color="white"></stop>
-                      </linearGradient>
-                      <linearGradient id="paint3_linear_133_373" x1="81.08" y1="82.0314" x2="173.897" y2="321.925"
-                        gradientUnits="userSpaceOnUse">
-                        <stop stop-color="#EEEEEE"></stop>
-                        <stop offset="1" stop-color="white"></stop>
-                      </linearGradient>
-                    </defs>
-                  </svg>
-                  <div class="text">
-                    <span>Gabriel Mota</span>
-                    <p>Desenvolvedor Web</p>
+    <!-- ============ Hero ============ -->
+    <section id="inicio" class="hero">
+      <picture class="hero-picture">
+        <img class="hero-image" src="assets/images/slider/gabriel1.png"
+          alt="Gabriel Mota, desenvolvedor web full stack." width="1240" height="1240" fetchpriority="high">
+      </picture>
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="shell hero-shell">
+        <div class="hero-topline">
+          <span class="availability"><i aria-hidden="true"></i> Disponível para novos projetos</span>
+          <span>Taboão da Serra · SP · Atendimento em todo o Brasil</span>
+        </div>
+
+        <div class="hero-copy">
+          <p class="hero-kicker eyebrow">Gabriel Mota — Desenvolvimento web full stack</p>
+
+          <h1 class="hero-title" aria-label="Eu entrego resultado, não promessa.">
+            <span class="hero-line hero-line--intro"><span>Eu entrego</span></span>
+            <span class="hero-line hero-line--serif"><span>resultado,</span></span>
+            <span class="hero-line hero-line--closing"><span>não <em>promessa.</em></span></span>
+          </h1>
+
+          <div class="hero-bottom">
+            <p class="hero-intro">
+              Sites, landing pages, e-commerces e sistemas sob medida. Do design à implementação —
+              com foco em desempenho, usabilidade e segurança em cada detalhe.
+            </p>
+            <div class="hero-actions">
+              <a class="button button--acid" href="#trabalhos">
+                Ver projetos <span aria-hidden="true">↓</span>
+              </a>
+              <a class="hero-link" href="#orcamento">Pedir orçamento <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-signature" aria-hidden="true">
+          <span>Design + código</span>
+          <span>+5 anos entregando</span>
+        </div>
+      </div>
+
+      <div class="hero-rail" aria-label="Especialidades">
+        <div class="rail-track">
+          <div class="rail-group" aria-hidden="true">
+            <span>Criação de sites</span><i></i>
+            <span>Landing pages</span><i></i>
+            <span>E-commerce</span><i></i>
+            <span>Sistemas web</span><i></i>
+            <span>Plataformas SaaS</span><i></i>
+            <span>Apps sob medida</span><i></i>
+          </div>
+          <div class="rail-group" aria-hidden="true">
+            <span>Criação de sites</span><i></i>
+            <span>Landing pages</span><i></i>
+            <span>E-commerce</span><i></i>
+            <span>Sistemas web</span><i></i>
+            <span>Plataformas SaaS</span><i></i>
+            <span>Apps sob medida</span><i></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Trabalhos ============ -->
+    <section id="trabalhos" class="work-section">
+      <div class="shell">
+        <header class="work-heading" data-entra>
+          <div data-item>
+            <p class="eyebrow eyebrow--dark">Selected work / 2026</p>
+            <p class="work-count">13 projetos no ar</p>
+          </div>
+          <h2 data-risca>Cases de<br><em class="section-em">sucesso.</em></h2>
+          <p class="work-lead" data-item>
+            Nada de mockup. São projetos publicados, com link para abrir e conferir.
+            Clique em qualquer card para ver os detalhes.
+          </p>
+        </header>
+
+        <div class="pf-carousel" id="pfCarousel" data-entra>
+          <div class="pf-stage-wrap" data-item>
+            <div class="pf-stage" id="pfStage" aria-live="polite" aria-roledescription="carrossel">
+              <article class="pf-slide ativo" data-slide="0" style="--project-accent:#c9a227"
+                aria-label="Projeto 01: Clube do Livro">
+                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/clubedolivro.webp"
+                  alt="Página de vendas do Clube do Livro" width="1440" height="900" loading="eager">
+                <span class="pf-slide-shade" aria-hidden="true"></span>
+                <span class="pf-slide-num" aria-hidden="true">01</span>
+                <div class="pf-slide-body">
+                  <p class="pf-slide-cat">Projeto cliente · Página de vendas</p>
+                  <h3 class="pf-slide-title">Clube do Livro</h3>
+                  <p class="pf-slide-sum">Plataforma de assinatura de livros com página de vendas animada.</p>
+                  <ul class="pf-slide-techs" aria-label="Tecnologias">
+                    <li>HTML5</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                  </ul>
+                  <div class="pf-slide-links">
+                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="0">Abrir case <span
+                        aria-hidden="true">↗</span></button>
+                    <a class="pf-btn pf-btn--ghost" href="https://clubedoslivros.vercel.app/" target="_blank"
+                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
                   </div>
-                </a>
+                </div>
+              </article>
+              <article class="pf-slide" data-slide="1" style="--project-accent:#2aaa4a" aria-label="Projeto 02: DIETAI"
+                aria-hidden="true">
+                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/dietal.webp"
+                  alt="Página de vendas do DIETAI" width="1440" height="900" loading="eager">
+                <span class="pf-slide-shade" aria-hidden="true"></span>
+                <span class="pf-slide-num" aria-hidden="true">02</span>
+                <div class="pf-slide-body">
+                  <p class="pf-slide-cat">Página de vendas</p>
+                  <h3 class="pf-slide-title">DIETAI</h3>
+                  <p class="pf-slide-sum">Página de vendas focada em performance e conversão.</p>
+                  <ul class="pf-slide-techs" aria-label="Tecnologias">
+                    <li>React</li>
+                    <li>TypeScript</li>
+                    <li>Tailwind</li>
+                  </ul>
+                  <div class="pf-slide-links">
+                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="1">Abrir case <span
+                        aria-hidden="true">↗</span></button>
+                    <a class="pf-btn pf-btn--ghost" href="https://dietai-pearl.vercel.app/" target="_blank"
+                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
+                  </div>
+                </div>
+              </article>
+              <article class="pf-slide" data-slide="2" style="--project-accent:#c46e21"
+                aria-label="Projeto 03: Livia Tupinambá" aria-hidden="true">
+                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/ecommerce.webp"
+                  alt="Loja virtual Livia Tupinambá" width="1440" height="900" loading="lazy">
+                <span class="pf-slide-shade" aria-hidden="true"></span>
+                <span class="pf-slide-num" aria-hidden="true">03</span>
+                <div class="pf-slide-body">
+                  <p class="pf-slide-cat">E-commerce</p>
+                  <h3 class="pf-slide-title">Livia Tupinambá</h3>
+                  <p class="pf-slide-sum">Loja virtual com tema customizado e foco na experiência de compra.</p>
+                  <ul class="pf-slide-techs" aria-label="Tecnologias">
+                    <li>Yampi</li>
+                    <li>Tema customizado</li>
+                  </ul>
+                  <div class="pf-slide-links">
+                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="2">Abrir case <span
+                        aria-hidden="true">↗</span></button>
+                    <a class="pf-btn pf-btn--ghost" href="https://liviatupinamba.com.br" target="_blank"
+                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
+                  </div>
+                </div>
+              </article>
+              <article class="pf-slide" data-slide="3" style="--project-accent:#4057ff"
+                aria-label="Projeto 04: Eliel Nicolas" aria-hidden="true">
+                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/elielnicolas.png"
+                  alt="Portfólio Eliel Nicolas" width="1440" height="900" loading="lazy">
+                <span class="pf-slide-shade" aria-hidden="true"></span>
+                <span class="pf-slide-num" aria-hidden="true">04</span>
+                <div class="pf-slide-body">
+                  <p class="pf-slide-cat">Portfólio</p>
+                  <h3 class="pf-slide-title">Eliel Nicolas</h3>
+                  <p class="pf-slide-sum">Portfólio profissional com foco em apresentação de projetos.</p>
+                  <ul class="pf-slide-techs" aria-label="Tecnologias">
+                    <li>React</li>
+                    <li>TypeScript</li>
+                    <li>Tailwind</li>
+                  </ul>
+                  <div class="pf-slide-links">
+                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="3">Abrir case <span
+                        aria-hidden="true">↗</span></button>
+                    <a class="pf-btn pf-btn--ghost" href="https://elielnicolas.vercel.app/" target="_blank"
+                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
+                  </div>
+                </div>
+              </article>
+              <article class="pf-slide" data-slide="4" style="--project-accent:#317cc5"
+                aria-label="Projeto 05: GlobalBank" aria-hidden="true">
+                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/globalbank.webp"
+                  alt="Site institucional GlobalBank" width="1440" height="900" loading="lazy">
+                <span class="pf-slide-shade" aria-hidden="true"></span>
+                <span class="pf-slide-num" aria-hidden="true">05</span>
+                <div class="pf-slide-body">
+                  <p class="pf-slide-cat">Site institucional</p>
+                  <h3 class="pf-slide-title">GlobalBank</h3>
+                  <p class="pf-slide-sum">Institucional para o setor financeiro, moderno e responsivo.</p>
+                  <ul class="pf-slide-techs" aria-label="Tecnologias">
+                    <li>React</li>
+                    <li>TypeScript</li>
+                    <li>Tailwind</li>
+                  </ul>
+                  <div class="pf-slide-links">
+                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="4">Abrir case <span
+                        aria-hidden="true">↗</span></button>
+                    <a class="pf-btn pf-btn--ghost" href="https://globalbankai.vercel.app/" target="_blank"
+                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
+                  </div>
+                </div>
+              </article>
+              <article class="pf-slide" data-slide="5" style="--project-accent:#8257e6" aria-label="Projeto 06: Shadows"
+                aria-hidden="true">
+                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/shadows.webp"
+                  alt="Site institucional Shadows" width="1440" height="900" loading="lazy">
+                <span class="pf-slide-shade" aria-hidden="true"></span>
+                <span class="pf-slide-num" aria-hidden="true">06</span>
+                <div class="pf-slide-body">
+                  <p class="pf-slide-cat">Site institucional</p>
+                  <h3 class="pf-slide-title">Shadows</h3>
+                  <p class="pf-slide-sum">Website corporativo de alta performance para e-sports.</p>
+                  <ul class="pf-slide-techs" aria-label="Tecnologias">
+                    <li>React</li>
+                    <li>TypeScript</li>
+                    <li>Tailwind</li>
+                  </ul>
+                  <div class="pf-slide-links">
+                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="5">Abrir case <span
+                        aria-hidden="true">↗</span></button>
+                    <a class="pf-btn pf-btn--ghost" href="https://shadows-esports.vercel.app/" target="_blank"
+                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
+                  </div>
+                </div>
+              </article>
+              <article class="pf-slide" data-slide="6" style="--project-accent:#d1754d" aria-label="Projeto 07: Neymar"
+                aria-hidden="true">
+                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/neymar.png" alt="Landing page Neymar"
+                  width="1440" height="900" loading="lazy">
+                <span class="pf-slide-shade" aria-hidden="true"></span>
+                <span class="pf-slide-num" aria-hidden="true">07</span>
+                <div class="pf-slide-body">
+                  <p class="pf-slide-cat">Landing page</p>
+                  <h3 class="pf-slide-title">Neymar</h3>
+                  <p class="pf-slide-sum">Landing page inspirada no atleta, com narrativa visual forte.</p>
+                  <ul class="pf-slide-techs" aria-label="Tecnologias">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                  </ul>
+                  <div class="pf-slide-links">
+                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="6">Abrir case <span
+                        aria-hidden="true">↗</span></button>
+                    <a class="pf-btn pf-btn--ghost" href="https://neymarsantos.vercel.app/" target="_blank"
+                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
+                  </div>
+                </div>
+              </article>
+              <article class="pf-slide" data-slide="7" style="--project-accent:#b0413e"
+                aria-label="Projeto 08: Homem Aranha" aria-hidden="true">
+                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/spiderman.png"
+                  alt="Landing page Homem Aranha" width="1440" height="900" loading="lazy">
+                <span class="pf-slide-shade" aria-hidden="true"></span>
+                <span class="pf-slide-num" aria-hidden="true">08</span>
+                <div class="pf-slide-body">
+                  <p class="pf-slide-cat">Landing page</p>
+                  <h3 class="pf-slide-title">Homem Aranha</h3>
+                  <p class="pf-slide-sum">Landing page para divulgação do filme Homem Aranha.</p>
+                  <ul class="pf-slide-techs" aria-label="Tecnologias">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>GSAP</li>
+                  </ul>
+                  <div class="pf-slide-links">
+                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="7">Abrir case <span
+                        aria-hidden="true">↗</span></button>
+                    <a class="pf-btn pf-btn--ghost" href="https://spiderman-cyan.vercel.app/" target="_blank"
+                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
+                  </div>
+                </div>
+              </article>
+              <article class="pf-slide" data-slide="8" style="--project-accent:#2f8f83"
+                aria-label="Projeto 09: João Adibe" aria-hidden="true">
+                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/joaoAdibe.png"
+                  alt="Landing page João Adibe" width="1440" height="900" loading="lazy">
+                <span class="pf-slide-shade" aria-hidden="true"></span>
+                <span class="pf-slide-num" aria-hidden="true">09</span>
+                <div class="pf-slide-body">
+                  <p class="pf-slide-cat">Landing page</p>
+                  <h3 class="pf-slide-title">João Adibe</h3>
+                  <p class="pf-slide-sum">Apresentação pessoal construída para conversão.</p>
+                  <ul class="pf-slide-techs" aria-label="Tecnologias">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                  </ul>
+                  <div class="pf-slide-links">
+                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="8">Abrir case <span
+                        aria-hidden="true">↗</span></button>
+                    <a class="pf-btn pf-btn--ghost" href="https://joaoadibe.vercel.app/" target="_blank"
+                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
+                  </div>
+                </div>
+              </article>
+              <article class="pf-slide" data-slide="9" style="--project-accent:#8a6a4f"
+                aria-label="Projeto 10: Augusto Tattoo" aria-hidden="true">
+                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/augusto.webp"
+                  alt="Landing page Augusto Tattoo" width="1440" height="900" loading="lazy">
+                <span class="pf-slide-shade" aria-hidden="true"></span>
+                <span class="pf-slide-num" aria-hidden="true">10</span>
+                <div class="pf-slide-body">
+                  <p class="pf-slide-cat">Landing page · Cliente</p>
+                  <h3 class="pf-slide-title">Augusto Tattoo</h3>
+                  <p class="pf-slide-sum">Landing page para tatuador, com foco em portfólio e agendamento.</p>
+                  <ul class="pf-slide-techs" aria-label="Tecnologias">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                  </ul>
+                  <div class="pf-slide-links">
+                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="9">Abrir case <span
+                        aria-hidden="true">↗</span></button>
+                    <a class="pf-btn pf-btn--ghost" href="https://augustotattoo.vercel.app/" target="_blank"
+                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
+                  </div>
+                </div>
+              </article>
+              <article class="pf-slide" data-slide="10" style="--project-accent:#3f8ee0"
+                aria-label="Projeto 11: Eliel Consultoria" aria-hidden="true">
+                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/paginadevendas.webp"
+                  alt="Página de vendas Eliel Consultoria" width="1440" height="900" loading="lazy">
+                <span class="pf-slide-shade" aria-hidden="true"></span>
+                <span class="pf-slide-num" aria-hidden="true">11</span>
+                <div class="pf-slide-body">
+                  <p class="pf-slide-cat">Página de vendas</p>
+                  <h3 class="pf-slide-title">Eliel Consultoria</h3>
+                  <p class="pf-slide-sum">Página de vendas moderna e minimalista para apresentar o produto do cliente.
+                  </p>
+                  <ul class="pf-slide-techs" aria-label="Tecnologias">
+                    <li>Next.js</li>
+                    <li>TypeScript</li>
+                    <li>Tailwind</li>
+                  </ul>
+                  <div class="pf-slide-links">
+                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="10">Abrir case <span
+                        aria-hidden="true">↗</span></button>
+                    <a class="pf-btn pf-btn--ghost" href="https://elielconsultoria.vercel.app" target="_blank"
+                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
+                  </div>
+                </div>
+              </article>
+              <article class="pf-slide" data-slide="11" style="--project-accent:#3f8ee0"
+                aria-label="Projeto 12: Lebron James" aria-hidden="true">
+                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/lebronjames.webp"
+                  alt="Lebron James Portfolio" width="1440" height="900" loading="lazy">
+                <span class="pf-slide-shade" aria-hidden="true"></span>
+                <span class="pf-slide-num" aria-hidden="true">12</span>
+                <div class="pf-slide-body">
+                  <p class="pf-slide-cat">Website</p>
+                  <h3 class="pf-slide-title">Lebron James</h3>
+                  <p class="pf-slide-sum">Website moderno e minimalista.
+                  </p>
+                  <ul class="pf-slide-techs" aria-label="Tecnologias">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                  </ul>
+                  <div class="pf-slide-links">
+                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="11">Abrir case <span
+                        aria-hidden="true">↗</span></button>
+                    <a class="pf-btn pf-btn--ghost" href="https://lebronjames-bay.vercel.app/" target="_blank"
+                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
+                  </div>
+                </div>
+              </article>
+              <article class="pf-slide" data-slide="12" style="--project-accent:#ff9900"
+                aria-label="Projeto 13: Monster Mango Louco" aria-hidden="true">
+                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/monstermango.webp"
+                  alt="Monster Mango Louco" width="1440" height="900" loading="lazy">
+                <span class="pf-slide-shade" aria-hidden="true"></span>
+                <span class="pf-slide-num" aria-hidden="true">13</span>
+                <div class="pf-slide-body">
+                  <p class="pf-slide-cat">Landing page</p>
+                  <h3 class="pf-slide-title">Monster Mango Louco</h3>
+                  <p class="pf-slide-sum">Landing page vibrante e dinâmica para o energético Monster Mango Louco.</p>
+                  <ul class="pf-slide-techs" aria-label="Tecnologias">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                  </ul>
+                  <div class="pf-slide-links">
+                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="12">Abrir case <span
+                        aria-hidden="true">↗</span></button>
+                    <a class="pf-btn pf-btn--ghost" href="https://monster-mangolouco.vercel.app" target="_blank"
+                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="pf-controls">
+              <p class="pf-counter"><b id="pfAtual">01</b><i>/ 13</i></p>
+              <div class="pf-nav">
+                <button class="pf-ctl" type="button" id="pfPrev" aria-label="Projeto anterior">←</button>
+                <button class="pf-ctl pf-ctl--play" type="button" id="pfPlay" aria-label="Pausar rotação automática"
+                  aria-pressed="true"><span class="pf-ico-pause" aria-hidden="true"></span></button>
+                <button class="pf-ctl" type="button" id="pfNext" aria-label="Próximo projeto">→</button>
               </div>
             </div>
-            <div class="col-lg-8 col-md-6 col-sm-6 col-4 header-right">
-              <div class="mainmenu-wrapepr">
-                <!-- Start Header Extra  -->
-                <div class="axil-header-extra d-flex align-items-center">
-                  <!-- Start Social Icons  -->
-                  <div class="d-none d-md-block">
-                    <ul class="axil-social-icons d-flex liststyle align-items-center">
-                      <li>
-                        <a href="https://www.instagram.com/devgabriux/" target="_blank" rel="noopener"
-                          aria-label="Visite meu perfil no Instagram"><i class="fab fa-instagram"></i></a>
-                      </li>
-                      <li>
-                        <a href="https://www.linkedin.com/in/gabriel-mota-5a0a80353/" target="_blank" rel="noopener"
-                          aria-label="Visite meu perfil no LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                      </li>
-                      <li>
-                        <a href="https://www.youtube.com/@devgabriux" target="_blank" rel="noopener"
-                          aria-label="Acesse meu canal no YouTube"><i class="fab fa-youtube"></i></a>
-                      </li>
-                      <li>
-                        <a href="https://github.com/gpm0x" target="_blank" rel="noopener"
-                          aria-label="Acesse meu GitHub"><i class="fab fa-github"></i></a>
-                      </li>
-                      <li>
-                        <a href="https://wa.me/5511954802686?text=Ol%C3%A1!%2C%20Tudo%20bem%3F%0AGostaria%20de%20solicitar%20um%20or%C3%A7amento%3F"
-                          target="_blank" rel="noopener" aria-label="Entre em contato pelo WhatsApp"><i
-                            class="fab fa-whatsapp"></i></a>
-                      </li>
-                    </ul>
-                  </div>
-                  <!-- End Social Icons  -->
+          </div>
 
-                  <!-- Start Hamburger -->
-                  <div class="ax-hamburger bg-theme-color ml--40">
-                    <a class="axil-menuToggle popup-navigation-activation" href="#"
-                      aria-label="Abrir menu de navegação">
-                      <span></span>
-                      <span></span>
-                      <span></span>
-                    </a>
-                  </div>
-                  <!-- End Hamburger -->
+          <aside class="pf-index" data-item aria-label="Lista de projetos">
+            <p class="pf-index-head">Todos os projetos</p>
+            <ol class="pf-index-list" id="pfIndex">
+              <li>
+                <button class="pf-index-row ativo" type="button" data-ir="0" style="--project-accent:#c9a227"
+                  aria-label="Ver projeto 01: Clube do Livro">
+                  <span class="pf-index-num">01</span>
+                  <span class="pf-index-name">Clube do Livro</span>
+                  <span class="pf-index-cat">Projeto cliente</span>
+                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
+                </button>
+              </li>
+              <li>
+                <button class="pf-index-row" type="button" data-ir="1" style="--project-accent:#2aaa4a"
+                  aria-label="Ver projeto 02: DIETAI">
+                  <span class="pf-index-num">02</span>
+                  <span class="pf-index-name">DIETAI</span>
+                  <span class="pf-index-cat">Página de vendas</span>
+                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
+                </button>
+              </li>
+              <li>
+                <button class="pf-index-row" type="button" data-ir="2" style="--project-accent:#c46e21"
+                  aria-label="Ver projeto 03: Livia Tupinambá">
+                  <span class="pf-index-num">03</span>
+                  <span class="pf-index-name">Livia Tupinambá</span>
+                  <span class="pf-index-cat">E-commerce</span>
+                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
+                </button>
+              </li>
+              <li>
+                <button class="pf-index-row" type="button" data-ir="3" style="--project-accent:#4057ff"
+                  aria-label="Ver projeto 04: Eliel Nicolas">
+                  <span class="pf-index-num">04</span>
+                  <span class="pf-index-name">Eliel Nicolas</span>
+                  <span class="pf-index-cat">Portfólio</span>
+                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
+                </button>
+              </li>
+              <li>
+                <button class="pf-index-row" type="button" data-ir="4" style="--project-accent:#317cc5"
+                  aria-label="Ver projeto 05: GlobalBank">
+                  <span class="pf-index-num">05</span>
+                  <span class="pf-index-name">GlobalBank</span>
+                  <span class="pf-index-cat">Site institucional</span>
+                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
+                </button>
+              </li>
+              <li>
+                <button class="pf-index-row" type="button" data-ir="5" style="--project-accent:#8257e6"
+                  aria-label="Ver projeto 06: Shadows">
+                  <span class="pf-index-num">06</span>
+                  <span class="pf-index-name">Shadows</span>
+                  <span class="pf-index-cat">Site institucional</span>
+                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
+                </button>
+              </li>
+              <li>
+                <button class="pf-index-row" type="button" data-ir="6" style="--project-accent:#d1754d"
+                  aria-label="Ver projeto 07: Neymar">
+                  <span class="pf-index-num">07</span>
+                  <span class="pf-index-name">Neymar</span>
+                  <span class="pf-index-cat">Landing page</span>
+                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
+                </button>
+              </li>
+              <li>
+                <button class="pf-index-row" type="button" data-ir="7" style="--project-accent:#b0413e"
+                  aria-label="Ver projeto 08: Homem Aranha">
+                  <span class="pf-index-num">08</span>
+                  <span class="pf-index-name">Homem Aranha</span>
+                  <span class="pf-index-cat">Landing page</span>
+                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
+                </button>
+              </li>
+              <li>
+                <button class="pf-index-row" type="button" data-ir="8" style="--project-accent:#2f8f83"
+                  aria-label="Ver projeto 09: João Adibe">
+                  <span class="pf-index-num">09</span>
+                  <span class="pf-index-name">João Adibe</span>
+                  <span class="pf-index-cat">Landing page</span>
+                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
+                </button>
+              </li>
+              <li>
+                <button class="pf-index-row" type="button" data-ir="9" style="--project-accent:#8a6a4f"
+                  aria-label="Ver projeto 10: Augusto Tattoo">
+                  <span class="pf-index-num">10</span>
+                  <span class="pf-index-name">Augusto Tattoo</span>
+                  <span class="pf-index-cat">Landing page</span>
+                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
+                </button>
+              </li>
+              <li>
+                <button class="pf-index-row" type="button" data-ir="10" style="--project-accent:#3f8ee0"
+                  aria-label="Ver projeto 11: Eliel Consultoria">
+                  <span class="pf-index-num">11</span>
+                  <span class="pf-index-name">Eliel Consultoria</span>
+                  <span class="pf-index-cat">Página de vendas</span>
+                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
+                </button>
+              </li>
+              <li>
+                <button class="pf-index-row" type="button" data-ir="11" style="--project-accent:#3f8ee0"
+                  aria-label="Ver projeto 12: Lebron James">
+                  <span class="pf-index-num">12</span>
+                  <span class="pf-index-name">Lebron James</span>
+                  <span class="pf-index-cat">Website</span>
+                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
+                </button>
+              </li>
+              <li>
+                <button class="pf-index-row" type="button" data-ir="12" style="--project-accent:#ff9900"
+                  aria-label="Ver projeto 13: Monster Mango Louco">
+                  <span class="pf-index-num">13</span>
+                  <span class="pf-index-name">Monster Mango Louco</span>
+                  <span class="pf-index-cat">Landing page</span>
+                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
+                </button>
+              </li>
+            </ol>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Prova ============ -->
+    <section class="proof-section noise" aria-labelledby="proof-title">
+      <div class="shell proof-shell">
+        <header class="proof-header" data-entra>
+          <p class="eyebrow eyebrow--dark" data-item>Benefícios</p>
+          <p class="proof-note" data-item>Design, código e performance na mesma mesa.</p>
+        </header>
+
+        <h2 id="proof-title" class="proof-title" data-risca>
+          Impulsione seu
+          <span>negócio.</span>
+        </h2>
+
+        <div class="proof-lower" data-entra>
+          <div data-item>
+            <p class="proof-copy">
+              Sites e sistemas eficientes, confiáveis e otimizados para gerar resultados reais.
+              Cada decisão visual sustenta uma decisão de negócio — e cada linha de código
+              precisa sobreviver ao mundo real, no celular e no 4G.
+            </p>
+
+            <div class="benefits">
+              <div class="benefit">
+                <span>01</span>
+                <div>
+                  <h3>SEO</h3>
+                  <p>Seus projetos no topo do Google de forma orgânica, sem custos adicionais, alcançando mais clientes.
+                  </p>
                 </div>
-                <!-- End Header Extra  -->
               </div>
+              <div class="benefit">
+                <span>02</span>
+                <div>
+                  <h3>Alta performance</h3>
+                  <p>Sites rápidos e responsivos, oferecendo a melhor experiência em qualquer tela.</p>
+                </div>
+              </div>
+              <div class="benefit">
+                <span>03</span>
+                <div>
+                  <h3>Segurança reforçada</h3>
+                  <p>Proteção contra ataques e vulnerabilidades: seus dados sempre seguros.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <dl class="stats" data-item>
+            <div class="stat">
+              <dt><span data-count="301">0</span><sup>+</sup></dt>
+              <dd>seguidores</dd>
+            </div>
+            <div class="stat">
+              <dt><span data-count="30">0</span><sup>+</sup></dt>
+              <dd>projetos entregues</dd>
+            </div>
+            <div class="stat">
+              <dt><span data-count="5">0</span><sup>+</sup></dt>
+              <dd>anos de experiência</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Serviços ============ -->
+    <section id="servicos" class="capabilities" data-spotlight>
+      <div class="spotlight" aria-hidden="true"></div>
+
+      <div class="shell capabilities-shell">
+        <header class="capabilities-heading" data-entra>
+          <div>
+            <p class="eyebrow" data-item>Meus serviços</p>
+            <p class="cap-index" data-item>Serviços / 06</p>
+          </div>
+          <h2 data-risca>Código limpo.<br><em class="section-em">Design com propósito.</em></h2>
+          <p data-item>
+            Do design à implementação dos sistemas que sustentam cada projeto. A mesma pessoa
+            pensa a experiência, decide o visual e entende o que acontece por baixo da interface.
+          </p>
+        </header>
+
+        <ol class="service-list" data-entra>
+          <li class="service-row" data-item>
+            <span class="service-index">01</span>
+            <h3>Criação de sites</h3>
+            <p>Sites profissionais, rápidos, responsivos e otimizados para o Google. Seja visto e encontrado na web de
+              forma orgânica.</p>
+            <span class="service-price"><small>a partir de</small><strong>R$ 1.200</strong></span>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </li>
+          <li class="service-row" data-item>
+            <span class="service-index">02</span>
+            <h3>Landing pages</h3>
+            <p>Páginas de vendas otimizadas para conversão, com design estratégico e persuasivo, focadas em gerar
+              resultados reais.</p>
+            <span class="service-price"><small>a partir de</small><strong>R$ 1.200</strong></span>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </li>
+          <li class="service-row" data-item>
+            <span class="service-index">03</span>
+            <h3>E-commerce</h3>
+            <p>Lojas virtuais completas, seguras e responsivas, prontas para vender e crescer junto com seu negócio.</p>
+            <span class="service-price"><small>a partir de</small><strong>R$ 2.500</strong></span>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </li>
+          <li class="service-row" data-item>
+            <span class="service-index">04</span>
+            <h3>Apps sob medida</h3>
+            <p>Aplicativos móveis e web desenvolvidos para as necessidades específicas do seu negócio, com excelente
+              experiência de uso.</p>
+            <span class="service-price"><small>a partir de</small><strong>R$ 2.000</strong></span>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </li>
+          <li class="service-row" data-item>
+            <span class="service-index">05</span>
+            <h3>Sistemas web</h3>
+            <p>Soluções sob medida para automatizar processos: intranets, gerenciadores de conteúdo, CRM, ERP e muito
+              mais.</p>
+            <span class="service-price"><small>a partir de</small><strong>R$ 3.500</strong></span>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </li>
+          <li class="service-row" data-item>
+            <span class="service-index">06</span>
+            <h3>Plataformas SaaS</h3>
+            <p>Plataformas escaláveis e seguras, prontas para o crescimento do projeto, com integração a APIs e serviços
+              de terceiros.</p>
+            <span class="service-price"><small>a partir de</small><strong>R$ 5.000</strong></span>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </li>
+        </ol>
+        <div class="process-block" data-entra>
+          <div class="process-intro" data-item>
+            <p class="eyebrow">Como acontece</p>
+            <h2>Do primeiro contato ao projeto no ar.</h2>
+            <p>Sem caixa-preta: você acompanha a construção e sabe exatamente onde o projeto está.</p>
+          </div>
+          <ol class="process-list">
+            <li data-item>
+              <span>01</span>
+              <h3>Alinhar</h3>
+              <p>Objetivo, público, escopo e prazo na mesa antes de qualquer linha de código.</p>
+            </li>
+            <li data-item>
+              <span>02</span>
+              <h3>Desenhar</h3>
+              <p>Direção visual e experiência definidas com você, antes da implementação.</p>
+            </li>
+            <li data-item>
+              <span>03</span>
+              <h3>Construir</h3>
+              <p>Desenvolvimento responsivo, testado e acompanhável em um link vivo.</p>
+            </li>
+            <li data-item>
+              <span>04</span>
+              <h3>Evoluir</h3>
+              <p>Publicação, ajustes e suporte depois que o projeto entra no ar.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Sobre ============ -->
+    <section id="sobre" class="about-section">
+      <div class="shell">
+        <header class="about-heading" data-entra>
+          <div>
+            <p class="eyebrow eyebrow--dark" data-item>Sobre / Gabriel Mota</p>
+            <p class="work-count" data-item>Full stack · SP</p>
+          </div>
+          <h2 data-risca>Do design<br><em class="section-em">ao deploy.</em></h2>
+          <p data-item>
+            Sem handoff infinito entre designer, vendedor e programador. Quem escuta o
+            problema é quem desenha, constrói e coloca no ar.
+          </p>
+        </header>
+
+        <div class="about-grid" data-entra>
+          <aside class="profile-card noise" data-item>
+            <img src="assets/images/slider/gabriel1.png" alt="Retrato de Gabriel Mota." loading="lazy" width="1240"
+              height="1240">
+            <div class="profile-shade" aria-hidden="true"></div>
+            <div class="profile-top">
+              <span class="eyebrow">Profile / GM</span>
+              <span class="profile-dot" aria-label="Disponível"></span>
+            </div>
+            <div class="profile-bottom">
+              <strong>Gabriel Mota</strong>
+              <span>Desenvolvedor full stack<br>Taboão da Serra, Brasil</span>
+            </div>
+          </aside>
+
+          <div class="about-copy" data-item>
+            <p class="about-lead">
+              Transformo ideias em soluções digitais completas — funcionais, modernas e
+              visualmente impactantes.
+            </p>
+
+            <div class="about-columns">
+              <p>
+                Com mais de 5 anos de experiência em desenvolvimento de sites, ajudo empresas e
+                profissionais autônomos a sair da ideia e chegar ao produto. Do design à
+                implementação dos sistemas que sustentam cada projeto, o foco é desempenho,
+                usabilidade, segurança e uma experiência agradável para o usuário.
+              </p>
+              <p>
+                Sou <strong>fundador e CEO da SoftTech Inovations</strong>, por meio da qual
+                desenvolvo soluções digitais sob medida, e <strong>CTO do DIETAI</strong>, onde
+                lidero a estratégia tecnológica e o desenvolvimento do produto. Em projetos
+                maiores, trabalho com parceiros de confiança — designers, programadores e
+                editores de vídeo.
+              </p>
+            </div>
+
+            <ul class="toolkit" aria-label="Competências">
+              <li><span>01</span>UI/UX</li>
+              <li><span>02</span>Front-end</li>
+              <li><span>03</span>Full stack</li>
+              <li><span>04</span>React</li>
+              <li><span>05</span>WordPress</li>
+              <li><span>06</span>E-commerce</li>
+              <li><span>07</span>SEO</li>
+              <li><span>08</span>Performance</li>
+            </ul>
+
+            <div class="about-cta">
+              <a class="button button--acid" href="#orcamento">Entrar em contato <span aria-hidden="true">↗</span></a>
+              <a class="hero-link" style="color:#0b0b0a94" href="#trabalhos">Ver projetos <span
+                  aria-hidden="true">↑</span></a>
             </div>
           </div>
         </div>
       </div>
-    </header>
-    <!-- Start Header -->
-    <!-- Start Popup Mobile Menu -->
-    <div class="popup-mobile-manu">
-      <div class="inner">
-        <div class="mobileheader">
-          <div class="logo logo-svg">
-            <a href="#" class="d-flex align-items-center gap-2 gap-lg-3">
-              <div class="icon">
-                <img src="assets/images/logo/logo-wrs-new-white.svg"
-                  alt="Gabriel Mota - Criação de Sites, Landing Pages e Sistemas" width="50" height="50" loading="lazy">
-              </div>
-              <div class="text">
-                <span>Gabriel Mota</span>
-                <p>Desenvolvedor Web</p>
-              </div>
-            </a>
+    </section>
+
+    <!-- ============ Contato ============ -->
+    <section id="contato" class="contact-section noise">
+      <div class="shell">
+        <div class="contact-grid">
+          <div class="contact-aside" data-entra>
+            <p class="eyebrow" data-item>Me conte sobre o projeto</p>
+            <h2 data-risca>Vamos iniciar<br><em class="section-em">o seu projeto?</em></h2>
+            <p data-item>
+              Preencha os campos e sua mensagem já sai pronta no meu WhatsApp.
+              Costumo responder no mesmo dia.
+            </p>
+
+            <div class="contact-channels" data-item>
+              <a href="https://wa.me/5511966456376?text=Ol%C3%A1%2C%20Gabriel.%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento."
+                target="_blank" rel="noopener">
+                <span>WhatsApp</span>
+                <b>(11) 96645-6376 <span aria-hidden="true">↗</span></b>
+              </a>
+              <a href="mailto:softtechinovations@gmail.com">
+                <span>E-mail</span>
+                <b>softtechinovations@gmail.com <span aria-hidden="true">↗</span></b>
+              </a>
+              <a href="https://www.instagram.com/gabrielpmota_of/" target="_blank" rel="noopener">
+                <span>Instagram</span>
+                <b>@gabrielpmota_of <span aria-hidden="true">↗</span></b>
+              </a>
+              <a href="https://github.com/gpm0x" target="_blank" rel="noopener">
+                <span>GitHub</span>
+                <b>gpm0x <span aria-hidden="true">↗</span></b>
+              </a>
+              <a href="https://www.linkedin.com/in/gabriel-mota-5a0a80353/" target="_blank" rel="noopener">
+                <span>Linkedin</span>
+                <b>@Gabriel Mota <span aria-hidden="true">↗</span></b>
+              </a>
+              <a href="https://www.instagram.com/gabrielpmota_of/" target="_blank" rel="noopener">
+                <span>Youtube</span>
+                <b>@gabrielpmota_of <span aria-hidden="true">↗</span></b>
+              </a>
+            </div>
           </div>
-          <a class="close-menu" href="#" aria-label="Fechar menu"></a>
+
+          <form class="gf-form" id="gfForm" novalidate>
+            <span id="orcamento" class="sr-only" aria-hidden="true"></span>
+            <div class="gf-row">
+              <div class="gf-field">
+                <label for="gfNome">Nome <b>*</b></label>
+                <input class="gf-input" type="text" id="gfNome" name="nome" required autocomplete="name"
+                  placeholder="Como posso te chamar?">
+              </div>
+              <div class="gf-field">
+                <label for="gfContato">E-mail ou telefone <b>*</b></label>
+                <input class="gf-input" type="text" id="gfContato" name="contato" required
+                  placeholder="Para eu te responder">
+              </div>
+            </div>
+
+            <div class="gf-row">
+              <div class="gf-field">
+                <label for="gfTipo">Tipo de projeto</label>
+                <select class="gf-input" id="gfTipo" name="tipo">
+                  <option value="">Selecione…</option>
+                  <option>Site institucional</option>
+                  <option>Landing page</option>
+                  <option>Página de vendas</option>
+                  <option>E-commerce</option>
+                  <option>Sistema web</option>
+                  <option>Outro / não sei ainda</option>
+                </select>
+              </div>
+              <div class="gf-field">
+                <label for="gfPrazo">Prazo desejado</label>
+                <select class="gf-input" id="gfPrazo" name="prazo">
+                  <option value="">Selecione…</option>
+                  <option>O quanto antes</option>
+                  <option>Em até 1 mês</option>
+                  <option>Em 1 a 3 meses</option>
+                  <option>Ainda estou pesquisando</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="gf-field">
+              <label for="gfMensagem">Sobre o projeto <b>*</b></label>
+              <textarea class="gf-input" id="gfMensagem" name="mensagem" rows="5" required
+                placeholder="O que você precisa? Conte o essencial."></textarea>
+            </div>
+
+            <p class="gf-error" id="gfError" role="alert" hidden></p>
+            <p class="gf-success" id="gfSuccess" role="status" hidden></p>
+
+            <div class="gf-submit">
+              <button class="button button--acid" type="submit" id="gfSubmit">
+                Enviar pelo WhatsApp <span aria-hidden="true">↗</span>
+              </button>
+              <p class="gf-note">Ao enviar, o WhatsApp abre com a mensagem já escrita — você só confirma.</p>
+            </div>
+          </form>
         </div>
-        <div class="menu-item">
-          <ul class="mainmenu-item">
-            <li class=""><a href="#home">Home</a></li>
-            <li class=""><a href="#servicos">Serviços</a></li>
-            <li><a href="#sobre">Sobre Mim</a></li>
-            <!-- <li class="has-children"><a href="#">Blog</a></li> -->
-            <li><a href="#contato">Contato</a></li>
-          </ul>
-        </div>\
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-top">
+        <p class="footer-word">Gabriel<br><em>Mota</em></p>
+
+        <div class="footer-links">
+          <div class="footer-col">
+            <h3>Navegação</h3>
+            <ul>
+              <li><a href="#inicio">Início</a></li>
+              <li><a href="#trabalhos">Projetos</a></li>
+              <li><a href="#servicos">Serviços</a></li>
+              <li><a href="#sobre">Sobre</a></li>
+              <li><a href="#contato">Contato</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Onde me achar</h3>
+            <ul>
+              <li><a href="https://wa.me/5511966456376" target="_blank" rel="noopener">WhatsApp</a></li>
+              <li><a href="https://www.instagram.com/gabrielpmota_of/" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="https://www.linkedin.com/in/gabriel-mota-5a0a80353/" target="_blank"
+                  rel="noopener">LinkedIn</a></li>
+              <li><a href="https://www.youtube.com/@devgabriux" target="_blank" rel="noopener">YouTube</a></li>
+              <li><a href="https://github.com/gpm0x" target="_blank" rel="noopener">GitHub</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Estúdio</h3>
+            <ul>
+              <li>
+                <p>SoftTech Inovations</p>
+              </li>
+              <li>
+                <p>Desenvolvimento web &amp; soluções digitais</p>
+              </li>
+              <li>
+                <p>Taboão da Serra — SP, Brasil</p>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Contato direto</h3>
+            <ul>
+              <li><a href="tel:+5511966456376">(11) 96645-6376</a></li>
+              <li><a href="mailto:softtechinovations08@gmail.com">softtechinovations08@gmail.com</a></li>
+              <li>
+                <p>Atendimento 100% online para todo o Brasil.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="anoAtual">2026</span> Gabriel Mota · Todos os direitos reservados</span>
+        <span>Design + código por Gabriel Mota</span>
       </div>
     </div>
-    <!-- End Popup Mobile Menu -->
-    <!-- Start Page Wrapper -->
-    <main class="page-wrapper" id="home">
-      <!-- Start Slider Area -->
-      <div class="axil-slider-area portfolio-slider axil-slide-activation">
-        <!-- Start Single Slide -->
-        <div class="axil-slide slide-style-3 theme-gradient-3 hero-centered d-flex align-items-center">
-          <div class="container">
-            <div class="row">
-              <div class="col-12 text-center">
-                <div class="content">
-                  <span class="title wow slideFadeInUp" data-wow-duration="1s" data-wow-delay="500ms">+5 Anos
-                    Entregando. Não Só Prometendo.</span>
-                  <h1 class="axil-display-1 wow slideFadeInUp" data-wow-duration="1s" data-wow-delay="800ms">
-                    Criação de Sites, Landing Pages, E-commerces e Sistemas
-                    Web
-                  </h1>
-                  <div class="button-group hero-btn-group wow slideFadeInUp" data-wow-duration="1s"
-                    data-wow-delay="1300ms">
-                    <a class="axil-button btn-large btn-transparent" href="#portfolio"><span class="button-text">Veja
-                        meu Portfólio</span><span class="button-icon"></span></a>
-                    <a class="axil-button axil-link-button d-none d-md-inline-flex" href="#sobre">Sobre Mim</a>
-                  </div>
-                </div>
-              </div>
-            </div>
+  </footer>
 
-            <div class="design-text marque-images"></div>
-          </div>
-        </div>
-        <!-- End Single Slide -->
-
-        <!-- Hero 3D Perspective Carousel -->
-        <div class="hero-scene-wrap">
-          <div class="hero-scene">
-            <div class="hero-a3d" style="--n: 9">
-              <img class="hero-card" src="assets/images/hero/1.webp" alt="Projeto ProSelfie" style="--i: 0"
-                loading="lazy">
-              <img class="hero-card" src="assets/images/hero/2.webp" alt="Projeto ProSelfie" style="--i: 1"
-                loading="lazy">
-              <img class="hero-card" src="assets/images/hero/3.webp" alt="Projeto ProSelfie" style="--i: 2"
-                loading="lazy">
-              <img class="hero-card" src="assets/images/hero/4.webp" alt="Projeto ProSelfie" style="--i: 3"
-                loading="lazy">
-              <img class="hero-card" src="assets/images/hero/5.webp" alt="Projeto Alok" style="--i: 4" loading="lazy">
-              <img class="hero-card" src="/assets/images/hero/6.webp" alt="Shadows" style="--i: 5" loading="lazy">
-              <img class="hero-card" src="/assets/images/hero/7.webp" alt="João Adibe" style="--i: 6" loading="lazy">
-              <img class="hero-card" src="/assets/images/hero/8.webp" alt="Neymar" style="--i: 7" loading="lazy">
-              <img class="hero-card" src="/assets/images/hero/9.webp" alt="FP Sellection" style="--i: 8" loading="lazy">
-            </div>
-          </div>
-        </div>
-        <!-- End Hero 3D Carousel -->
-      </div>
-      <!-- End Slider Area -->
-
-      <!-- Start Services Content  -->
-      <div id="servicos" class="section axil-service-area bg-color-purple-white ax-section-gap">
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-12">
-              <div class="section-title text-start">
-                <span class="sub-title extra04-color wow" data-splitting="">meus serviços</span>
-                <h2 class="title wow" data-splitting="">
-                  O que posso fazer por você
-                </h2>
-              </div>
-            </div>
-          </div>
-          <!-- Start Service Wrapper  -->
-          <div class="row">
-            <!-- Start Single Service  -->
-            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
-              <div class="axil-service text-start axil-control paralax-image active">
-                <div class="inner">
-                  <div class="icon">
-                    <div class="icon-inner">
-                      <img src="assets/images/icons/layer.svg" alt="Ícone de camada" width="80" height="80"
-                        loading="lazy">
-                      <div class="image-2">
-                        <img src="assets/images/icons/icon-site.svg" alt="Ícone criação de sites" width="40" height="40"
-                          loading="lazy">
-                      </div>
-                    </div>
-                  </div>
-                  <div class="content">
-                    <h3 class="title h4">Criação de Sites</h3>
-                    <p>
-                      Desenvolvemos sites profissionais, rápidos, responsivos
-                      e otimizados para o Google. Seja visto e encontrado na
-                      web de forma orgânica.
-                    </p>
-                    <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
-                      <div class="price-info">
-                        <small class="d-block" style="font-size: 0.9rem">a partir de</small>
-                        <strong style="font-size: 1.3rem">R$ 1200</strong>
-                      </div>
-                      <a class="axil-button" data-hover="Quero um orçamento"
-                        href="https://wa.me/5511954802686?text=Ol%C3%A1!%2C%20Tudo%20bem%3F%0AGostaria%20de%20solicitar%20um%20or%C3%A7amento%3F"
-                        target="_blank" rel="noopener noreferrer">Quero um orçamento</a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- End Single Service  -->
-
-            <!-- Start Single Service  -->
-            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
-              <div class="axil-service text-start axil-control paralax-image">
-                <div class="inner">
-                  <div class="icon gradient-color-02">
-                    <div class="icon-inner">
-                      <img src="assets/images/icons/layer.svg" alt="Ícone de camada" width="80" height="80"
-                        loading="lazy">
-                      <div class="image-2">
-                        <img src="assets/images/icons/icon-lp.svg" alt="Ícone landing page" width="40" height="40"
-                          loading="lazy">
-                      </div>
-                    </div>
-                  </div>
-                  <div class="content">
-                    <h3 class="title h4">Criação de Landing Pages</h3>
-                    <p>
-                      Páginas de Vendas otimizadas para conversão, com design
-                      estratégico e persuasivo, focadas em gerar resultados
-                      reais.
-                    </p>
-                    <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
-                      <div class="price-info">
-                        <small class="d-block" style="font-size: 0.9rem">a partir de</small>
-                        <strong style="font-size: 1.3rem">R$ 1200</strong>
-                      </div>
-                      <a class="axil-button" data-hover="Quero um orçamento"
-                        href="https://wa.me/5511954802686?text=Ol%C3%A1!%2C%20Tudo%20bem%3F%0AGostaria%20de%20solicitar%20um%20or%C3%A7amento%3F"
-                        target="_blank" rel="noopener noreferrer">Quero um orçamento</a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- End Single Service  -->
-
-            <!-- Start Single Service  -->
-            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
-              <div class="axil-service text-start axil-control paralax-image">
-                <div class="inner">
-                  <div class="icon gradient-color-03">
-                    <div class="icon-inner">
-                      <img src="assets/images/icons/layer.svg" alt="Ícone de camada" width="80" height="80"
-                        loading="lazy">
-                      <div class="image-2">
-                        <img src="assets/images/icons/icon-01.svg" alt="Ícone e-commerce" width="40" height="40"
-                          loading="lazy">
-                      </div>
-                    </div>
-                  </div>
-                  <div class="content">
-                    <h3 class="title h4">Criação de E-commerces</h3>
-                    <p>
-                      Lojas virtuais completas utilizando Woocommerce, seguras
-                      e responsivas, prontas para vender e crescer junto com
-                      seu negócio.
-                    </p>
-                    <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
-                      <div class="price-info">
-                        <small class="d-block" style="font-size: 0.9rem">a partir de</small>
-                        <strong style="font-size: 1.3rem">R$ 2.500</strong>
-                      </div>
-                      <a class="axil-button" data-hover="Quero um orçamento"
-                        href="https://wa.me/5511954802686?text=Ol%C3%A1!%2C%20Tudo%20bem%3F%0AGostaria%20de%20solicitar%20um%20or%C3%A7amento%3F"
-                        target="_blank" rel="noopener noreferrer">Quero um orçamento</a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- End Single Service  -->
-
-            <!-- Start Single Service  -->
-            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
-              <div class="axil-service text-start axil-control paralax-image">
-                <div class="inner">
-                  <div class="icon gradient-color-04">
-                    <div class="icon-inner">
-                      <img src="assets/images/icons/layer.svg" alt="Ícone de camada" width="80" height="80"
-                        loading="lazy">
-                      <div class="image-2">
-                        <img src="assets/images/icons/icon-blog.svg" alt="Ícone remoção de vírus" width="40" height="40"
-                          loading="lazy">
-                      </div>
-                    </div>
-                  </div>
-                  <div class="content">
-                    <h3 class="title h4">Criação de Apps</h3>
-                    <p>
-                      Desenvolvimento de aplicativos móveis e web sob medida.
-                      Criamos soluções inovadoras que atendem às necessidades
-                      específicas do seu negócio, proporcionando uma excelente
-                      experiência ao usuário.
-                    </p>
-                    <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
-                      <div class="price-info">
-                        <small class="d-block" style="font-size: 0.9rem">a partir de</small>
-                        <strong style="font-size: 1.3rem">R$ 2.000</strong>
-                      </div>
-                      <a class="axil-button" data-hover="Quero um orçamento"
-                        href="https://wa.me/5511954802686?text=Ol%C3%A1!%2C%20Tudo%20bem%3F%0AGostaria%20de%20solicitar%20um%20or%C3%A7amento%3F"
-                        target="_blank" rel="noopener noreferrer">Quero um orçamento</a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- End Single Service  -->
-
-            <!-- Start Single Service  -->
-            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
-              <div class="axil-service text-start axil-control paralax-image">
-                <div class="inner">
-                  <div class="icon gradient-color-05">
-                    <div class="icon-inner">
-                      <img src="assets/images/icons/layer.svg" alt="Ícone de camada" width="80" height="80"
-                        loading="lazy">
-                      <div class="image-2">
-                        <img src="assets/images/icons/icon-02.svg" alt="Ícone sistemas" width="40" height="40"
-                          loading="lazy">
-                      </div>
-                    </div>
-                  </div>
-                  <div class="content">
-                    <h3 class="title h4">Criação de Sistemas</h3>
-                    <p>
-                      Soluções sob medida para automatizar processos e
-                      aumentar a eficiência do seu negócio como: Intranets,
-                      gerenciador de conteúdo, CRM, ERP e muito mais.
-                    </p>
-                    <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
-                      <div class="price-info">
-                        <small class="d-block" style="font-size: 0.9rem">a partir de</small>
-                        <strong style="font-size: 1.3rem">R$ 3.500</strong>
-                      </div>
-                      <a class="axil-button" data-hover="Quero um orçamento"
-                        href="https://wa.me/5511954802686?text=Ol%C3%A1!%2C%20Tudo%20bem%3F%0AGostaria%20de%20solicitar%20um%20or%C3%A7amento%3F"
-                        target="_blank" rel="noopener noreferrer">Quero um orçamento</a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- End Single Service  -->
-
-            <!-- Start Single Service  -->
-            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
-              <div class="axil-service text-start axil-control paralax-image">
-                <div class="inner">
-                  <div class="icon gradient-color-06">
-                    <div class="icon-inner">
-                      <img src="assets/images/icons/layer.svg" alt="Ícone de camada" width="80" height="80"
-                        loading="lazy">
-                      <div class="image-2">
-                        <img src="assets/images/icons/icon-saas.svg" alt="Ícone SaaS" width="40" height="40"
-                          loading="lazy">
-                      </div>
-                    </div>
-                  </div>
-                  <div class="content">
-                    <h3 class="title h4">Criação de SaaS</h3>
-                    <p>
-                      Desenvolvimento de plataformas SaaS escaláveis e
-                      seguras, prontos para o crescimento do seu projeto.
-                      Integração com APIs e serviços de terceiros para
-                      potencializar funcionalidades.
-                    </p>
-                    <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
-                      <div class="price-info">
-                        <small class="d-block" style="font-size: 0.9rem">a partir de</small>
-                        <strong style="font-size: 1.3rem">R$ 5.000</strong>
-                      </div>
-                      <a class="axil-button" data-hover="Quero um orçamento"
-                        href="https://wa.me/5511954802686?text=Ol%C3%A1!%2C%20Tudo%20bem%3F%0AGostaria%20de%20solicitar%20um%20or%C3%A7amento%3F"
-                        target="_blank" rel="noopener noreferrer">Quero um orçamento</a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- End Single Service  -->
-          </div>
-          <!-- End Service Wrapper  -->
-        </div>
-      </div>
-      <!-- End Navigation Content  -->
-
-      <!-- Start Portfolio Area -->
-      <div class="axil-case-study-area ax-section-gap portfolio-dark-section" id="portfolio">
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-12">
-              <div class="section-title text-start" id="trigger1">
-                <span class="sub-title extra07-color wow" data-splitting="">meu porfólio</span>
-                <h2 id="animate1" class="title mb--0">
-                  <span>Cases de sucesso</span>
-                </h2>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Carousel Full Width -->
-        <div class="pf-carousel-outer">
-          <div class="pf-carousel-viewport">
-            <div class="pf-carousel-track" id="pfCarouselTrack">
-              <!-- Slide 1 -->
-              <div class="pf-slide" data-index="0" tabindex="0" role="button"
-                aria-label="Abrir detalhes: Página de vendas do Club do Livro">
-                <div class="pf-slide-thumb">
-                  <img src="assets/images/portfolio/thumbs/clubedolivro.webp" alt="Página de vendas do Club do Livro"
-                    loading="lazy">
-                </div>
-                <div class="pf-slide-info">
-                  <h3 class="pf-slide-title">Página de vendas do Club do Livro</h3>
-                  <div class="pf-tags">
-                    <span class="pf-tag">Projeto Cliente</span>
-                    <span class="pf-tag">Animações</span>
-                    <span class="pf-tag">Página de Vendas</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Slide 2 -->
-              <div class="pf-slide" data-index="1" tabindex="0" role="button"
-                aria-label="Abrir detalhes: Página de vendas do DIETAI">
-                <div class="pf-slide-thumb">
-                  <img src="assets/images/portfolio/thumbs/dietal.webp" alt="Página de vendas do DIETAI" loading="lazy">
-                </div>
-                <div class="pf-slide-info">
-                  <h3 class="pf-slide-title">Página de vendas do DIETAI</h3>
-                  <div class="pf-tags">
-                    <span class="pf-tag">REACT JS</span>
-                    <span class="pf-tag">TYPESCRIPT</span>
-                    <span class="pf-tag">TAILWIND CSS</span>
-                    <span class="pf-tag">Página de Vendas</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Slide 3 -->
-              <div class="pf-slide" data-index="2" tabindex="0" role="button" aria-label="Abrir detalhes: E-commerce">
-                <div class="pf-slide-thumb">
-                  <img src="assets/images/portfolio/thumbs/ecommerce.webp" alt="E-commerce" loading="lazy">
-                </div>
-                <div class="pf-slide-info">
-                  <h3 class="pf-slide-title">E-commerce</h3>
-                  <div class="pf-tags">
-                    <span class="pf-tag">E-comm erce</span>
-                    <span class="pf-tag">tema customizado</span>
-                    <span class="pf-tag">Yampi</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Slide 4 -->
-              <div class="pf-slide" data-index="3" tabindex="0" role="button" aria-label="Abrir detalhes: Portfólio">
-                <div class="pf-slide-thumb">
-                  <img src="assets/images/portfolio/thumbs/elielnicolas.webp" alt="Portfólio" loading="lazy">
-                </div>
-                <div class="pf-slide-info">
-                  <h3 class="pf-slide-title">
-                    Portfólio Eliel Nicolas
-                  </h3>
-                  <div class="pf-tags">
-                    <span class="pf-tag">REACT JS</span>
-                    <span class="pf-tag">TYPESCRIPT</span>
-                    <span class="pf-tag">TAILWIND CSS</span>
-                    <span class="pf-tag">Portfólio</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Slide 5 -->
-              <div class="pf-slide" data-index="4" tabindex="0" role="button"
-                aria-label="Abrir detalhes: Site GlobalBank">
-                <div class="pf-slide-thumb">
-                  <img src="assets/images/portfolio/thumbs/globalbank.webp" alt="Site Institucional GlobalBank"
-                    loading="lazy">
-                </div>
-                <div class="pf-slide-info">
-                  <h3 class="pf-slide-title">
-                    Site Institucional GlobalBank
-                  </h3>
-                  <div class="pf-tags">
-                    <span class="pf-tag">REACT JS</span>
-                    <span class="pf-tag">TYPESCRIPT</span>
-                    <span class="pf-tag">TAILWIND CSS</span>
-                    <span class="pf-tag">Site Institucional</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Slide 6 -->
-              <div class="pf-slide" data-index="5" tabindex="0" role="button" aria-label="Abrir detalhes: Site Shadows">
-                <div class="pf-slide-thumb">
-                  <img src="assets/images/portfolio/thumbs/shadows.webp" alt="Site Institucional Shadows"
-                    loading="lazy">
-                </div>
-                <div class="pf-slide-info">
-                  <h3 class="pf-slide-title">
-                    Site Institucional Shadows
-                  </h3>
-                  <div class="pf-tags">
-                    <span class="pf-tag">REACT JS</span>
-                    <span class="pf-tag">TYPESCRIPT</span>
-                    <span class="pf-tag">TAILWIND CSS</span>
-                    <span class="pf-tag">Site Institucional</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Slide 7 -->
-              <div class="pf-slide" data-index="6" tabindex="0" role="button"
-                aria-label="Abrir detalhes: Landing Page Neymar">
-                <div class="pf-slide-thumb">
-                  <img src="assets/images/portfolio/thumbs/neymar.png" alt="Landing Page Neymar" loading="lazy">
-                </div>
-                <div class="pf-slide-info">
-                  <h3 class="pf-slide-title">
-                    Landing Page Neymar
-                  </h3>
-                  <div class="pf-tags">
-                    <span class="pf-tag">HTML</span>
-                    <span class="pf-tag">CSS</span>
-                    <span class="pf-tag">JAVASCRIPT</span>
-                    <span class="pf-tag">Site Institucional</span>
-                  </div>
-                </div>
-              </div>
-              <!-- Slide 8 -->
-              <div class="pf-slide" data-index="7" tabindex="0" role="button"
-                aria-label="Abrir detalhes: Landing Page FP Sellection">
-                <div class="pf-slide-thumb">
-                  <img src="assets/images/portfolio/thumbs/fpsellection.webp" alt="Landing Page FP Sellection"
-                    loading="lazy">
-                </div>
-                <div class="pf-slide-info">
-                  <h3 class="pf-slide-title">
-                    Landing Page FP Sellection
-                  </h3>
-                  <div class="pf-tags">
-                    <span class="pf-tag">HTML</span>
-                    <span class="pf-tag">CSS</span>
-                    <span class="pf-tag">JAVASCRIPT</span>
-                    <span class="pf-tag">Site Institucional</span>
-                  </div>
-                </div>
-              </div>
-              <!-- Slide 9 -->
-              <div class="pf-slide" data-index="6" tabindex="0" role="button"
-                aria-label="Abrir detalhes: Landing Page João Adibe">
-                <div class="pf-slide-thumb">
-                  <img src="assets/images/portfolio/thumbs/joaoAdibe.png" alt="Landing Page Joao Adibe" loading="lazy">
-                </div>
-                <div class="pf-slide-info">
-                  <h3 class="pf-slide-title">
-                    Landing Page Joao Adibe
-                  </h3>
-                  <div class="pf-tags">
-                    <span class="pf-tag">HTML</span>
-                    <span class="pf-tag">CSS</span>
-                    <span class="pf-tag">JAVASCRIPT</span>
-                    <span class="pf-tag">Site Institucional</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-  </div>
-
-  <!-- Arrow controls -->
-  <button class="pf-arrow pf-arrow-prev" id="pfPrev" aria-label="Projeto anterior" disabled="">
-    <i class="fas fa-chevron-left"></i>
-  </button>
-  <button class="pf-arrow pf-arrow-next" id="pfNext" aria-label="Próximo projeto">
-    <i class="fas fa-chevron-right"></i>
-  </button>
-
-  <!-- Dot bullets -->
-  <div class="pf-bullets" id="pfBullets" role="tablist" aria-label="Navegação do portfólio">
-    <button class="pf-bullet active" role="tab" data-index="0" aria-label="Projeto 1" aria-selected="true"
-      tabindex="0"></button>
-    <button class="pf-bullet" role="tab" data-index="1" aria-label="Projeto 2" aria-selected="false"
-      tabindex="-1"></button>
-    <button class="pf-bullet" role="tab" data-index="2" aria-label="Projeto 3" aria-selected="false"
-      tabindex="-1"></button>
-    <button class="pf-bullet" role="tab" data-index="3" aria-label="Projeto 4" aria-selected="false"
-      tabindex="-1"></button>
-    <button class="pf-bullet" role="tab" data-index="4" aria-label="Projeto 5" aria-selected="false"
-      tabindex="-1"></button>
-    <button class="pf-bullet" role="tab" data-index="5" aria-label="Projeto 6" aria-selected="false"
-      tabindex="-1"></button>
-    <button class="pf-bullet" role="tab" data-index="6" aria-label="Projeto 7" aria-selected="false"
-      tabindex="-1"></button>
-    <button class="pf-bullet" role="tab" data-index="7" aria-label="Projeto 8" aria-selected="false"
-      tabindex="-1"></button>
-  </div>
-  </div>
-
-  <!-- Lightbox -->
+  <!-- ============ Lightbox ============ -->
   <div class="pf-lightbox" id="pfLightbox" aria-hidden="true" role="dialog" aria-modal="true"
-    aria-label="Detalhes do projeto">
-    <button class="pf-lb-close" id="pfLbClose" aria-label="Fechar projeto">
-      <i class="fas fa-times"></i>
-    </button>
-    <button class="pf-lb-nav pf-lb-prev" id="pfLbPrev" aria-label="Projeto anterior">
-      <i class="fas fa-chevron-left"></i>
-    </button>
-    <button class="pf-lb-nav pf-lb-next" id="pfLbNext" aria-label="Próximo projeto">
-      <i class="fas fa-chevron-right"></i>
-    </button>
+    aria-labelledby="pfLbTitle">
+    <button class="pf-lb-close" id="pfLbClose" type="button" aria-label="Fechar projeto">✕</button>
+    <button class="pf-lb-nav pf-lb-prev" id="pfLbPrev" type="button" aria-label="Projeto anterior">←</button>
+    <button class="pf-lb-nav pf-lb-next" id="pfLbNext" type="button" aria-label="Próximo projeto">→</button>
+
     <div class="pf-lb-inner">
       <div class="pf-lb-images" id="pfLbImages"></div>
-      <div class="pf-lb-details">
+      <div class="pf-lb-body">
         <span class="pf-lb-category" id="pfLbCategory"></span>
         <h2 class="pf-lb-title" id="pfLbTitle"></h2>
         <p class="pf-lb-desc" id="pfLbDesc"></p>
+        <dl class="pf-lb-meta" id="pfLbMeta"></dl>
         <div class="pf-lb-tags" id="pfLbTags"></div>
-        <div class="pf-lb-techs" id="pfLbTechs"></div>
-        <a href="javascript:void(0);" class="pf-lb-online" id="pfLbOnline" target="_blank" rel="noopener noreferrer">
-          <i class="far fa-eye"></i> Ver projeto online
-        </a>
+        <div class="pf-lb-actions" id="pfLbActions"></div>
       </div>
     </div>
   </div>
 
-  <!-- Ver mais button -->
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-12">
-        <div class="case-study-btn text-center mt--60 mb--60 move-up wow">
-          <a class="axil-button btn-large btn-xxl btn-transparent" href="https://github.com/gpm0x?tab=repositories"
-            target="_blank"><span class="button-text">ver mais
-              projetos</span><span class="button-icon"></span></a>
-        </div>
-      </div>
-    </div>
-  </div>
-  </div>
-  <!-- End Portfolio Area -->
-
-  <!-- Start Testimonial Area -->
-  <div class="axil-testimonial-area ax-section-gap bg-color-purple-white">
-    <div class="container">
-      <div class="row justify-content-between align-items-center">
-        <div class="col-12 col-lg-5">
-          <img src="assets/images/benefits/img-benefits.webp" alt="Benefícios dos serviços" width="1025" height="925"
-            class="img-fluid mb-4" loading="lazy">
-        </div>
-        <div class="col-12 col-lg-6">
-          <div class="section-title text-start">
-            <span class="sub-title extra05-color wow" data-splitting="">benefícios</span>
-            <h2 class="title wow" data-splitting="">
-              Impulsione seu negócio
-            </h2>
-            <p class="subtitle-2 wow" data-splitting="">
-              Sites e sistemas eficientes, confiáveis e otimizados para
-              gerar resultados reais para seu negócio.
-            </p>
-
-            <ul class="liststyle list-icon list-benefits d-flex flex-column gap-4 mt-5">
-              <li class="wow" data-splitting="">
-                <div class="title-item">
-                  <i class="far fa-check-circle"></i>
-                  <b>SEO (Search Engine Optimization)</b>
-                </div>
-                <p>
-                  Seus projetos no topo do Google de forma orgânica sem
-                  custos adicionais, alcançando mais clientes.
-                </p>
-              </li>
-              <li class="wow" data-splitting="">
-                <div class="title-item">
-                  <i class="far fa-check-circle"></i>
-                  <b>Alta performance</b>
-                </div>
-                <p>
-                  Sites rápidos e responsivos, oferecendo a melhor
-                  experiência.
-                </p>
-              </li>
-              <li class="wow" data-splitting="">
-                <div class="title-item">
-                  <i class="far fa-check-circle"></i>
-                  <b>Segurança reforçada</b>
-                </div>
-                <p>
-                  Proteção contra ataques e vulnerabilidades, seus dados
-                  sempre seguros.
-                </p>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="row">
-        <div class="col-lg-12">
-          <div class="axil-followers">
-            <ul class="followers-list justify-content-md-center">
-              <li class="youtube">
-                <a href="javascript:void(3);" style="cursor: inherit"><i class="fab fa-instagram"></i><span><span
-                      class="stat-count" data-target="301">0</span> seguidores</span></a>
-              </li>
-              <li class="Github">
-                <a href="javascript:void(3);" style="cursor: inherit"><i class="fab fa-github"></i><span>+<span
-                      class="stat-count" data-target="30">0</span> projetos</span></a>
-              </li>
-              <li class="linkedin">
-                <a href="javascript:void(3);" style="cursor: inherit"><i class="fa fa-laptop"></i><span>+<span
-                      class="stat-count" data-target="5">0</span> anos de experiência</span></a>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <!-- End Testimonial Area -->
-
-  <!-- Start Call To Action -->
-  <div id="contato" class="axil-call-to-action-area shape-position ax-section-gap theme-gradient">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-12">
-          <div class="axil-call-to-action">
-            <div class="section-title text-center">
-              <span class="sub-title extra04-color wow" data-splitting="">entre em contato</span>
-              <h2 class="title wow text-balance" data-splitting="">
-                Vamos iniciar o seu projeto?
-              </h2>
-              <a class="axil-button btn-large btn-transparent"
-                href="https://wa.me/5511954802686?text=Ol%C3%A1!%2C%20Tudo%20bem%3F%0AGostaria%20de%20solicitar%20um%20or%C3%A7amento%3F"
-                target="_blank"><span class="button-text">Solicitar um orçamento</span><span
-                  class="button-icon"></span></a>
-              <div class="callto-action">
-                <span class="text wow" data-splitting="">Ou me chame no WhatsApp</span>
-                <span class="wow" data-splitting=""><i class="fab fa-whatsapp"></i>
-                  <a href="https://wa.me/5511954802686?text=Ol%C3%A1!%2C%20Tudo%20bem%3F%0AGostaria%20de%20solicitar%20um%20or%C3%A7amento%3F"
-                    target="_blank">(11) 95480-2686</a></span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="shape-group">
-      <div class="shape shape-01">
-        <i class="icon icon-shape-14"></i>
-      </div>
-      <div class="shape shape-02">
-        <i class="icon icon-shape-09"></i>
-      </div>
-      <div class="shape shape-03">
-        <i class="icon icon-shape-10"></i>
-      </div>
-      <div class="shape shape-04">
-        <i class="icon icon-shape-11"></i>
-      </div>
-    </div>
-  </div>
-  <!-- End Call To Action -->
-
-  <!-- Start Contact Area  -->
-  <div class="axil-contact-area ax-section-gap bg-color-lightest" id="sobre">
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-lg-6 col-xl-6 col-md-12 col-12">
-          <div class="axil-contact-address">
-            <div class="section-title text-start">
-              <span class="sub-title extra10-color wow" data-splitting="">sobre mim</span>
-              <h2 class="title wow" data-splitting="">
-                <span style="text-wrap: balance">Gabriel Mota - Desenvolvedor Web Full Stack</span>
-              </h2>
-            </div>
-            <p class="text-justify">
-              Com mais de 5 anos de experiência em desenvolvimento de sites, ajudo empresas e profissionais autônomos a
-              transformar ideias em soluções digitais completas — funcionais, modernas e visualmente impactantes. Do
-              design à implementação dos sistemas que sustentam cada projeto, meu foco é garantir desempenho,
-              usabilidade, segurança e uma experiência agradável para o usuário, aliando estética e eficiência em cada
-              detalhe.
-            </p>
-
-            <p>
-              Atuo com clientes de diferentes portes e segmentos, sempre
-              com o mesmo compromisso: entregar valor real por meio da
-              tecnologia. Em projetos maiores, trabalho em conjunto com
-              parceiros de confiança — designers, programadores e editores
-              de vídeo — para garantir um resultado à altura.
-            </p>
-          </div>
-        </div>
-        <div
-          class="col-lg-6 col-xl-5 offset-xl-1 col-md-12 col-12 mt_md--40 mt_sm--30 text-center d-flex align-items-center">
-          <div class="img-contact justify-content-center">
-            <img src="assets/images/slider/gabriel1.png" alt="Gabriel Mota - Desenvolvedor Web" width="600" height="600"
-              class="img-about-sec img-fluid" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <!-- End Contact Area  -->
-  </main>
-  <!-- End Page Wrapper -->
-
-  <footer class="axil-footer-area bg-color-lightest">
-    <!-- Start Copyright -->
-    <div class="copyright copyright-default">
-      <div class="container">
-        <!-- Social Icons Footer -->
-        <div class="row pb-3">
-          <div class="col-12">
-            <div class="text-center">
-              <ul class="axil-social-icons d-flex liststyle align-items-center justify-content-center">
-                <li>
-                  <a href="https://www.instagram.com/devgabriux/" target="_blank" rel="noopener"
-                    aria-label="Visite meu perfil no Instagram"><i class="fab fa-instagram"></i></a>
-                </li>
-                <li>
-                  <a href="https://www.linkedin.com/in/gabriel-mota-5a0a80353/" target="_blank" rel="noopener"
-                    aria-label="Visite meu perfil no LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                </li>
-                <li>
-                  <a href="https://www.youtube.com/@devgabriux" target="_blank" rel="noopener"
-                    aria-label="Acesse meu canal no YouTube"><i class="fab fa-youtube"></i></a>
-                </li>
-                <li>
-                  <a href="https://github.com/gpm0x" target="_blank" rel="noopener" aria-label="Acesse meu GitHub"><i
-                      class="fab fa-github"></i></a>
-                </li>
-                <li>
-                  <a href="https://wa.me/5511954802686?text=Ol%C3%A1!%2C%20Tudo%20bem%3F%0AGostaria%20de%20solicitar%20um%20or%C3%A7amento%3F"
-                    target="_blank" rel="noopener" aria-label="Entre em contato pelo WhatsApp"><i
-                      class="fab fa-whatsapp"></i></a>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-        <!-- End Social Icons Footer -->
-        <div class="row row--0 ptb--20 axil-basic-thine-line" style="padding-bottom: 100px">
-          <div class="col-lg-6 col-md-6 col-sm-12 col-12">
-            <div class="inner text-center text-md-start">
-              <p class="mb-0"> 2026. Todos os direitos reservados.</p>
-              <p>SoftTech Inovations</p>
-              <p>Desenvolvimento Web & Soluções Digitais</p>
-              <p>Taboão da Serra - SP, Brasil</p>
-            </div>
-          </div>
-          <div class="col-lg-6 col-md-6 col-sm-12 col-12">
-            <div class="quick-contact text-center text-lg-end">
-              <small>Atendimento 100% online para todo o Brasil.</small>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- End Copyright -->
-  </footer>
-  </div>
-
-  <!-- Whatsapp -->
-  <div class="whatsapp-group">
-    <div class="shadow-lg rounded-pill d-flex align-items-center p-2 position-relative whatsapp-card">
-      <img src="assets/images/about/gabriel.png" width="40" height="40" alt="Gabriel Mota - Atendente"
-        class="whatsapp-avatar me-2" loading="lazy">
-      <div class="flex-grow-1 text-white">
-        <p class="mb-0 fw-bold" style="
-              text-shadow: 0 1px 1px rgba(0, 0, 0, 0.6);
-              font-size: 0.9rem;
-              color: #fff;
-              line-height: 16px;
-            ">
-          Gabriel Mota
-        </p>
-        <p class="mb-0" style="font-size: 0.75rem; color: #fff; line-height: 16px">
-          Contato via WhatsApp
-        </p>
-      </div>
-      <img src="assets/images/icons/whatsapp-icon.svg" alt="Ícone WhatsApp" width="25" height="25" class="whatsapp-icon"
-        loading="lazy">
-    </div>
-
-    <!-- Chat que aparece no hover -->
-    <div class="whatsapp-chat bg-white rounded shadow mt-2">
-      <div class="p-2 rounded small text-muted" style="background: #eee">
-        <span>Olá! Como posso te ajudar?</span>
-      </div>
-      <textarea id="whatsappMessage" class="form-control mt-2 small" rows="3" placeholder="Digite sua mensagem..."
-        style="font-size: 14px"></textarea>
-      <button id="sendMessageBtn" class="btn btn-success btn-sm mt-2 ms-auto d-block px-3">
-        Enviar
-      </button>
-    </div>
-  </div>
-
-  <script>
-    document
-      .getElementById("sendMessageBtn")
-      .addEventListener("click", function () {
-        const message = document
-          .getElementById("whatsappMessage")
-          .value.trim();
-        if (message) {
-          const encoded = encodeURIComponent(message);
-          window.open(
-            `https://wa.me/5511954802686?text=Ol%C3%A1!%2C%20Tudo%20bem%3F%0AGostaria%20de%20solicitar%20um%20or%C3%A7amento%3F{encoded}`,
-            "_blank",
-          );
-        }
-      });
-  </script>
-  <!-- Stats Count-Up Animation -->
-  <script>
-    (function () {
-      var counts = document.querySelectorAll('.stat-count');
-      if (!counts.length) return;
-
-      function animateCount(el) {
-        var target = parseInt(el.getAttribute('data-target'), 10);
-        var duration = 1800;
-        var start = null;
-        function step(ts) {
-          if (!start) start = ts;
-          var progress = Math.min((ts - start) / duration, 1);
-          var eased = 1 - Math.pow(1 - progress, 3);
-          el.textContent = Math.round(eased * target);
-          if (progress < 1) requestAnimationFrame(step);
-        }
-        requestAnimationFrame(step);
-      }
-
-      var observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            counts.forEach(animateCount);
-            observer.disconnect();
-          }
-        });
-      }, { threshold: 0.4 });
-
-      var section = document.querySelector('.axil-followers');
-      if (section) observer.observe(section);
-    })();
-  </script>
-  <!-- JS ============================================ -->
-
-  <!-- Modernizer JS -->
-  <script defer="" src="assets/js/vendor/modernizr.min.js"></script>
-  <!-- jQuery JS -->
-  <script defer="" src="assets/js/vendor/jquery.js"></script>
-  <!-- Bootstrap JS -->
-  <script defer="" src="assets/js/vendor/bootstrap.min.js"></script>
-  <script defer="" src="assets/js/waypoints.min.js"></script>
-  <script defer="" src="assets/js/wow.js"></script>
-  <script defer="" src="assets/js/counterup.js"></script>
-  <script defer="" src="assets/js/imagesloaded.js"></script>
-  <script defer="" src="assets/js/isotope.js"></script>
-  <script defer="" src="assets/js/tilt.js"></script>
-  <script defer="" src="assets/js/anime.js"></script>
-  <script defer="" src="assets/js/tweenmax.js"></script>
-  <script defer="" src="assets/js/slipting.js"></script>
-  <script defer="" src="assets/js/scrollmagic.js"></script>
-  <script defer="" src="assets/js/addindicators.js"></script>
-  <script defer="" src="assets/js/slick.js"></script>
-  <script defer="" src="assets/js/youtube.js"></script>
-  <script defer="" src="assets/js/countdown.js"></script>
-  <script defer="" src="assets/js/scrollup.js"></script>
-  <script defer="" src="assets/js/vendor/lenis.min.js"></script>
-
-  <!-- Plugins JS -->
-  <script defer="" src="assets/js/plugins/plugins.min.js"></script>
-  <!-- Main JS -->
-  <script defer="" src="assets/js/main.js"></script>
-
-  <script>
-    function playAnimation() {
-      gsap.set("#logo", { opacity: 1 });
-      const tl = gsap.timeline();
-
-      // Reset inicial
-      gsap.set(["#shape1", "#shape2", "#shape3", "#shape4"], {
-        opacity: 0,
-        scale: 0.3,
-        rotation: -180,
-      });
-
-      gsap.set("#mainText", { opacity: 0, x: -50 });
-      gsap.set("#subText", { opacity: 0, y: 20 });
-      gsap.set("#subText2", { opacity: 0, y: 20 });
-      gsap.set("#bg-rect", { scale: 0.8, opacity: 0 });
-
-      // Animação do fundo
-      tl.to("#bg-rect", {
-        scale: 1,
-        opacity: 1,
-        duration: 0.6,
-        ease: "back.out(1.7)",
-      });
-
-      // Animação das formas do W (uma por vez)
-      tl.to(
-        "#shape4",
-        {
-          opacity: 1,
-          scale: 1,
-          rotation: 0,
-          duration: 0.5,
-          ease: "back.out(2)",
-        },
-        "+=0.2",
-      );
-
-      tl.to(
-        "#shape3",
-        {
-          opacity: 1,
-          scale: 1,
-          rotation: 0,
-          duration: 0.5,
-          ease: "back.out(2)",
-        },
-        "-=0.3",
-      );
-
-      tl.to(
-        "#shape2",
-        {
-          opacity: 1,
-          scale: 1,
-          rotation: 0,
-          duration: 0.5,
-          ease: "back.out(2)",
-        },
-        "-=0.3",
-      );
-
-      tl.to(
-        "#shape1",
-        {
-          opacity: 1,
-          scale: 1,
-          rotation: 0,
-          duration: 0.5,
-          ease: "back.out(2)",
-        },
-        "-=0.3",
-      );
-
-      // Animação do texto principal
-      tl.to(
-        "#mainText",
-        {
-          opacity: 1,
-          x: 0,
-          duration: 0.8,
-          ease: "power3.out",
-        },
-        "-=0.3",
-      );
-
-      // Animação do subtítulo
-      tl.to(
-        "#subText",
-        {
-          opacity: 1,
-          y: 0,
-          duration: 0.6,
-          ease: "power2.out",
-        },
-        "-=0.4",
-      );
-
-      tl.to(
-        "#subText2",
-        {
-          opacity: 1,
-          y: 0,
-          duration: 0.6,
-          ease: "power2.out",
-        },
-        "-=0.5",
-      );
-
-      // Efeito de "pulso" suave no final
-      tl.to("#logo", {
-        scale: 1.02,
-        duration: 0.3,
-        ease: "power1.inOut",
-        yoyo: true,
-        repeat: 1,
-      });
-    }
-
-    // Executa a animação ao carregar
-    document.addEventListener("DOMContentLoaded", () => {
-      setTimeout(playAnimation, 300);
-    });
-  </script>
-
-  <!-- Intro Loader Animation -->
-  <script>
-    (function () {
-      document.addEventListener('DOMContentLoaded', function () {
-        var loader = document.getElementById('page-loader');
-        if (!loader || typeof gsap === 'undefined') return;
-
-        var plContent = loader.querySelector('.pl-content');
-        var plLogoWrap = document.getElementById('plLogoWrap');
-        var plName = document.getElementById('plName');
-        var plLine = document.getElementById('plLine');
-        var plSubtitle = document.getElementById('plSubtitle');
-        var plCounter = document.getElementById('plCounter');
-        var plCount = document.getElementById('plCount');
-        var panelTop = loader.querySelector('.pl-panel--top');
-        var panelBottom = loader.querySelector('.pl-panel--bottom');
-        var count = { val: 0 };
-
-        var tl = gsap.timeline();
-
-        // Logo fade + scale in
-        tl.to(plLogoWrap, { opacity: 1, scale: 1, duration: 0.9, ease: 'power3.out' }, 0.15);
-
-        // Name slide up
-        tl.to(plName, { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out' }, 0.6);
-
-        // Purple line expand
-        tl.to(plLine, { width: 160, duration: 0.75, ease: 'power2.out' }, 1.0);
-
-        // Subtitle fade up
-        tl.to(plSubtitle, { opacity: 1, y: 0, duration: 0.7, ease: 'power2.out' }, 1.2);
-
-        // Counter appear
-        tl.to(plCounter, { opacity: 1, duration: 0.4, ease: 'power2.out' }, 1.0);
-
-        // Counter count 0 → 100
-        tl.to(count, {
-          val: 100,
-          duration: 1.65,
-          ease: 'power1.inOut',
-          onUpdate: function () {
-            plCount.textContent = Math.round(count.val);
-          }
-        }, 1.0);
-
-        // Fade out all intro content (count ends at 1.0+1.65=2.65, pause ~0.3s)
-        tl.to([plContent, plCounter], { opacity: 0, duration: 0.5, ease: 'power2.in' }, 2.95);
-
-        // Curtain split — top panel up, bottom panel down
-        tl.to(panelTop, { y: '-100%', duration: 1.1, ease: 'power4.inOut' }, 3.25);
-        tl.to(panelBottom, { y: '100%', duration: 1.1, ease: 'power4.inOut' }, 3.25);
-
-        // Cleanup
-        tl.call(function () {
-          document.body.classList.remove('is-loading');
-          loader.style.display = 'none';
-          loader.setAttribute('aria-hidden', 'true');
-        }, null, 4.45);
-      });
-    })();
-  </script>
-
-  <!-- Portfolio Carousel & Lightbox -->
-  <script>
-    document.addEventListener("DOMContentLoaded", function () {
-      // ─────────────────────────────────────────
-      // Project data
-      // ─────────────────────────────────────────
-      var pfData = [
-        {
-          title: "Clube do Livro - Plataforma de Assinatura de Livros",
-          description:
-            "Projeto Cliente: Clube do Livro, plataforma de assinatura de livros.",
-          category: "Projeto Cliente",
-          tags: ["Projeto Cliente", "Animações", "Página de Vendas  "],
-          techs: [
-            { icon: "fab fa-css3-alt", label: "CSS" },
-            { icon: "fab fa-html5", label: "HTML5" },
-            { icon: "fab fa-js", label: "JavaScript" },
-          ],
-          url: "https://clubedoslivros.vercel.app/",
-          images: ["assets/images/portfolio/thumbs/clubedolivro.webp"],
-        },
-        {
-          title: "Página de vendas do DIETAI",
-          description:
-            "Página de vendas moderna para o DIETAI, desenvolvida com React, TypeScript e Tailwind CSS, focada em performance e conversão.",
-          category: "Página de Vendas",
-          tags: ["React JS", "TypeScript", "Tailwind CSS", "Página de Vendas"],
-          techs: [
-            { icon: "fab fa-react", label: "React JS" },
-            { icon: "fab fa-js", label: "TypeScript" },
-            { icon: "fas fa-wind", label: "Tailwind CSS" },
-          ],
-          url: "https://dietai-pearl.vercel.app/",
-          images: ["assets/images/portfolio/thumbs/dietal.webp"],
-        },
-
-        {
-          title: "E-commerce",
-          description:
-            "Loja virtual desenvolvida na plataforma Yampi com tema customizado, design responsivo e foco na experiência de compra.",
-          category: "E-commerce",
-          tags: ["E-commerce", "Tema Customizado", "Yampi"],
-          techs: [
-            { icon: "fas fa-shopping-cart", label: "E-commerce" },
-            { icon: "fas fa-palette", label: "Tema Customizado" },
-            { icon: "fas fa-store", label: "Yampi" },
-          ],
-          url: "https://liviatupinamba.com.br",
-          images: ["assets/images/portfolio/thumbs/ecommerce.webp"],
-        },
-
-        {
-          title: "Portfólio Eliel Nicolas",
-          description:
-            "Portfólio profissional desenvolvido em React JS, TypeScript e Tailwind CSS, com foco em apresentação de projetos e experiência do usuário.",
-          category: "Portfólio",
-          tags: ["React JS", "TypeScript", "Tailwind CSS", "Portfólio"],
-          techs: [
-            { icon: "fab fa-react", label: "React JS" },
-            { icon: "fab fa-js", label: "TypeScript" },
-            { icon: "fas fa-wind", label: "Tailwind CSS" },
-          ],
-          url: "https://elielnicolas.vercel.app/",
-          images: ["assets/images/portfolio/thumbs/elielnicolas.webp"],
-        },
-
-        {
-          title: "Site Institucional GlobalBank",
-          description:
-            "Site institucional moderno para empresa do setor financeiro, desenvolvido com React JS, TypeScript e Tailwind CSS.",
-          category: "Site Institucional",
-          tags: ["React JS", "TypeScript", "Tailwind CSS", "Site Institucional"],
-          techs: [
-            { icon: "fab fa-react", label: "React JS" },
-            { icon: "fab fa-js", label: "TypeScript" },
-            { icon: "fas fa-wind", label: "Tailwind CSS" },
-          ],
-          url: "https://globalbankai.vercel.app/",
-          images: ["assets/images/portfolio/thumbs/globalbank.webp"],
-        },
-
-        {
-          title: "Site Institucional Shadows",
-          description:
-            "Website corporativo desenvolvido com tecnologias modernas, oferecendo alta performance e visual profissional.",
-          category: "Site Institucional",
-          tags: ["React JS", "TypeScript", "Tailwind CSS", "Site Institucional"],
-          techs: [
-            { icon: "fab fa-react", label: "React JS" },
-            { icon: "fab fa-js", label: "TypeScript" },
-            { icon: "fas fa-wind", label: "Tailwind CSS" },
-          ],
-          url: "https://shadows-esports.vercel.app/#",
-          images: ["assets/images/portfolio/thumbs/shadows.webp"],
-        },
-
-        {
-          title: "Landing Page Neymar",
-          description:
-            "Landing page inspirada no atleta Neymar, desenvolvida com React JS, TypeScript e Tailwind CSS.",
-          category: "Landing Page",
-          tags: ["React JS", "TypeScript", "Tailwind CSS", "Landing Page"],
-          techs: [
-            { icon: "fab fa-html5", label: "HTML" },
-            { icon: "fab fa-css3", label: "CSS" },
-            { icon: "fab fa-js", label: "JavaScript" },
-          ],
-          url: "https://neymarsantos.vercel.app/",
-          images: ["assets/images/portfolio/thumbs/neymar.png"],
-        },
-
-        {
-          title: "Landing Page FP SELLECTION",
-          description:
-            "Landing page moderna desenvolvida para apresentação pessoal e conversão, utilizando React JS, TypeScript e Tailwind CSS.",
-          category: "Landing Page",
-          tags: ["HTML", "CSS", "JavaScript", "Landing Page"],
-          techs: [
-            { icon: "fab fa-html5", label: "HTML" },
-            { icon: "fab fa-css3", label: "CSS" },
-            { icon: "fab fa-js", label: "JavaScript" },
-          ],
-          url: "https://joaoadibe.vercel.app/",
-          images: ["assets/images/portfolio/thumbs/fpsellection.webp"],
-        },
-        {
-          title: "Landing Page João Adibe",
-          description:
-            "Landing page moderna desenvolvida para apresentação pessoal e conversão, utilizando React JS, TypeScript e Tailwind CSS.",
-          category: "Landing Page",
-          tags: ["React JS", "TypeScript", "Tailwind CSS", "Landing Page"],
-          techs: [
-            { icon: "fab fa-html5", label: "HTML" },
-            { icon: "fab fa-css3", label: "CSS" },
-            { icon: "fab fa-js", label: "JavaScript" },
-          ],
-          url: "https://joaoadibe.vercel.app/",
-          images: ["assets/images/portfolio/thumbs/joaoAdibe.png"],
-        },
-      ];
-      // ─────────────────────────────────────────
-      // Carousel
-      // ─────────────────────────────────────────
-      var track = document.getElementById("pfCarouselTrack");
-      var viewport = track.parentElement;
-      var prevBtn = document.getElementById("pfPrev");
-      var nextBtn = document.getElementById("pfNext");
-      var bullets = document.querySelectorAll(".pf-bullet");
-      var currentIdx = 0;
-      var animating = false;
-
-      function getSlideStep() {
-        var slide = track.querySelector(".pf-slide");
-        if (!slide) return 404;
-        var gap = 24;
-        try {
-          gap = parseFloat(window.getComputedStyle(track).gap) || 24;
-        } catch (e) { }
-        return slide.offsetWidth + gap;
-      }
-
-      function getMaxX() {
-        return -(track.scrollWidth - viewport.offsetWidth);
-      }
-
-      // Real last navigable index based on available scroll distance
-      function getLastValidIdx() {
-        var step = getSlideStep();
-        if (!step) return pfData.length - 1;
-        var maxScroll = -getMaxX(); // positive px available to scroll
-        return Math.min(pfData.length - 1, Math.ceil(maxScroll / step));
-      }
-
-      // Show only bullets that map to a reachable position
-      function updateBulletVisibility() {
-        var last = getLastValidIdx();
-        bullets.forEach(function (b, i) {
-          b.style.display = i <= last ? "" : "none";
-        });
-      }
-
-      function goToSlide(idx, instant) {
-        if (animating && !instant) return;
-        var last = getLastValidIdx();
-        if (idx < 0) idx = 0;
-        if (idx > last) idx = last;
-        currentIdx = idx;
-        animating = true;
-
-        var x = -currentIdx * getSlideStep();
-        var maxX = getMaxX();
-        if (x < maxX) x = maxX;
-
-        if (instant) {
-          gsap.set(track, { x: x });
-          animating = false;
-        } else {
-          gsap.to(track, {
-            x: x,
-            duration: 0.72,
-            ease: "power3.out",
-            onComplete: function () {
-              animating = false;
-            },
-          });
-        }
-
-        bullets.forEach(function (b, i) {
-          var isActive = i === currentIdx;
-          b.classList.toggle("active", isActive);
-          b.setAttribute("aria-selected", isActive ? "true" : "false");
-          b.setAttribute("tabindex", isActive ? "0" : "-1");
-        });
-        prevBtn.disabled = currentIdx === 0;
-        nextBtn.disabled = currentIdx >= last;
-      }
-
-      prevBtn.addEventListener("click", function () {
-        goToSlide(currentIdx - 1);
-        startAutoplay();
-      });
-      nextBtn.addEventListener("click", function () {
-        goToSlide(currentIdx + 1);
-        startAutoplay();
-      });
-
-      bullets.forEach(function (b) {
-        b.addEventListener("click", function () {
-          goToSlide(parseInt(this.dataset.index));
-          startAutoplay();
-        });
-      });
-
-      // Keyboard nav on carousel
-      document.querySelectorAll(".pf-slide").forEach(function (slide) {
-        slide.addEventListener("keydown", function (e) {
-          if (e.key === "Enter" || e.key === " ") {
-            e.preventDefault();
-            openLightbox(parseInt(this.dataset.index));
-          }
-        });
-      });
-
-      // ─── Drag (mouse + touch) ───
-      var dragStartX = 0,
-        isDragging = false,
-        dragMoved = false,
-        trackBaseX = 0;
-
-      function onDragStart(clientX) {
-        isDragging = true;
-        dragMoved = false;
-        dragStartX = clientX;
-        trackBaseX = gsap.getProperty(track, "x") || 0;
-        gsap.killTweensOf(track);
-        viewport.classList.add("is-dragging");
-        stopAutoplay();
-      }
-
-      function onDragMove(clientX) {
-        if (!isDragging) return;
-        var dx = clientX - dragStartX;
-        if (Math.abs(dx) > 6) dragMoved = true;
-        var newX = trackBaseX + dx;
-        var maxX = getMaxX();
-        if (newX > 0) newX = newX * 0.2;
-        if (newX < maxX) newX = maxX + (newX - maxX) * 0.2;
-        gsap.set(track, { x: newX });
-      }
-
-      function onDragEnd(clientX) {
-        if (!isDragging) return;
-        isDragging = false;
-        viewport.classList.remove("is-dragging");
-        var dx = clientX - dragStartX;
-        if (Math.abs(dx) > 60) {
-          goToSlide(dx < 0 ? currentIdx + 1 : currentIdx - 1);
-        } else {
-          goToSlide(currentIdx);
-        }
-        startAutoplay();
-      }
-
-      // Mouse drag
-      track.addEventListener("mousedown", function (e) {
-        e.preventDefault();
-        onDragStart(e.clientX);
-      });
-      window.addEventListener("mousemove", function (e) {
-        onDragMove(e.clientX);
-      });
-      window.addEventListener("mouseup", function (e) {
-        onDragEnd(e.clientX);
-      });
-
-      // Touch drag
-      track.addEventListener(
-        "touchstart",
-        function (e) {
-          onDragStart(e.touches[0].clientX);
-        },
-        { passive: true },
-      );
-      track.addEventListener(
-        "touchmove",
-        function (e) {
-          onDragMove(e.touches[0].clientX);
-        },
-        { passive: true },
-      );
-      track.addEventListener(
-        "touchend",
-        function (e) {
-          onDragEnd(e.changedTouches[0].clientX);
-        },
-        { passive: true },
-      );
-
-      // Resize
-      var resizeTmr;
-      window.addEventListener("resize", function () {
-        clearTimeout(resizeTmr);
-        resizeTmr = setTimeout(function () {
-          updateBulletVisibility();
-          goToSlide(currentIdx, true);
-        }, 120);
-      });
-
-      updateBulletVisibility();
-      goToSlide(0, true);
-
-      // ─── Autoplay ───
-      var autoplayTimer = null;
-
-      function startAutoplay() {
-        clearInterval(autoplayTimer);
-        autoplayTimer = setInterval(function () {
-          var last = getLastValidIdx();
-          goToSlide(currentIdx >= last ? 0 : currentIdx + 1);
-        }, 5000);
-      }
-
-      function stopAutoplay() {
-        clearInterval(autoplayTimer);
-      }
-
-      startAutoplay();
-
-      // ─────────────────────────────────────────
-      // Lightbox
-      // ─────────────────────────────────────────
-      var lightbox = document.getElementById("pfLightbox");
-      var lbClose = document.getElementById("pfLbClose");
-      var lbPrevBtn = document.getElementById("pfLbPrev");
-      var lbNextBtn = document.getElementById("pfLbNext");
-      var lbImages = document.getElementById("pfLbImages");
-      var lbCategory = document.getElementById("pfLbCategory");
-      var lbTitle = document.getElementById("pfLbTitle");
-      var lbDesc = document.getElementById("pfLbDesc");
-      var lbTagsEl = document.getElementById("pfLbTags");
-      var lbTechsEl = document.getElementById("pfLbTechs");
-      var lbOnline = document.getElementById("pfLbOnline");
-      var lbDetails = lightbox.querySelector(".pf-lb-details");
-      var lbInner = lightbox.querySelector(".pf-lb-inner");
-      var lbCurrentIdx = 0;
-
-      function buildTagsHTML(tags) {
-        return tags
-          .map(function (t) {
-            return '<span class="pf-tag">' + t + "</span>";
-          })
-          .join("");
-      }
-      function buildTechsHTML(techs) {
-        return techs
-          .map(function (t) {
-            return (
-              '<div class="pf-lb-tech-icon"><i class="' +
-              t.icon +
-              '"></i><span>' +
-              t.label +
-              "</span></div>"
-            );
-          })
-          .join("");
-      }
-      function buildImgsHTML(data) {
-        return data.images
-          .map(function (src) {
-            return (
-              '<img src="' +
-              src +
-              '" alt="' +
-              data.title +
-              '" loading="lazy">'
-            );
-          })
-          .join("");
-      }
-
-      function populateLightbox(data) {
-        lbImages.innerHTML = buildImgsHTML(data);
-        lbCategory.textContent = data.category;
-        lbTitle.textContent = data.title;
-        lbDesc.textContent = data.description;
-        lbTagsEl.innerHTML = buildTagsHTML(data.tags);
-        lbTechsEl.innerHTML = buildTechsHTML(data.techs);
-        lbOnline.href = data.url;
-        lbPrevBtn.style.display = lbCurrentIdx === 0 ? "none" : "";
-        lbNextBtn.style.display =
-          lbCurrentIdx >= pfData.length - 1 ? "none" : "";
-      }
-
-      function openLightbox(idx) {
-        stopAutoplay();
-        lbCurrentIdx = idx;
-        lightbox.classList.add("is-open");
-        lightbox.setAttribute("aria-hidden", "false");
-        document.body.style.overflow = "hidden";
-        document.documentElement.style.overflow = "hidden";
-
-        populateLightbox(pfData[idx]);
-        lbImages.scrollTop = 0;
-        lbDetails.scrollTop = 0;
-
-        gsap.set(lightbox, {
-          opacity: 0,
-          scale: 0.72,
-          transformOrigin: "center center",
-        });
-        gsap.to(lightbox, {
-          opacity: 1,
-          scale: 1,
-          duration: 0.55,
-          ease: "back.out(1.35)",
-        });
-      }
-
-      function closeLightbox() {
-        gsap.to(lightbox, {
-          opacity: 0,
-          scale: 0.86,
-          duration: 0.38,
-          ease: "power2.in",
-          onComplete: function () {
-            lightbox.classList.remove("is-open");
-            lightbox.setAttribute("aria-hidden", "true");
-            document.body.style.overflow = "";
-            document.documentElement.style.overflow = "";
-            startAutoplay();
-          },
-        });
-      }
-
-      function navigateLightbox(newIdx) {
-        if (newIdx < 0 || newIdx >= pfData.length) return;
-        var dir = newIdx > lbCurrentIdx ? 1 : -1;
-
-        gsap.to([lbImages, lbDetails], {
-          opacity: 0,
-          x: dir * -50,
-          duration: 0.26,
-          ease: "power2.in",
-          onComplete: function () {
-            lbCurrentIdx = newIdx;
-            populateLightbox(pfData[newIdx]);
-            lbImages.scrollTop = 0;
-            lbDetails.scrollTop = 0;
-            gsap.fromTo(
-              [lbImages, lbDetails],
-              { opacity: 0, x: dir * 50 },
-              { opacity: 1, x: 0, duration: 0.38, ease: "power2.out" },
-            );
-          },
-        });
-      }
-
-      // Open from slide click (ignore if user was dragging)
-      document.querySelectorAll(".pf-slide").forEach(function (slide, i) {
-        slide.addEventListener("click", function () {
-          if (dragMoved) {
-            dragMoved = false;
-            return;
-          }
-          openLightbox(i);
-        });
-      });
-
-      lbClose.addEventListener("click", closeLightbox);
-      lbPrevBtn.addEventListener("click", function () {
-        navigateLightbox(lbCurrentIdx - 1);
-      });
-      lbNextBtn.addEventListener("click", function () {
-        navigateLightbox(lbCurrentIdx + 1);
-      });
-
-      // Click backdrop to close
-      lightbox.addEventListener("click", function (e) {
-        if (e.target === lightbox) closeLightbox();
-      });
-
-      // Redirect wheel to correct scroll container inside lightbox
-      lightbox.addEventListener(
-        "wheel",
-        function (e) {
-          if (!lightbox.classList.contains("is-open")) return;
-          e.preventDefault();
-          e.stopPropagation();
-          var target = window.innerWidth <= 767 ? lbInner : lbImages;
-          target.scrollTop += e.deltaY;
-        },
-        { passive: false },
-      );
-
-      // Keyboard
-      document.addEventListener("keydown", function (e) {
-        if (!lightbox.classList.contains("is-open")) return;
-        if (e.key === "Escape") closeLightbox();
-        if (e.key === "ArrowLeft") navigateLightbox(lbCurrentIdx - 1);
-        if (e.key === "ArrowRight") navigateLightbox(lbCurrentIdx + 1);
-      });
-
-      // ─── Slide hover overlays ───
-      document.querySelectorAll(".pf-slide-thumb").forEach(function (thumb) {
-        var ov = document.createElement("div");
-        ov.className = "pf-slide-overlay";
-        ov.innerHTML = '<i class="fas fa-external-link-alt"></i>';
-        thumb.appendChild(ov);
-      });
-
-      // ─── Custom cursor ───
-      var cursorRing = document.querySelector(".cursor-ring");
-      var cursorDot = document.querySelector(".cursor-dot");
-      if (
-        cursorRing &&
-        cursorDot &&
-        window.matchMedia("(pointer: fine)").matches
-      ) {
-        gsap.set([cursorRing, cursorDot], { xPercent: -50, yPercent: -50 });
-        document.addEventListener("mousemove", function (e) {
-          gsap.to(cursorDot, {
-            x: e.clientX,
-            y: e.clientY,
-            duration: 0.06,
-            overwrite: true,
-          });
-          gsap.to(cursorRing, {
-            x: e.clientX,
-            y: e.clientY,
-            duration: 0.26,
-            ease: "power2.out",
-            overwrite: true,
-          });
-          cursorRing.classList.add("is-visible");
-          cursorDot.classList.add("is-visible");
-        });
-        document.addEventListener("mouseleave", function () {
-          cursorRing.classList.remove("is-visible");
-          cursorDot.classList.remove("is-visible");
-        });
-      }
-    });
-  </script>
+  <script src="assets/js/gm.js?v=3.1.6" defer></script>
 </body>
 
 </html>
