@@ -3,28 +3,28 @@
 
 <head>
   <meta charset="utf-8">
-  <title>Gabriel Mota — Criação de Sites, Landing Pages e Sistemas</title>
+  <title>Gabriel Mota | Empresas e produtos com inteligência artificial</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0b0a">
+  <meta name="theme-color" content="#ffffff">
 
   <link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.ico">
 
   <!-- SEO -->
   <meta name="description"
-    content="Desenvolvedor web full stack. Crio sites, landing pages, e-commerces e sistemas sob medida — rápidos, seguros e otimizados para o Google.">
+    content="Construo empresas e produtos com inteligência artificial. Fundador do SalonAI e CTO do DietAI.">
   <meta name="author" content="Gabriel Mota">
   <meta name="robots" content="index, follow">
   <meta name="language" content="pt-br">
   <link rel="canonical" href="https://www.gabrielmota.dev/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Gabriel Mota — Criação de Sites, Landing Pages e Sistemas">
+  <meta property="og:title" content="Gabriel Mota | Empresas e produtos com inteligência artificial">
   <meta property="og:description"
-    content="Desenvolvedor web full stack. Crio sites, landing pages, e-commerces e sistemas sob medida — rápidos, seguros e otimizados para o Google.">
+    content="Construo empresas e produtos com inteligência artificial. Fundador do SalonAI e CTO do DietAI.">
   <meta property="og:url" content="https://www.gabrielmota.dev">
   <meta property="og:site_name" content="Gabriel Mota">
   <meta property="og:email" content="fala@gabrielmota.dev">
-  <meta property="og:image" content="https://gabrielmota.dev/assets/images/slider/gabriel1.png">
+  <meta property="og:image" content="https://gabrielmota.dev/assets/images/gabriel1.png">
   <meta name="twitter:card" content="summary_large_image">
 
   <script type="application/ld+json">
@@ -33,8 +33,11 @@
       "@type": "Person",
       "name": "Gabriel Mota",
       "url": "https://www.gabrielmota.dev",
-      "jobTitle": "Desenvolvedor Web Full Stack",
-      "worksFor": { "@type": "Organization", "name": "SoftTech Inovations" },
+      "jobTitle": "Fundador do SalonAI e CTO do DietAI",
+      "worksFor": [
+        { "@type": "Organization", "name": "SalonAI" },
+        { "@type": "Organization", "name": "DietAI", "url": "https://dietai-pearl.vercel.app/" }
+      ],
       "address": { "@type": "PostalAddress", "addressLocality": "Taboão da Serra", "addressRegion": "SP", "addressCountry": "BR" },
       "sameAs": [
         "https://www.instagram.com/devgabriux/",
@@ -42,7 +45,7 @@
         "https://www.youtube.com/@devgabriux",
         "https://github.com/gpm0x"
       ],
-      "description": "Mais de 5 anos criando sites, landing pages, e-commerces e sistemas responsivos e seguros para empresas e profissionais."
+      "description": "Construtor de empresas e produtos com inteligência artificial."
     }
   </script>
 
@@ -54,7 +57,7 @@
     href="https://api.fontshare.com/v2/css?f%5B%5D=satoshi@300,400,500,700,900&f%5B%5D=erode@400&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;500;600&display=swap">
 
-  <link rel="stylesheet" href="assets/css/gm.css?v=3.1.3">
+  <link rel="stylesheet" href="assets/css/gm.css?v=8.0.0">
 
   <!-- Trinco de animação: segura os elementos que vão ser revelados antes do JS
        chegar. Se o script falhar ou demorar, o trinco abre sozinho em 2,5s e a
@@ -89,8 +92,11 @@
   <div id="loader" aria-hidden="true">
     <p class="loader-name">Gabriel Mota</p>
     <div class="loader-bar"><span></span></div>
-    <p class="loader-pct"><span data-pct>0</span>%</p>
+    <p class="loader-pct"><span data-pct>0</span><i>%</i></p>
   </div>
+
+  <!-- Progresso de leitura (preenchido pelo GSAP) -->
+  <div class="scroll-progress" aria-hidden="true"><i></i></div>
 
   <!-- ============ Header ============ -->
   <header class="site-header">
@@ -101,14 +107,14 @@
 
     <nav class="nav-links" aria-label="Navegação principal">
       <a href="#inicio">Home</a>
-      <a href="#trabalhos">Projetos</a>
       <a href="#servicos">Serviços</a>
+      <a href="#empresas">Empresas</a>
       <a href="#sobre">Sobre</a>
       <a href="#contato">Contato</a>
     </nav>
 
     <a class="nav-cta"
-      href="https://wa.me/5511966456376?text=Ol%C3%A1%2C%20Gabriel.%20Vi%20seu%20site%20e%20quero%20falar%20sobre%20um%20projeto."
+      href="https://wa.me/5511966456376?text=Ol%C3%A1%2C%20Gabriel.%20Vi%20seu%20site%20e%20quero%20conversar."
       target="_blank" rel="noopener">
       <span>Vamos conversar</span>
       <span aria-hidden="true">↗</span>
@@ -123,14 +129,15 @@
   <div class="drawer" id="drawer">
     <button class="drawer-close" type="button" aria-label="Fechar menu">✕</button>
     <nav aria-label="Navegação mobile">
-      <a href="#trabalhos"><i>01</i> Projetos</a>
+      <a href="#inicio"><i>01</i> Home</a>
       <a href="#servicos"><i>02</i> Serviços</a>
-      <a href="#sobre"><i>03</i> Sobre</a>
-      <a href="#contato"><i>04</i> Contato</a>
+      <a href="#empresas"><i>03</i> Empresas</a>
+      <a href="#sobre"><i>04</i> Sobre</a>
+      <a href="#contato"><i>05</i> Contato</a>
     </nav>
     <div class="drawer-foot">
       <a href="https://wa.me/5511966456376" target="_blank" rel="noopener">WhatsApp</a>
-      <a href="https://www.instagram.com/devgabriux/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.instagram.com/gabrielpmota_of/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://github.com/gpm0x" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/gabriel-mota-5a0a80353/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
@@ -138,761 +145,391 @@
 
   <main id="conteudo">
 
-    <!-- ============ Hero ============ -->
+    <!-- ============ Hero ============
+         Foto recortada, centralizada e saindo pela base, na frente de uma
+         tipografia gigante. Nada preso ao scroll: só a entrada e a profundidade com o mouse. -->
     <section id="inicio" class="hero">
-      <picture class="hero-picture">
-        <img class="hero-image" src="assets/images/slider/gabriel1.png"
-          alt="Gabriel Mota, desenvolvedor web full stack." width="1240" height="1240" fetchpriority="high">
-      </picture>
-      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-pin">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-orb" aria-hidden="true"></div>
+        <div class="hero-orb hero-orb--b" aria-hidden="true"></div>
 
-      <div class="shell hero-shell">
-        <div class="hero-topline">
-          <span class="availability"><i aria-hidden="true"></i> Disponível para novos projetos</span>
-          <span>Taboão da Serra · SP · Atendimento em todo o Brasil</span>
+        <!-- Tipografia gigante, atrás da foto -->
+        <div class="hero-giant" aria-hidden="true">
+          <span class="hero-giant-line"><span><b>Gabriel</b> <b class="hero-giant-azul">Mota</b></span></span>
         </div>
 
-        <div class="hero-copy">
-          <p class="hero-kicker eyebrow">Gabriel Mota — Desenvolvimento web full stack</p>
-
-          <h1 class="hero-title" aria-label="Eu entrego resultado, não promessa.">
-            <span class="hero-line hero-line--intro"><span>Eu entrego</span></span>
-            <span class="hero-line hero-line--serif"><span>resultado,</span></span>
-            <span class="hero-line hero-line--closing"><span>não <em>promessa.</em></span></span>
-          </h1>
-
-          <div class="hero-bottom">
-            <p class="hero-intro">
-              Sites, landing pages, e-commerces e sistemas sob medida. Do design à implementação —
-              com foco em desempenho, usabilidade e segurança em cada detalhe.
-            </p>
-            <div class="hero-actions">
-              <a class="button button--acid" href="#trabalhos">
-                Ver projetos <span aria-hidden="true">↓</span>
-              </a>
-              <a class="hero-link" href="#orcamento">Pedir orçamento <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
+        <!-- A foto: recortada, centralizada, apoiada na base da seção -->
+        <div class="hero-pessoa">
+          <img src="assets/images/gabriel-hero.webp" alt="Gabriel Mota, fundador do SalonAI e CTO do DietAI."
+            width="1122" height="1296" fetchpriority="high">
         </div>
 
-        <div class="hero-signature" aria-hidden="true">
-          <span>Design + código</span>
-          <span>+5 anos entregando</span>
-        </div>
-      </div>
-
-      <div class="hero-rail" aria-label="Especialidades">
-        <div class="rail-track">
-          <div class="rail-group" aria-hidden="true">
-            <span>Criação de sites</span><i></i>
-            <span>Landing pages</span><i></i>
-            <span>E-commerce</span><i></i>
-            <span>Sistemas web</span><i></i>
-            <span>Plataformas SaaS</span><i></i>
-            <span>Apps sob medida</span><i></i>
+        <div class="shell hero-shell">
+          <div class="hero-topline">
+            <span class="availability"><i aria-hidden="true"></i> Construindo SalonAI e DietAI</span>
+            <span>Taboão da Serra · SP</span>
           </div>
-          <div class="rail-group" aria-hidden="true">
-            <span>Criação de sites</span><i></i>
-            <span>Landing pages</span><i></i>
-            <span>E-commerce</span><i></i>
-            <span>Sistemas web</span><i></i>
-            <span>Plataformas SaaS</span><i></i>
-            <span>Apps sob medida</span><i></i>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- ============ Trabalhos ============ -->
-    <section id="trabalhos" class="work-section">
-      <div class="shell">
-        <header class="work-heading" data-entra>
-          <div data-item>
-            <p class="eyebrow eyebrow--dark">Selected work / 2026</p>
-            <p class="work-count">13 projetos no ar</p>
-          </div>
-          <h2 data-risca>Cases de<br><em class="section-em">sucesso.</em></h2>
-          <p class="work-lead" data-item>
-            Nada de mockup. São projetos publicados, com link para abrir e conferir.
-            Clique em qualquer card para ver os detalhes.
-          </p>
-        </header>
+          <div class="hero-stage">
+            <div class="hero-copy">
+              <p class="hero-kicker eyebrow"><span>Empresas e produtos com IA</span></p>
 
-        <div class="pf-carousel" id="pfCarousel" data-entra>
-          <div class="pf-stage-wrap" data-item>
-            <div class="pf-stage" id="pfStage" aria-live="polite" aria-roledescription="carrossel">
-              <article class="pf-slide ativo" data-slide="0" style="--project-accent:#c9a227"
-                aria-label="Projeto 01: Clube do Livro">
-                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/clubedolivro.webp"
-                  alt="Página de vendas do Clube do Livro" width="1440" height="900" loading="eager">
-                <span class="pf-slide-shade" aria-hidden="true"></span>
-                <span class="pf-slide-num" aria-hidden="true">01</span>
-                <div class="pf-slide-body">
-                  <p class="pf-slide-cat">Projeto cliente · Página de vendas</p>
-                  <h3 class="pf-slide-title">Clube do Livro</h3>
-                  <p class="pf-slide-sum">Plataforma de assinatura de livros com página de vendas animada.</p>
-                  <ul class="pf-slide-techs" aria-label="Tecnologias">
-                    <li>HTML5</li>
-                    <li>CSS</li>
-                    <li>JavaScript</li>
-                  </ul>
-                  <div class="pf-slide-links">
-                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="0">Abrir case <span
-                        aria-hidden="true">↗</span></button>
-                    <a class="pf-btn pf-btn--ghost" href="https://clubedoslivros.vercel.app/" target="_blank"
-                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
-                  </div>
-                </div>
-              </article>
-              <article class="pf-slide" data-slide="1" style="--project-accent:#2aaa4a" aria-label="Projeto 02: DIETAI"
-                aria-hidden="true">
-                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/dietal.webp"
-                  alt="Página de vendas do DIETAI" width="1440" height="900" loading="eager">
-                <span class="pf-slide-shade" aria-hidden="true"></span>
-                <span class="pf-slide-num" aria-hidden="true">02</span>
-                <div class="pf-slide-body">
-                  <p class="pf-slide-cat">Página de vendas</p>
-                  <h3 class="pf-slide-title">DIETAI</h3>
-                  <p class="pf-slide-sum">Página de vendas focada em performance e conversão.</p>
-                  <ul class="pf-slide-techs" aria-label="Tecnologias">
-                    <li>React</li>
-                    <li>TypeScript</li>
-                    <li>Tailwind</li>
-                  </ul>
-                  <div class="pf-slide-links">
-                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="1">Abrir case <span
-                        aria-hidden="true">↗</span></button>
-                    <a class="pf-btn pf-btn--ghost" href="https://dietai-pearl.vercel.app/" target="_blank"
-                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
-                  </div>
-                </div>
-              </article>
-              <article class="pf-slide" data-slide="2" style="--project-accent:#c46e21"
-                aria-label="Projeto 03: Livia Tupinambá" aria-hidden="true">
-                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/ecommerce.webp"
-                  alt="Loja virtual Livia Tupinambá" width="1440" height="900" loading="lazy">
-                <span class="pf-slide-shade" aria-hidden="true"></span>
-                <span class="pf-slide-num" aria-hidden="true">03</span>
-                <div class="pf-slide-body">
-                  <p class="pf-slide-cat">E-commerce</p>
-                  <h3 class="pf-slide-title">Livia Tupinambá</h3>
-                  <p class="pf-slide-sum">Loja virtual com tema customizado e foco na experiência de compra.</p>
-                  <ul class="pf-slide-techs" aria-label="Tecnologias">
-                    <li>Yampi</li>
-                    <li>Tema customizado</li>
-                  </ul>
-                  <div class="pf-slide-links">
-                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="2">Abrir case <span
-                        aria-hidden="true">↗</span></button>
-                    <a class="pf-btn pf-btn--ghost" href="https://liviatupinamba.com.br" target="_blank"
-                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
-                  </div>
-                </div>
-              </article>
-              <article class="pf-slide" data-slide="3" style="--project-accent:#4057ff"
-                aria-label="Projeto 04: Eliel Nicolas" aria-hidden="true">
-                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/elielnicolas.png"
-                  alt="Portfólio Eliel Nicolas" width="1440" height="900" loading="lazy">
-                <span class="pf-slide-shade" aria-hidden="true"></span>
-                <span class="pf-slide-num" aria-hidden="true">04</span>
-                <div class="pf-slide-body">
-                  <p class="pf-slide-cat">Portfólio</p>
-                  <h3 class="pf-slide-title">Eliel Nicolas</h3>
-                  <p class="pf-slide-sum">Portfólio profissional com foco em apresentação de projetos.</p>
-                  <ul class="pf-slide-techs" aria-label="Tecnologias">
-                    <li>React</li>
-                    <li>TypeScript</li>
-                    <li>Tailwind</li>
-                  </ul>
-                  <div class="pf-slide-links">
-                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="3">Abrir case <span
-                        aria-hidden="true">↗</span></button>
-                    <a class="pf-btn pf-btn--ghost" href="https://elielnicolas.vercel.app/" target="_blank"
-                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
-                  </div>
-                </div>
-              </article>
-              <article class="pf-slide" data-slide="4" style="--project-accent:#317cc5"
-                aria-label="Projeto 05: GlobalBank" aria-hidden="true">
-                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/globalbank.webp"
-                  alt="Site institucional GlobalBank" width="1440" height="900" loading="lazy">
-                <span class="pf-slide-shade" aria-hidden="true"></span>
-                <span class="pf-slide-num" aria-hidden="true">05</span>
-                <div class="pf-slide-body">
-                  <p class="pf-slide-cat">Site institucional</p>
-                  <h3 class="pf-slide-title">GlobalBank</h3>
-                  <p class="pf-slide-sum">Institucional para o setor financeiro, moderno e responsivo.</p>
-                  <ul class="pf-slide-techs" aria-label="Tecnologias">
-                    <li>React</li>
-                    <li>TypeScript</li>
-                    <li>Tailwind</li>
-                  </ul>
-                  <div class="pf-slide-links">
-                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="4">Abrir case <span
-                        aria-hidden="true">↗</span></button>
-                    <a class="pf-btn pf-btn--ghost" href="https://globalbankai.vercel.app/" target="_blank"
-                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
-                  </div>
-                </div>
-              </article>
-              <article class="pf-slide" data-slide="5" style="--project-accent:#8257e6" aria-label="Projeto 06: Shadows"
-                aria-hidden="true">
-                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/shadows.webp"
-                  alt="Site institucional Shadows" width="1440" height="900" loading="lazy">
-                <span class="pf-slide-shade" aria-hidden="true"></span>
-                <span class="pf-slide-num" aria-hidden="true">06</span>
-                <div class="pf-slide-body">
-                  <p class="pf-slide-cat">Site institucional</p>
-                  <h3 class="pf-slide-title">Shadows</h3>
-                  <p class="pf-slide-sum">Website corporativo de alta performance para e-sports.</p>
-                  <ul class="pf-slide-techs" aria-label="Tecnologias">
-                    <li>React</li>
-                    <li>TypeScript</li>
-                    <li>Tailwind</li>
-                  </ul>
-                  <div class="pf-slide-links">
-                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="5">Abrir case <span
-                        aria-hidden="true">↗</span></button>
-                    <a class="pf-btn pf-btn--ghost" href="https://shadows-esports.vercel.app/" target="_blank"
-                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
-                  </div>
-                </div>
-              </article>
-              <article class="pf-slide" data-slide="6" style="--project-accent:#d1754d" aria-label="Projeto 07: Neymar"
-                aria-hidden="true">
-                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/neymar.png" alt="Landing page Neymar"
-                  width="1440" height="900" loading="lazy">
-                <span class="pf-slide-shade" aria-hidden="true"></span>
-                <span class="pf-slide-num" aria-hidden="true">07</span>
-                <div class="pf-slide-body">
-                  <p class="pf-slide-cat">Landing page</p>
-                  <h3 class="pf-slide-title">Neymar</h3>
-                  <p class="pf-slide-sum">Landing page inspirada no atleta, com narrativa visual forte.</p>
-                  <ul class="pf-slide-techs" aria-label="Tecnologias">
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>JavaScript</li>
-                  </ul>
-                  <div class="pf-slide-links">
-                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="6">Abrir case <span
-                        aria-hidden="true">↗</span></button>
-                    <a class="pf-btn pf-btn--ghost" href="https://neymarsantos.vercel.app/" target="_blank"
-                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
-                  </div>
-                </div>
-              </article>
-              <article class="pf-slide" data-slide="7" style="--project-accent:#b0413e"
-                aria-label="Projeto 08: Homem Aranha" aria-hidden="true">
-                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/spiderman.png"
-                  alt="Landing page Homem Aranha" width="1440" height="900" loading="lazy">
-                <span class="pf-slide-shade" aria-hidden="true"></span>
-                <span class="pf-slide-num" aria-hidden="true">08</span>
-                <div class="pf-slide-body">
-                  <p class="pf-slide-cat">Landing page</p>
-                  <h3 class="pf-slide-title">Homem Aranha</h3>
-                  <p class="pf-slide-sum">Landing page para divulgação do filme Homem Aranha.</p>
-                  <ul class="pf-slide-techs" aria-label="Tecnologias">
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>JavaScript</li>
-                    <li>GSAP</li>
-                  </ul>
-                  <div class="pf-slide-links">
-                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="7">Abrir case <span
-                        aria-hidden="true">↗</span></button>
-                    <a class="pf-btn pf-btn--ghost" href="https://spiderman-cyan.vercel.app/" target="_blank"
-                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
-                  </div>
-                </div>
-              </article>
-              <article class="pf-slide" data-slide="8" style="--project-accent:#2f8f83"
-                aria-label="Projeto 09: João Adibe" aria-hidden="true">
-                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/joaoAdibe.png"
-                  alt="Landing page João Adibe" width="1440" height="900" loading="lazy">
-                <span class="pf-slide-shade" aria-hidden="true"></span>
-                <span class="pf-slide-num" aria-hidden="true">09</span>
-                <div class="pf-slide-body">
-                  <p class="pf-slide-cat">Landing page</p>
-                  <h3 class="pf-slide-title">João Adibe</h3>
-                  <p class="pf-slide-sum">Apresentação pessoal construída para conversão.</p>
-                  <ul class="pf-slide-techs" aria-label="Tecnologias">
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>JavaScript</li>
-                  </ul>
-                  <div class="pf-slide-links">
-                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="8">Abrir case <span
-                        aria-hidden="true">↗</span></button>
-                    <a class="pf-btn pf-btn--ghost" href="https://joaoadibe.vercel.app/" target="_blank"
-                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
-                  </div>
-                </div>
-              </article>
-              <article class="pf-slide" data-slide="9" style="--project-accent:#8a6a4f"
-                aria-label="Projeto 10: Augusto Tattoo" aria-hidden="true">
-                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/augusto.webp"
-                  alt="Landing page Augusto Tattoo" width="1440" height="900" loading="lazy">
-                <span class="pf-slide-shade" aria-hidden="true"></span>
-                <span class="pf-slide-num" aria-hidden="true">10</span>
-                <div class="pf-slide-body">
-                  <p class="pf-slide-cat">Landing page · Cliente</p>
-                  <h3 class="pf-slide-title">Augusto Tattoo</h3>
-                  <p class="pf-slide-sum">Landing page para tatuador, com foco em portfólio e agendamento.</p>
-                  <ul class="pf-slide-techs" aria-label="Tecnologias">
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>JavaScript</li>
-                  </ul>
-                  <div class="pf-slide-links">
-                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="9">Abrir case <span
-                        aria-hidden="true">↗</span></button>
-                    <a class="pf-btn pf-btn--ghost" href="https://augustotattoo.vercel.app/" target="_blank"
-                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
-                  </div>
-                </div>
-              </article>
-              <article class="pf-slide" data-slide="10" style="--project-accent:#3f8ee0"
-                aria-label="Projeto 11: Eliel Consultoria" aria-hidden="true">
-                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/paginadevendas.webp"
-                  alt="Página de vendas Eliel Consultoria" width="1440" height="900" loading="lazy">
-                <span class="pf-slide-shade" aria-hidden="true"></span>
-                <span class="pf-slide-num" aria-hidden="true">11</span>
-                <div class="pf-slide-body">
-                  <p class="pf-slide-cat">Página de vendas</p>
-                  <h3 class="pf-slide-title">Eliel Consultoria</h3>
-                  <p class="pf-slide-sum">Página de vendas moderna e minimalista para apresentar o produto do cliente.
-                  </p>
-                  <ul class="pf-slide-techs" aria-label="Tecnologias">
-                    <li>Next.js</li>
-                    <li>TypeScript</li>
-                    <li>Tailwind</li>
-                  </ul>
-                  <div class="pf-slide-links">
-                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="10">Abrir case <span
-                        aria-hidden="true">↗</span></button>
-                    <a class="pf-btn pf-btn--ghost" href="https://elielconsultoria.vercel.app" target="_blank"
-                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
-                  </div>
-                </div>
-              </article>
-              <article class="pf-slide" data-slide="11" style="--project-accent:#3f8ee0"
-                aria-label="Projeto 12: Lebron James" aria-hidden="true">
-                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/lebronjames.webp"
-                  alt="Lebron James Portfolio" width="1440" height="900" loading="lazy">
-                <span class="pf-slide-shade" aria-hidden="true"></span>
-                <span class="pf-slide-num" aria-hidden="true">12</span>
-                <div class="pf-slide-body">
-                  <p class="pf-slide-cat">Website</p>
-                  <h3 class="pf-slide-title">Lebron James</h3>
-                  <p class="pf-slide-sum">Website moderno e minimalista.
-                  </p>
-                  <ul class="pf-slide-techs" aria-label="Tecnologias">
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>JavaScript</li>
-                  </ul>
-                  <div class="pf-slide-links">
-                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="11">Abrir case <span
-                        aria-hidden="true">↗</span></button>
-                    <a class="pf-btn pf-btn--ghost" href="https://lebronjames-bay.vercel.app/" target="_blank"
-                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
-                  </div>
-                </div>
-              </article>
-              <article class="pf-slide" data-slide="12" style="--project-accent:#ff9900"
-                aria-label="Projeto 13: Monster Mango Louco" aria-hidden="true">
-                <img class="pf-slide-img" src="assets/images/portfolio/thumbs/monstermango.webp"
-                  alt="Monster Mango Louco" width="1440" height="900" loading="lazy">
-                <span class="pf-slide-shade" aria-hidden="true"></span>
-                <span class="pf-slide-num" aria-hidden="true">13</span>
-                <div class="pf-slide-body">
-                  <p class="pf-slide-cat">Landing page</p>
-                  <h3 class="pf-slide-title">Monster Mango Louco</h3>
-                  <p class="pf-slide-sum">Landing page vibrante e dinâmica para o energético Monster Mango Louco.</p>
-                  <ul class="pf-slide-techs" aria-label="Tecnologias">
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>JavaScript</li>
-                  </ul>
-                  <div class="pf-slide-links">
-                    <button class="pf-btn pf-btn--acid" type="button" data-projeto="12">Abrir case <span
-                        aria-hidden="true">↗</span></button>
-                    <a class="pf-btn pf-btn--ghost" href="https://monster-mangolouco.vercel.app" target="_blank"
-                      rel="noopener">Site ao vivo <span aria-hidden="true">↗</span></a>
-                  </div>
-                </div>
-              </article>
+              <h1 class="hero-title" aria-label="Eu construo empresas, não só sites.">
+                <span class="hero-line hero-line--intro"><span>Eu construo</span></span>
+                <span class="hero-line hero-line--serif"><span>empresas,</span></span>
+                <span class="hero-line hero-line--closing"><span>não só <em>sites.</em></span></span>
+              </h1>
+
+              <p class="hero-intro">
+                Uso inteligência artificial para criar produtos que tiram trabalho repetitivo da
+                rotina das pessoas. Sou fundador do SalonAI e CTO do DietAI.
+              </p>
+              <div class="hero-actions">
+                <a class="button button--azul" href="#empresas">
+                  Ver a IA em ação <span aria-hidden="true">↓</span>
+                </a>
+                <a class="hero-link" href="#servicos">Ver serviços <span aria-hidden="true">↓</span></a>
+              </div>
             </div>
 
-            <div class="pf-controls">
-              <p class="pf-counter"><b id="pfAtual">01</b><i>/ 13</i></p>
-              <div class="pf-nav">
-                <button class="pf-ctl" type="button" id="pfPrev" aria-label="Projeto anterior">←</button>
-                <button class="pf-ctl pf-ctl--play" type="button" id="pfPlay" aria-label="Pausar rotação automática"
-                  aria-pressed="true"><span class="pf-ico-pause" aria-hidden="true"></span></button>
-                <button class="pf-ctl" type="button" id="pfNext" aria-label="Próximo projeto">→</button>
+            <div class="hero-side">
+              <div class="hero-badge hero-badge--a" aria-hidden="true">
+                <div class="hero-badge-in"><b>2</b><small>empresas<br>com IA</small></div>
+              </div>
+              <div class="hero-badge hero-badge--b" aria-hidden="true">
+                <div class="hero-badge-in"><b>+6</b><small>anos de<br>código</small></div>
+              </div>
+              <div class="hero-badge hero-badge--c" aria-hidden="true">
+                <div class="hero-badge-in"><i></i>Produto + IA</div>
               </div>
             </div>
           </div>
-
-          <aside class="pf-index" data-item aria-label="Lista de projetos">
-            <p class="pf-index-head">Todos os projetos</p>
-            <ol class="pf-index-list" id="pfIndex">
-              <li>
-                <button class="pf-index-row ativo" type="button" data-ir="0" style="--project-accent:#c9a227"
-                  aria-label="Ver projeto 01: Clube do Livro">
-                  <span class="pf-index-num">01</span>
-                  <span class="pf-index-name">Clube do Livro</span>
-                  <span class="pf-index-cat">Projeto cliente</span>
-                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
-                </button>
-              </li>
-              <li>
-                <button class="pf-index-row" type="button" data-ir="1" style="--project-accent:#2aaa4a"
-                  aria-label="Ver projeto 02: DIETAI">
-                  <span class="pf-index-num">02</span>
-                  <span class="pf-index-name">DIETAI</span>
-                  <span class="pf-index-cat">Página de vendas</span>
-                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
-                </button>
-              </li>
-              <li>
-                <button class="pf-index-row" type="button" data-ir="2" style="--project-accent:#c46e21"
-                  aria-label="Ver projeto 03: Livia Tupinambá">
-                  <span class="pf-index-num">03</span>
-                  <span class="pf-index-name">Livia Tupinambá</span>
-                  <span class="pf-index-cat">E-commerce</span>
-                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
-                </button>
-              </li>
-              <li>
-                <button class="pf-index-row" type="button" data-ir="3" style="--project-accent:#4057ff"
-                  aria-label="Ver projeto 04: Eliel Nicolas">
-                  <span class="pf-index-num">04</span>
-                  <span class="pf-index-name">Eliel Nicolas</span>
-                  <span class="pf-index-cat">Portfólio</span>
-                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
-                </button>
-              </li>
-              <li>
-                <button class="pf-index-row" type="button" data-ir="4" style="--project-accent:#317cc5"
-                  aria-label="Ver projeto 05: GlobalBank">
-                  <span class="pf-index-num">05</span>
-                  <span class="pf-index-name">GlobalBank</span>
-                  <span class="pf-index-cat">Site institucional</span>
-                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
-                </button>
-              </li>
-              <li>
-                <button class="pf-index-row" type="button" data-ir="5" style="--project-accent:#8257e6"
-                  aria-label="Ver projeto 06: Shadows">
-                  <span class="pf-index-num">06</span>
-                  <span class="pf-index-name">Shadows</span>
-                  <span class="pf-index-cat">Site institucional</span>
-                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
-                </button>
-              </li>
-              <li>
-                <button class="pf-index-row" type="button" data-ir="6" style="--project-accent:#d1754d"
-                  aria-label="Ver projeto 07: Neymar">
-                  <span class="pf-index-num">07</span>
-                  <span class="pf-index-name">Neymar</span>
-                  <span class="pf-index-cat">Landing page</span>
-                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
-                </button>
-              </li>
-              <li>
-                <button class="pf-index-row" type="button" data-ir="7" style="--project-accent:#b0413e"
-                  aria-label="Ver projeto 08: Homem Aranha">
-                  <span class="pf-index-num">08</span>
-                  <span class="pf-index-name">Homem Aranha</span>
-                  <span class="pf-index-cat">Landing page</span>
-                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
-                </button>
-              </li>
-              <li>
-                <button class="pf-index-row" type="button" data-ir="8" style="--project-accent:#2f8f83"
-                  aria-label="Ver projeto 09: João Adibe">
-                  <span class="pf-index-num">09</span>
-                  <span class="pf-index-name">João Adibe</span>
-                  <span class="pf-index-cat">Landing page</span>
-                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
-                </button>
-              </li>
-              <li>
-                <button class="pf-index-row" type="button" data-ir="9" style="--project-accent:#8a6a4f"
-                  aria-label="Ver projeto 10: Augusto Tattoo">
-                  <span class="pf-index-num">10</span>
-                  <span class="pf-index-name">Augusto Tattoo</span>
-                  <span class="pf-index-cat">Landing page</span>
-                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
-                </button>
-              </li>
-              <li>
-                <button class="pf-index-row" type="button" data-ir="10" style="--project-accent:#3f8ee0"
-                  aria-label="Ver projeto 11: Eliel Consultoria">
-                  <span class="pf-index-num">11</span>
-                  <span class="pf-index-name">Eliel Consultoria</span>
-                  <span class="pf-index-cat">Página de vendas</span>
-                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
-                </button>
-              </li>
-              <li>
-                <button class="pf-index-row" type="button" data-ir="11" style="--project-accent:#3f8ee0"
-                  aria-label="Ver projeto 12: Lebron James">
-                  <span class="pf-index-num">12</span>
-                  <span class="pf-index-name">Lebron James</span>
-                  <span class="pf-index-cat">Website</span>
-                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
-                </button>
-              </li>
-              <li>
-                <button class="pf-index-row" type="button" data-ir="12" style="--project-accent:#ff9900"
-                  aria-label="Ver projeto 13: Monster Mango Louco">
-                  <span class="pf-index-num">13</span>
-                  <span class="pf-index-name">Monster Mango Louco</span>
-                  <span class="pf-index-cat">Landing page</span>
-                  <span class="pf-index-bar" aria-hidden="true"><i></i></span>
-                </button>
-              </li>
-            </ol>
-          </aside>
         </div>
-      </div>
-    </section>
 
-    <!-- ============ Prova ============ -->
-    <section class="proof-section noise" aria-labelledby="proof-title">
-      <div class="shell proof-shell">
-        <header class="proof-header" data-entra>
-          <p class="eyebrow eyebrow--dark" data-item>Benefícios</p>
-          <p class="proof-note" data-item>Design, código e performance na mesma mesa.</p>
-        </header>
-
-        <h2 id="proof-title" class="proof-title" data-risca>
-          Impulsione seu
-          <span>negócio.</span>
-        </h2>
-
-        <div class="proof-lower" data-entra>
-          <div data-item>
-            <p class="proof-copy">
-              Sites e sistemas eficientes, confiáveis e otimizados para gerar resultados reais.
-              Cada decisão visual sustenta uma decisão de negócio — e cada linha de código
-              precisa sobreviver ao mundo real, no celular e no 4G.
-            </p>
-
-            <div class="benefits">
-              <div class="benefit">
-                <span>01</span>
-                <div>
-                  <h3>SEO</h3>
-                  <p>Seus projetos no topo do Google de forma orgânica, sem custos adicionais, alcançando mais clientes.
-                  </p>
-                </div>
-              </div>
-              <div class="benefit">
-                <span>02</span>
-                <div>
-                  <h3>Alta performance</h3>
-                  <p>Sites rápidos e responsivos, oferecendo a melhor experiência em qualquer tela.</p>
-                </div>
-              </div>
-              <div class="benefit">
-                <span>03</span>
-                <div>
-                  <h3>Segurança reforçada</h3>
-                  <p>Proteção contra ataques e vulnerabilidades: seus dados sempre seguros.</p>
-                </div>
-              </div>
+        <div class="hero-rail" aria-label="Especialidades">
+          <div class="rail-track">
+            <div class="rail-group" aria-hidden="true">
+              <span>Inteligência artificial</span><i></i>
+              <span>Produtos digitais</span><i></i>
+              <span>Agentes de IA</span><i></i>
+              <span>Automação</span><i></i>
+              <span>SaaS</span><i></i>
+              <span>Novas empresas</span><i></i>
+            </div>
+            <div class="rail-group" aria-hidden="true">
+              <span>Inteligência artificial</span><i></i>
+              <span>Produtos digitais</span><i></i>
+              <span>Agentes de IA</span><i></i>
+              <span>Automação</span><i></i>
+              <span>SaaS</span><i></i>
+              <span>Novas empresas</span><i></i>
             </div>
           </div>
-
-          <dl class="stats" data-item>
-            <div class="stat">
-              <dt><span data-count="301">0</span><sup>+</sup></dt>
-              <dd>seguidores</dd>
-            </div>
-            <div class="stat">
-              <dt><span data-count="30">0</span><sup>+</sup></dt>
-              <dd>projetos entregues</dd>
-            </div>
-            <div class="stat">
-              <dt><span data-count="5">0</span><sup>+</sup></dt>
-              <dd>anos de experiência</dd>
-            </div>
-          </dl>
         </div>
       </div>
     </section>
 
     <!-- ============ Serviços ============ -->
-    <section id="servicos" class="capabilities" data-spotlight>
-      <div class="spotlight" aria-hidden="true"></div>
-
-      <div class="shell capabilities-shell">
-        <header class="capabilities-heading" data-entra>
-          <div>
-            <p class="eyebrow" data-item>Meus serviços</p>
-            <p class="cap-index" data-item>Serviços / 06</p>
-          </div>
-          <h2 data-risca>Código limpo.<br><em class="section-em">Design com propósito.</em></h2>
-          <p data-item>
-            Do design à implementação dos sistemas que sustentam cada projeto. A mesma pessoa
-            pensa a experiência, decide o visual e entende o que acontece por baixo da interface.
+    <section id="servicos" class="services-section" aria-labelledby="servicos-titulo">
+      <div class="shell">
+        <header class="services-head" data-entra>
+          <h2 id="servicos-titulo" class="eyebrow eyebrow--dark" data-item>Serviços</h2>
+          <p class="services-lead" data-item>
+            Ainda construo sites, mas hoje meu foco são produtos com inteligência artificial.
           </p>
         </header>
 
-        <ol class="service-list" data-entra>
-          <li class="service-row" data-item>
-            <span class="service-index">01</span>
-            <h3>Criação de sites</h3>
-            <p>Sites profissionais, rápidos, responsivos e otimizados para o Google. Seja visto e encontrado na web de
-              forma orgânica.</p>
-            <span class="service-price"><small>a partir de</small><strong>R$ 1.200</strong></span>
-            <span class="service-arrow" aria-hidden="true">↗</span>
+        <ul class="services-grid">
+          <li class="svc" data-tipo="Desenvolvimento de site">
+            <div class="svc-top">
+              <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="24" height="20" rx="3" /><path d="M4 12h24M8 9h.01M11 9h.01" /></svg></span>
+            </div>
+            <h3>Desenvolvimento de sites</h3>
+            <p>Site para a sua empresa, página de vendas ou loja virtual, do design à publicação.</p>
+            <div class="svc-foot">
+              <span class="svc-price"><strong>Quero um site</strong></span>
+              <a class="svc-cta" href="#orcamento" aria-label="Quero um site">↗</a>
+            </div>
           </li>
-          <li class="service-row" data-item>
-            <span class="service-index">02</span>
-            <h3>Landing pages</h3>
-            <p>Páginas de vendas otimizadas para conversão, com design estratégico e persuasivo, focadas em gerar
-              resultados reais.</p>
-            <span class="service-price"><small>a partir de</small><strong>R$ 1.200</strong></span>
-            <span class="service-arrow" aria-hidden="true">↗</span>
+          <li class="svc" data-tipo="Automação">
+            <div class="svc-top">
+              <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 4 7 18h8l-1 10 11-15h-8z" /></svg></span>
+            </div>
+            <h3>Automações</h3>
+            <p>Tarefas repetidas passam a rodar sozinhas, como responder no WhatsApp e atualizar planilhas.</p>
+            <div class="svc-foot">
+              <span class="svc-price"><strong>Quero automatizar</strong></span>
+              <a class="svc-cta" href="#orcamento" aria-label="Quero automatizar">↗</a>
+            </div>
           </li>
-          <li class="service-row" data-item>
-            <span class="service-index">03</span>
-            <h3>E-commerce</h3>
-            <p>Lojas virtuais completas, seguras e responsivas, prontas para vender e crescer junto com seu negócio.</p>
-            <span class="service-price"><small>a partir de</small><strong>R$ 2.500</strong></span>
-            <span class="service-arrow" aria-hidden="true">↗</span>
+          <li class="svc" data-tipo="Sistema">
+            <div class="svc-top">
+              <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="10" height="10" rx="2" /><rect x="18" y="4" width="10" height="10" rx="2" /><rect x="4" y="18" width="10" height="10" rx="2" /><rect x="18" y="18" width="10" height="10" rx="2" /></svg></span>
+            </div>
+            <h3>Sistemas</h3>
+            <p>Um sistema feito para a sua rotina, com clientes, agenda, vendas e financeiro no mesmo lugar.</p>
+            <div class="svc-foot">
+              <span class="svc-price"><strong>Quero um sistema</strong></span>
+              <a class="svc-cta" href="#orcamento" aria-label="Quero um sistema">↗</a>
+            </div>
           </li>
-          <li class="service-row" data-item>
-            <span class="service-index">04</span>
-            <h3>Apps sob medida</h3>
-            <p>Aplicativos móveis e web desenvolvidos para as necessidades específicas do seu negócio, com excelente
-              experiência de uso.</p>
-            <span class="service-price"><small>a partir de</small><strong>R$ 2.000</strong></span>
-            <span class="service-arrow" aria-hidden="true">↗</span>
-          </li>
-          <li class="service-row" data-item>
-            <span class="service-index">05</span>
-            <h3>Sistemas web</h3>
-            <p>Soluções sob medida para automatizar processos: intranets, gerenciadores de conteúdo, CRM, ERP e muito
-              mais.</p>
-            <span class="service-price"><small>a partir de</small><strong>R$ 3.500</strong></span>
-            <span class="service-arrow" aria-hidden="true">↗</span>
-          </li>
-          <li class="service-row" data-item>
-            <span class="service-index">06</span>
-            <h3>Plataformas SaaS</h3>
-            <p>Plataformas escaláveis e seguras, prontas para o crescimento do projeto, com integração a APIs e serviços
-              de terceiros.</p>
-            <span class="service-price"><small>a partir de</small><strong>R$ 5.000</strong></span>
-            <span class="service-arrow" aria-hidden="true">↗</span>
-          </li>
-        </ol>
-        <div class="process-block" data-entra>
-          <div class="process-intro" data-item>
-            <p class="eyebrow">Como acontece</p>
-            <h2>Do primeiro contato ao projeto no ar.</h2>
-            <p>Sem caixa-preta: você acompanha a construção e sabe exatamente onde o projeto está.</p>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Empresas ============
+         Com o scroll, o segundo card sobe por cima do primeiro (pilha, no gm.js).
+         Para mudar uma demonstração, edite data-pedido e data-resposta nos botões:
+         o primeiro botão mostra a primeira imagem, e assim por diante. -->
+    <section id="empresas" class="emp-section" aria-labelledby="empresas-titulo">
+      <div class="shell">
+        <header class="emp-head">
+          <div data-entra>
+            <h2 id="empresas-titulo" data-risca>Faça um pedido. <em class="section-em">A IA resolve.</em></h2>
           </div>
-          <ol class="process-list">
-            <li data-item>
-              <span>01</span>
-              <h3>Alinhar</h3>
-              <p>Objetivo, público, escopo e prazo na mesa antes de qualquer linha de código.</p>
-            </li>
-            <li data-item>
-              <span>02</span>
-              <h3>Desenhar</h3>
-              <p>Direção visual e experiência definidas com você, antes da implementação.</p>
-            </li>
-            <li data-item>
-              <span>03</span>
-              <h3>Construir</h3>
-              <p>Desenvolvimento responsivo, testado e acompanhável em um link vivo.</p>
-            </li>
-            <li data-item>
-              <span>04</span>
-              <h3>Evoluir</h3>
-              <p>Publicação, ajustes e suporte depois que o projeto entra no ar.</p>
-            </li>
-          </ol>
+          <p>Estas são as empresas que construo hoje. Escolha um pedido e veja o que muda.</p>
+        </header>
+
+        <div class="emp-pilha">
+          <article class="emp emp--salon">
+            <div class="emp-copy">
+              <p class="emp-papel">Sou fundador</p>
+              <h3>SalonAI</h3>
+              <p class="emp-texto">
+                O cliente manda uma mensagem no WhatsApp e a agenda do salão se atualiza.
+                Clientes, equipe e financeiro ficam no mesmo lugar.
+              </p>
+              <p class="emp-status">Em desenvolvimento</p>
+              <div class="emp-acoes">
+                <a class="emp-btn"
+                  href="https://wa.me/5511966456376?text=Ol%C3%A1%2C%20Gabriel.%20Quero%20conhecer%20o%20SalonAI."
+                  target="_blank" rel="noopener">Quero no meu salão <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <div class="demo" data-demo>
+              <div class="demo-pedidos" role="group" aria-label="Escolha um pedido para o SalonAI">
+                <button type="button" aria-pressed="true" data-pedido="Quem está livre às 10h30?"
+                  data-resposta="A Carla. Quer que eu marque a Bia com ela?">Achar um horário</button>
+                <button type="button" aria-pressed="false" data-pedido="Lembre os clientes das 9h."
+                  data-resposta="Pronto. Mandei mensagem para a Júlia e a Sofia.">Lembrar clientes</button>
+                <button type="button" aria-pressed="false" data-pedido="Quem não vem há dois meses?"
+                  data-resposta="O Paulo e a Lara. Posso chamar os dois no WhatsApp.">Chamar de volta</button>
+              </div>
+              <div class="demo-palco">
+                <img src="assets/images/criarconta.png" alt="SalonAI: agenda da equipe e criação de conta" width="1854" height="911" data-pos="0" loading="lazy"
+                  decoding="async">
+                <img src="assets/images/login.png" alt="SalonAI: entrada no painel" width="1841" height="908" data-pos="1" loading="lazy"
+                  decoding="async">
+                <img src="assets/images/dashboard_salonai.png" alt="SalonAI: visão geral do salão" width="1856" height="923" data-pos="2" loading="lazy"
+                  decoding="async">
+              </div>
+              <div class="demo-fala">
+                <p class="demo-pedido">Quem está livre às 10h30?</p>
+                <p class="demo-resposta" aria-live="polite">A Carla. Quer que eu marque a Bia com ela?</p>
+              </div>
+              <p class="demo-nota">Demonstração com dados fictícios.</p>
+            </div>
+          </article>
+
+          <article class="emp emp--diet">
+            <div class="emp-copy">
+              <p class="emp-papel">Sou CTO</p>
+              <h3>DietAI</h3>
+              <p class="emp-texto">
+                A IA monta a primeira versão do plano alimentar em minutos. O nutricionista
+                revisa, ajusta e decide.
+              </p>
+              <p class="emp-status">Disponível para Android</p>
+              <div class="emp-acoes">
+                <a class="emp-btn" href="https://play.google.com/store/apps/details?id=com.dietia.app" target="_blank"
+                  rel="noopener">Baixar na Play Store <span aria-hidden="true">↗</span></a>
+                <a class="emp-link" href="https://dietai-pearl.vercel.app/" target="_blank" rel="noopener">Ver o site</a>
+              </div>
+            </div>
+            <div class="demo" data-demo>
+              <div class="demo-pedidos" role="group" aria-label="Escolha um pedido para o DietAI">
+                <button type="button" aria-pressed="true" data-pedido="O que tem no plano de hoje?"
+                  data-resposta="Quatro refeições, 1.410 kcal. O café da manhã é às 8h.">Ver o dia</button>
+                <button type="button" aria-pressed="false" data-pedido="Quero começar um plano."
+                  data-resposta="Vamos lá. Primeiro, me conte seus dados e seu objetivo.">Começar um plano</button>
+                <button type="button" aria-pressed="false" data-pedido="Não tenho frango em casa."
+                  data-resposta="Pode ser peixe. O nutricionista revisa a troca.">Trocar um alimento</button>
+              </div>
+              <div class="demo-palco">
+                <img src="assets/images/inicio.webp" alt="DietAI: plano de hoje e progresso da semana" width="720" height="1527" data-pos="0" loading="lazy"
+                  decoding="async">
+                <img src="assets/images/cadastro.webp" alt="DietAI: criação de conta" width="720" height="1527" data-pos="1" loading="lazy"
+                  decoding="async">
+                <img src="assets/images/login.webp" alt="DietAI: tela de entrada" width="720" height="1527" data-pos="2" loading="lazy"
+                  decoding="async">
+              </div>
+              <div class="demo-fala">
+                <p class="demo-pedido">O que tem no plano de hoje?</p>
+                <p class="demo-resposta" aria-live="polite">Quatro refeições, 1.410 kcal. O café da manhã é às 8h.</p>
+              </div>
+              <p class="demo-nota">Demonstração com dados fictícios.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ Sobre ============ -->
-    <section id="sobre" class="about-section">
+    <!-- ============ Sobre (o fundador) ============ -->
+    <section id="sobre" class="about-section" aria-labelledby="sobre-titulo">
       <div class="shell">
-        <header class="about-heading" data-entra>
-          <div>
-            <p class="eyebrow eyebrow--dark" data-item>Sobre / Gabriel Mota</p>
-            <p class="work-count" data-item>Full stack · SP</p>
+        <div class="about-grid">
+          <div class="about-visual" data-entra>
+            <figure class="profile-card noise" data-item>
+              <img src="assets/images/gabriel1.png" alt="Retrato de Gabriel Mota." loading="lazy" width="1254"
+                height="1254">
+              <div class="profile-shade" aria-hidden="true"></div>
+              <div class="profile-top">
+                <span class="eyebrow">Fundador e CTO</span>
+                <span class="profile-dot" aria-label="Disponível"></span>
+              </div>
+              <figcaption class="profile-bottom">
+                <strong>Gabriel Mota</strong>
+                <span>Construtor de empresas com IA<br>Taboão da Serra, Brasil</span>
+              </figcaption>
+            </figure>
+
+            <div class="about-chip about-chip--a" aria-hidden="true">
+              <small>Fundador</small><b>SalonAI</b>
+            </div>
+            <div class="about-chip about-chip--b" aria-hidden="true">
+              <small>CTO</small><b>DietAI</b>
+            </div>
           </div>
-          <h2 data-risca>Do design<br><em class="section-em">ao deploy.</em></h2>
-          <p data-item>
-            Sem handoff infinito entre designer, vendedor e programador. Quem escuta o
-            problema é quem desenha, constrói e coloca no ar.
-          </p>
-        </header>
 
-        <div class="about-grid" data-entra>
-          <aside class="profile-card noise" data-item>
-            <img src="assets/images/slider/gabriel1.png" alt="Retrato de Gabriel Mota." loading="lazy" width="1240"
-              height="1240">
-            <div class="profile-shade" aria-hidden="true"></div>
-            <div class="profile-top">
-              <span class="eyebrow">Profile / GM</span>
-              <span class="profile-dot" aria-label="Disponível"></span>
-            </div>
-            <div class="profile-bottom">
-              <strong>Gabriel Mota</strong>
-              <span>Desenvolvedor full stack<br>Taboão da Serra, Brasil</span>
-            </div>
-          </aside>
+          <div class="about-copy" data-entra>
+            <h2 id="sobre-titulo" class="about-eyebrow eyebrow eyebrow--dark" data-item>Sobre / Gabriel Mota</h2>
 
-          <div class="about-copy" data-item>
-            <p class="about-lead">
-              Transformo ideias em soluções digitais completas — funcionais, modernas e
-              visualmente impactantes.
+            <p class="about-lead" data-item>
+              Comecei programando para os outros. Hoje construo empresas com inteligência
+              artificial no centro do produto.
             </p>
 
-            <div class="about-columns">
+            <div class="about-columns" data-item>
               <p>
-                Com mais de 5 anos de experiência em desenvolvimento de sites, ajudo empresas e
-                profissionais autônomos a sair da ideia e chegar ao produto. Do design à
-                implementação dos sistemas que sustentam cada projeto, o foco é desempenho,
-                usabilidade, segurança e uma experiência agradável para o usuário.
+                Foram mais de 6 anos escrevendo código e 47 projetos entregues. Essa bagagem agora
+                serve a outro objetivo: encontrar um problema que se repete, criar um produto que
+                resolve e fazer dele um negócio.
               </p>
               <p>
-                Sou <strong>fundador e CEO da SoftTech Inovations</strong>, por meio da qual
-                desenvolvo soluções digitais sob medida, e <strong>CTO do DIETAI</strong>, onde
-                lidero a estratégia tecnológica e o desenvolvimento do produto. Em projetos
-                maiores, trabalho com parceiros de confiança — designers, programadores e
-                editores de vídeo.
+                Sou <strong>fundador do SalonAI</strong>, que organiza a rotina de salões e
+                barbearias, e <strong>CTO do DietAI</strong>, onde lidero a tecnologia do app que
+                ajuda nutricionistas a montar planos alimentares.
               </p>
             </div>
 
-            <ul class="toolkit" aria-label="Competências">
-              <li><span>01</span>UI/UX</li>
-              <li><span>02</span>Front-end</li>
-              <li><span>03</span>Full stack</li>
-              <li><span>04</span>React</li>
-              <li><span>05</span>WordPress</li>
-              <li><span>06</span>E-commerce</li>
-              <li><span>07</span>SEO</li>
-              <li><span>08</span>Performance</li>
+            <ul class="about-roles" data-item aria-label="Atuação">
+              <li>
+                <span>Fundador</span>
+                <b>SalonAI</b>
+                <small>Gestão de salões e barbearias</small>
+              </li>
+              <li>
+                <span>CTO</span>
+                <b>DietAI</b>
+                <small>Planos alimentares com IA</small>
+              </li>
             </ul>
 
-            <div class="about-cta">
-              <a class="button button--acid" href="#orcamento">Entrar em contato <span aria-hidden="true">↗</span></a>
-              <a class="hero-link" style="color:#0b0b0a94" href="#trabalhos">Ver projetos <span
-                  aria-hidden="true">↑</span></a>
+            <ul class="toolkit" data-item aria-label="Competências">
+              <li>Inteligência artificial</li>
+              <li>Produto</li>
+              <li>Automação</li>
+              <li>SaaS</li>
+              <li>UI/UX</li>
+              <li>Full stack</li>
+            </ul>
+
+            <ul class="redes" data-item aria-label="Redes do Gabriel">
+              <li><a href="https://www.instagram.com/gabrielpmota_of/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.3-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z" fill-rule="evenodd"/></svg></a></li>
+              <li><a href="https://www.linkedin.com/in/gabriel-mota-5a0a80353/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.126 2.062 2.062 0 0 1 0 4.126zm1.782 13.019H3.555V9h3.564v11.452z"/></svg></a></li>
+              <li><a href="https://github.com/gpm0x?tab=repositories" target="_blank" rel="noopener" aria-label="Repositórios Git" title="Repositórios Git"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187"/></svg></a></li>
+              <li><a href="https://github.com/gpm0x" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></li>
+            </ul>
+
+            <div class="about-cta" data-item>
+              <a class="button button--azul" href="#contato">Entrar em contato <span aria-hidden="true">↗</span></a>
+              <a class="hero-link" href="#empresas">Ver as empresas <span aria-hidden="true">↓</span></a>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Como eu construo ============ -->
+    <section class="metodo-section noise" data-nav="sobre" aria-labelledby="metodo-titulo">
+      <div class="shell metodo-shell">
+        <header class="metodo-head" data-entra>
+          <p class="eyebrow metodo-eyebrow" data-item>Como eu construo</p>
+          <h2 id="metodo-titulo" class="metodo-title" data-item>Primeiro o problema. <em>Depois a IA.</em></h2>
+        </header>
+
+        <div class="metodo-faz" data-entra>
+          <h3 data-item>O que eu faço</h3>
+          <ul data-item>
+            <li><b>Crio produtos</b><p>Tiro a ideia do papel e coloco na mão de quem vai usar.</p></li>
+            <li><b>Coloco a IA para trabalhar</b><p>Ela cuida do que se repete. As pessoas decidem o resto.</p></li>
+            <li><b>Cuido da tecnologia</b><p>Do desenho das telas ao sistema rodando todos os dias.</p></li>
+          </ul>
+        </div>
+
+        <div class="metodo-resolve">
+          <h3>O que eu resolvo</h3>
+          <!-- Começa bagunçado e se organiza com o scroll (notas, no gm.js) -->
+          <ul class="notas">
+            <li><b>Cliente sem resposta</b><span>Respondido na hora</span></li>
+            <li><b>Horário esquecido</b><span>Lembrete enviado</span></li>
+            <li><b>Agenda no caderno</b><span>Agenda automática</span></li>
+            <li><b>Dieta que demora</b><span>Plano em minutos</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Processo ============
+         A cena fica parada e muda conforme a etapa que passa pela tela
+         (processo, no gm.js): problema, rascunho, produto e o próximo produto. -->
+    <section class="process-section" data-nav="sobre" data-spotlight aria-labelledby="processo-titulo">
+      <div class="spotlight" aria-hidden="true"></div>
+      <div class="shell">
+        <header class="process-intro" data-entra>
+          <p class="eyebrow" data-item>Como acontece</p>
+          <h2 id="processo-titulo" data-item>Da ideia ao produto em uso.</h2>
+        </header>
+
+        <div class="process-corpo">
+          <div class="obra" data-etapa="2" aria-hidden="true">
+            <div class="obra-quadro">
+              <p class="obra-problema">O salão perde cliente quando demora a responder.</p>
+              <svg class="obra-rascunho" viewBox="50 258 895 602" fill="none" stroke="currentColor" stroke-width="2.5"><path pathLength="1" d="M50 306H945M107 306V860M388 306V860M669 306V860"/><rect pathLength="1" x="114" y="319" width="268" height="64" rx="8"/><rect pathLength="1" x="114" y="404" width="268" height="132" rx="8"/><rect pathLength="1" x="114" y="591" width="268" height="64" rx="8"/><rect pathLength="1" x="114" y="693" width="268" height="98" rx="8"/><rect pathLength="1" x="395" y="353" width="268" height="47" rx="8"/><rect pathLength="1" x="395" y="421" width="268" height="64" rx="8"/><rect pathLength="1" x="395" y="523" width="268" height="64" rx="8"/><rect pathLength="1" x="395" y="659" width="268" height="84" rx="8"/><rect pathLength="1" x="395" y="761" width="268" height="81" rx="8"/><rect pathLength="1" x="676" y="319" width="268" height="98" rx="8"/><rect pathLength="1" x="676" y="472" width="268" height="64" rx="8"/><rect pathLength="1" x="676" y="574" width="268" height="98" rx="8"/><rect pathLength="1" x="676" y="727" width="268" height="64" rx="8"/></svg>
+              <div class="obra-produto"><img src="assets/images/criarconta.png" alt="" width="1854" height="911" loading="lazy"></div>
+            </div>
+            <img class="obra-proximo" src="assets/images/inicio.webp" alt="" width="720" height="1527" loading="lazy">
+          </div>
+
+          <ol class="process-list">
+            <li>
+              <h3>Entender</h3>
+              <p>Converso com quem vive o problema e vejo como ele é resolvido hoje.</p>
+            </li>
+            <li>
+              <h3>Testar</h3>
+              <p>Desenho a menor versão possível e mostro para quem vai usar.</p>
+            </li>
+            <li>
+              <h3>Construir</h3>
+              <p>Transformo o desenho em produto e uso IA onde ela economiza tempo.</p>
+            </li>
+            <li>
+              <h3>Crescer</h3>
+              <p>Acompanho o uso, melhoro o produto e levo o que aprendi para o próximo.</p>
+            </li>
+          </ol>
         </div>
       </div>
     </section>
@@ -902,38 +539,26 @@
       <div class="shell">
         <div class="contact-grid">
           <div class="contact-aside" data-entra>
-            <p class="eyebrow" data-item>Me conte sobre o projeto</p>
-            <h2 data-risca>Vamos iniciar<br><em class="section-em">o seu projeto?</em></h2>
+            <p class="eyebrow" data-item>Contato</p>
+            <h2 data-risca>Vamos construir<br><em class="section-em">algo juntos?</em></h2>
             <p data-item>
               Preencha os campos e sua mensagem já sai pronta no meu WhatsApp.
               Costumo responder no mesmo dia.
             </p>
 
             <div class="contact-channels" data-item>
-              <a href="https://wa.me/5511966456376?text=Ol%C3%A1%2C%20Gabriel.%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento."
+              <a href="https://wa.me/5511966456376?text=Ol%C3%A1%2C%20Gabriel.%20Vim%20pelo%20site%20e%20quero%20conversar."
                 target="_blank" rel="noopener">
                 <span>WhatsApp</span>
                 <b>(11) 96645-6376 <span aria-hidden="true">↗</span></b>
-              </a>
-              <a href="mailto:softtechinovations@gmail.com">
-                <span>E-mail</span>
-                <b>softtechinovations@gmail.com <span aria-hidden="true">↗</span></b>
               </a>
               <a href="https://www.instagram.com/gabrielpmota_of/" target="_blank" rel="noopener">
                 <span>Instagram</span>
                 <b>@gabrielpmota_of <span aria-hidden="true">↗</span></b>
               </a>
-              <a href="https://github.com/gpm0x" target="_blank" rel="noopener">
-                <span>GitHub</span>
-                <b>gpm0x <span aria-hidden="true">↗</span></b>
-              </a>
               <a href="https://www.linkedin.com/in/gabriel-mota-5a0a80353/" target="_blank" rel="noopener">
-                <span>Linkedin</span>
-                <b>@Gabriel Mota <span aria-hidden="true">↗</span></b>
-              </a>
-              <a href="https://www.instagram.com/gabrielpmota_of/" target="_blank" rel="noopener">
-                <span>Youtube</span>
-                <b>@gabrielpmota_of <span aria-hidden="true">↗</span></b>
+                <span>LinkedIn</span>
+                <b>Gabriel Mota <span aria-hidden="true">↗</span></b>
               </a>
             </div>
           </div>
@@ -953,42 +578,31 @@
               </div>
             </div>
 
-            <div class="gf-row">
-              <div class="gf-field">
-                <label for="gfTipo">Tipo de projeto</label>
-                <select class="gf-input" id="gfTipo" name="tipo">
-                  <option value="">Selecione…</option>
-                  <option>Site institucional</option>
-                  <option>Landing page</option>
-                  <option>Página de vendas</option>
-                  <option>E-commerce</option>
-                  <option>Sistema web</option>
-                  <option>Outro / não sei ainda</option>
-                </select>
-              </div>
-              <div class="gf-field">
-                <label for="gfPrazo">Prazo desejado</label>
-                <select class="gf-input" id="gfPrazo" name="prazo">
-                  <option value="">Selecione…</option>
-                  <option>O quanto antes</option>
-                  <option>Em até 1 mês</option>
-                  <option>Em 1 a 3 meses</option>
-                  <option>Ainda estou pesquisando</option>
-                </select>
-              </div>
+            <div class="gf-field">
+              <label for="gfTipo">Assunto</label>
+              <select class="gf-input" id="gfTipo" name="tipo">
+                <option value="">Selecione…</option>
+                <option>Desenvolvimento de site</option>
+                <option>Automação</option>
+                <option>Sistema</option>
+                <option>SalonAI</option>
+                <option>DietAI</option>
+                <option>Parceria ou investimento</option>
+                <option>Outro assunto</option>
+              </select>
             </div>
 
             <div class="gf-field">
-              <label for="gfMensagem">Sobre o projeto <b>*</b></label>
+              <label for="gfMensagem">Mensagem <b>*</b></label>
               <textarea class="gf-input" id="gfMensagem" name="mensagem" rows="5" required
-                placeholder="O que você precisa? Conte o essencial."></textarea>
+                placeholder="Qual problema você quer resolver?"></textarea>
             </div>
 
             <p class="gf-error" id="gfError" role="alert" hidden></p>
             <p class="gf-success" id="gfSuccess" role="status" hidden></p>
 
             <div class="gf-submit">
-              <button class="button button--acid" type="submit" id="gfSubmit">
+              <button class="button button--azul" type="submit" id="gfSubmit">
                 Enviar pelo WhatsApp <span aria-hidden="true">↗</span>
               </button>
               <p class="gf-note">Ao enviar, o WhatsApp abre com a mensagem já escrita — você só confirma.</p>
@@ -1009,9 +623,9 @@
           <div class="footer-col">
             <h3>Navegação</h3>
             <ul>
-              <li><a href="#inicio">Início</a></li>
-              <li><a href="#trabalhos">Projetos</a></li>
+              <li><a href="#inicio">Home</a></li>
               <li><a href="#servicos">Serviços</a></li>
+              <li><a href="#empresas">Empresas</a></li>
               <li><a href="#sobre">Sobre</a></li>
               <li><a href="#contato">Contato</a></li>
             </ul>
@@ -1023,32 +637,7 @@
               <li><a href="https://www.instagram.com/gabrielpmota_of/" target="_blank" rel="noopener">Instagram</a></li>
               <li><a href="https://www.linkedin.com/in/gabriel-mota-5a0a80353/" target="_blank"
                   rel="noopener">LinkedIn</a></li>
-              <li><a href="https://www.youtube.com/@devgabriux" target="_blank" rel="noopener">YouTube</a></li>
               <li><a href="https://github.com/gpm0x" target="_blank" rel="noopener">GitHub</a></li>
-            </ul>
-          </div>
-          <div class="footer-col">
-            <h3>Estúdio</h3>
-            <ul>
-              <li>
-                <p>SoftTech Inovations</p>
-              </li>
-              <li>
-                <p>Desenvolvimento web &amp; soluções digitais</p>
-              </li>
-              <li>
-                <p>Taboão da Serra — SP, Brasil</p>
-              </li>
-            </ul>
-          </div>
-          <div class="footer-col">
-            <h3>Contato direto</h3>
-            <ul>
-              <li><a href="tel:+5511966456376">(11) 96645-6376</a></li>
-              <li><a href="mailto:softtechinovations08@gmail.com">softtechinovations08@gmail.com</a></li>
-              <li>
-                <p>Atendimento 100% online para todo o Brasil.</p>
-              </li>
             </ul>
           </div>
         </div>
@@ -1061,27 +650,12 @@
     </div>
   </footer>
 
-  <!-- ============ Lightbox ============ -->
-  <div class="pf-lightbox" id="pfLightbox" aria-hidden="true" role="dialog" aria-modal="true"
-    aria-labelledby="pfLbTitle">
-    <button class="pf-lb-close" id="pfLbClose" type="button" aria-label="Fechar projeto">✕</button>
-    <button class="pf-lb-nav pf-lb-prev" id="pfLbPrev" type="button" aria-label="Projeto anterior">←</button>
-    <button class="pf-lb-nav pf-lb-next" id="pfLbNext" type="button" aria-label="Próximo projeto">→</button>
-
-    <div class="pf-lb-inner">
-      <div class="pf-lb-images" id="pfLbImages"></div>
-      <div class="pf-lb-body">
-        <span class="pf-lb-category" id="pfLbCategory"></span>
-        <h2 class="pf-lb-title" id="pfLbTitle"></h2>
-        <p class="pf-lb-desc" id="pfLbDesc"></p>
-        <dl class="pf-lb-meta" id="pfLbMeta"></dl>
-        <div class="pf-lb-tags" id="pfLbTags"></div>
-        <div class="pf-lb-actions" id="pfLbActions"></div>
-      </div>
-    </div>
-  </div>
-
-  <script src="assets/js/gm.js?v=3.1.6" defer></script>
+  <!-- Animação: GSAP + ScrollTrigger + Lenis (scroll suave). Se a CDN falhar,
+       o gm.js cai no modo sem animação de scroll e o site continua inteiro. -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="assets/js/gm.js?v=8.0.0" defer></script>
 </body>
 
 </html>

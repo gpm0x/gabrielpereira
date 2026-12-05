@@ -4,141 +4,6 @@
    falhar, a página continua legível e navegável.
    ============================================================ */
 
-// Dados dos projetos usados pelo lightbox.
-// Campos vazios somem sozinhos da tela.
-window.GM_PROJETOS = [
-  {
-    title: "Clube do Livro — Plataforma de Assinatura",
-    description: "Página de vendas animada para uma plataforma de assinatura de livros.",
-    category: "Projeto cliente · Página de vendas",
-    tags: ["Animações", "Página de vendas", "HTML5", "CSS", "JavaScript"],
-    url: "https://clubedoslivros.vercel.app/",
-    repo: "https://github.com/gpm0x/clubedoslivros",
-    ano: "2026",
-    images: ["assets/images/portfolio/thumbs/clubedolivro.webp"]
-  },
-  {
-    title: "DIETAI",
-    description: "Página de vendas moderna para o DIETAI, desenvolvida com React, TypeScript e Tailwind CSS, focada em performance e conversão.",
-    category: "Página de vendas",
-    tags: ["React", "TypeScript", "Tailwind CSS"],
-    url: "https://dietai-pearl.vercel.app/",
-    repo: "https://github.com/gpm0x/DIETAI-SITE",
-    ano: "2026",
-    images: ["assets/images/portfolio/thumbs/dietal.webp"]
-  },
-  {
-    title: "Livia Tupinambá",
-    description: "Loja virtual desenvolvida na plataforma Yampi com tema customizado, design responsivo e foco na experiência de compra.",
-    category: "E-commerce",
-    tags: ["Yampi", "Tema customizado", "E-commerce"],
-    url: "https://liviatupinamba.com.br",
-    repo: "",
-    ano: "",
-    images: ["assets/images/portfolio/thumbs/ecommerce.webp"]
-  },
-  {
-    title: "Portfólio Eliel Nicolas",
-    description: "Portfólio profissional em React, TypeScript e Tailwind CSS, com foco em apresentação de projetos e experiência do usuário.",
-    category: "Portfólio",
-    tags: ["React", "TypeScript", "Tailwind CSS"],
-    url: "https://elielnicolas.vercel.app/",
-    repo: "https://github.com/gpm0x/elielnicolas",
-    ano: "2026",
-    images: ["assets/images/portfolio/thumbs/elielnicolas.png"]
-  },
-  {
-    title: "GlobalBank",
-    description: "Site institucional moderno para empresa do setor financeiro, desenvolvido com React, TypeScript e Tailwind CSS.",
-    category: "Site institucional",
-    tags: ["React", "TypeScript", "Tailwind CSS"],
-    url: "https://globalbankai.vercel.app/",
-    repo: "https://github.com/gpm0x/globalbank",
-    ano: "2026",
-    images: ["assets/images/portfolio/thumbs/globalbank.webp"]
-  },
-  {
-    title: "Shadows",
-    description: "Website corporativo desenvolvido com tecnologias modernas, oferecendo alta performance e visual profissional.",
-    category: "Site institucional",
-    tags: ["React", "TypeScript", "Tailwind CSS"],
-    url: "https://shadows-esports.vercel.app/",
-    repo: "https://github.com/gpm0x/shadows-esports",
-    ano: "2026",
-    images: ["assets/images/portfolio/thumbs/shadows.webp"]
-  },
-  {
-    title: "Landing Page Neymar",
-    description: "Landing page inspirada no atleta Neymar, com narrativa visual forte e foco em impacto.",
-    category: "Landing page",
-    tags: ["HTML", "CSS", "JavaScript"],
-    url: "https://neymarsantos.vercel.app/",
-    repo: "https://github.com/gpm0x/neymarsantos",
-    ano: "2026",
-    images: ["assets/images/portfolio/thumbs/neymar.png"]
-  },
-  {
-    title: "Homem Aranha",
-    description: "Landing page para divulgação do filme Homem Aranha, desenvolvida com animações interativas.",
-    category: "Landing page",
-    tags: ["HTML", "CSS", "JavaScript", "GSAP"],
-    url: "https://spiderman-cyan.vercel.app/",
-    repo: "https://github.com/gpm0x/spiderman",
-    ano: "2026",
-    images: ["assets/images/portfolio/thumbs/spiderman.png"]
-  },
-  {
-    title: "João Adibe",
-    description: "Landing page de apresentação pessoal, construída para conversão.",
-    category: "Landing page",
-    tags: ["HTML", "CSS", "JavaScript"],
-    url: "https://joaoadibe.vercel.app/",
-    repo: "https://github.com/gpm0x/Jo-oAdibe",
-    ano: "2026",
-    images: ["assets/images/portfolio/thumbs/joaoAdibe.png"]
-  },
-  {
-    title: "Augusto Tattoo",
-    description: "Landing page para um cliente tatuador, com o objetivo de apresentar o serviço e o portfólio.",
-    category: "Landing page · Cliente",
-    tags: ["HTML", "CSS", "JavaScript"],
-    url: "https://augustotattoo.vercel.app/",
-    repo: "https://github.com/gpm0x/augustotattoo",
-    ano: "2026",
-    images: ["assets/images/portfolio/thumbs/augusto.webp"]
-  },
-  {
-    title: "Eliel Consultoria",
-    description: "Página de vendas moderna e minimalista, com o objetivo de apresentar o produto do cliente.",
-    category: "Página de vendas",
-    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
-    url: "https://elielconsultoria.vercel.app",
-    repo: "https://github.com/gpm0x/elielconsultoria",
-    ano: "2026",
-    images: ["assets/images/portfolio/thumbs/paginadevendas.webp"]
-  },
-  {
-    title: "Lebron James",
-    description: "Website moderno e minimalista com foco em apresentação visual e alta performance.",
-    category: "Website",
-    tags: ["HTML", "CSS", "JavaScript"],
-    url: "https://lebronjames-bay.vercel.app/",
-    repo: "https://github.com/gpm0x/lebronjames",
-    ano: "2026",
-    images: ["assets/images/portfolio/thumbs/lebronjames.webp"]
-  },
-  {
-    title: "Monster Mango Louco",
-    description: "Landing page vibrante e dinâmica inspirada no energético Monster Mango Louco.",
-    category: "Landing page",
-    tags: ["HTML", "CSS", "JavaScript"],
-    url: "https://monster-mangolouco.vercel.app",
-    repo: "https://github.com/gpm0x/monster_mangolouco",
-    ano: "2026",
-    images: ["assets/images/portfolio/thumbs/monstermango.webp"]
-  }
-];
-
 (function () {
   "use strict";
 
@@ -157,13 +22,30 @@ window.GM_PROJETOS = [
     var barra = el.querySelector(".loader-bar span");
     var pct = el.querySelector("[data-pct]");
     var n = 0;
+    var fechou = false;
 
     function fechar() {
-      if (!el.isConnected) return;
-      el.classList.add("pronto");
+      if (fechou || !el.isConnected) return;
+      fechou = true;
       document.body.classList.remove("is-locked");
       var hero = document.querySelector(".hero");
       if (hero) hero.classList.add("dentro");
+
+      // Avisa a camada de movimento que a Hero pode fazer a entrada.
+      window.GM_PRONTO = true;
+      document.dispatchEvent(new CustomEvent("gm:pronto"));
+
+      if (window.gsap && !reduzido) {
+        window.gsap.to(el, {
+          yPercent: -100,
+          duration: 1.1,
+          ease: "expo.inOut",
+          onComplete: function () { el.remove(); },
+        });
+        return;
+      }
+
+      el.classList.add("pronto");
       window.setTimeout(function () {
         el.remove();
       }, 700);
@@ -244,18 +126,33 @@ window.GM_PROJETOS = [
       return;
     }
 
+    // [data-risca] começa 100% recortado (clip-path) e o Chrome mede a área
+    // visível já com esse recorte: o título nunca "entraria" na tela. Por isso
+    // quem é vigiado é o pai dele, e o título acende junto.
+    var revelar = new Map();
+    alvos.forEach(function (el) {
+      var vigia = el.hasAttribute("data-risca") && el.parentElement ? el.parentElement : el;
+      if (!revelar.has(vigia)) revelar.set(vigia, []);
+      revelar.get(vigia).push(el);
+    });
+
+    var degraus = [];
+    for (var d = 0; d <= 20; d++) degraus.push(d / 20);
+
     var obs = new IntersectionObserver(
       function (entradas) {
         entradas.forEach(function (e) {
           if (!e.isIntersecting) return;
-          e.target.classList.add("dentro");
+          // Pais altos nunca chegam a 15% visíveis: 140px na tela já bastam.
+          if (e.intersectionRatio < 0.15 && e.intersectionRect.height < 140) return;
+          (revelar.get(e.target) || []).forEach(function (el) { el.classList.add("dentro"); });
           obs.unobserve(e.target);
         });
       },
-      { rootMargin: "0px 0px -12% 0px", threshold: 0.15 }
+      { rootMargin: "0px 0px -12% 0px", threshold: degraus }
     );
 
-    alvos.forEach(function (el) { obs.observe(el); });
+    revelar.forEach(function (_, vigia) { obs.observe(vigia); });
   })();
 
   /* ---------- Spotlight que segue o cursor ---------- */
@@ -270,43 +167,29 @@ window.GM_PROJETOS = [
     });
   })();
 
-  /* ---------- Contadores ---------- */
-  (function contadores() {
-    var nums = document.querySelectorAll("[data-count]");
-    if (!nums.length) return;
-
-    function contar(el) {
-      var alvo = parseInt(el.getAttribute("data-count"), 10) || 0;
-      if (reduzido) {
-        el.textContent = String(alvo);
-        return;
-      }
-      var inicio = performance.now();
-      var dur = 1400;
-      (function passo(agora) {
-        var t = Math.min(1, (agora - inicio) / dur);
-        var eased = 1 - Math.pow(1 - t, 3);
-        el.textContent = String(Math.round(alvo * eased));
-        if (t < 1) requestAnimationFrame(passo);
-      })(inicio);
-    }
-
-    if (!("IntersectionObserver" in window)) {
-      nums.forEach(contar);
+  /* ---------- Processo: a cena acompanha a etapa que está na tela ---------- */
+  (function processo() {
+    var obra = document.querySelector(".obra");
+    var etapas = Array.prototype.slice.call(document.querySelectorAll(".process-list li"));
+    if (!obra || !etapas.length || !("IntersectionObserver" in window)) {
+      etapas.forEach(function (li) { li.classList.add("atual"); });
       return;
     }
 
-    var obs = new IntersectionObserver(
-      function (entradas) {
-        entradas.forEach(function (e) {
-          if (!e.isIntersecting) return;
-          contar(e.target);
-          obs.unobserve(e.target);
-        });
-      },
-      { threshold: 0.5 }
-    );
-    nums.forEach(function (el) { obs.observe(el); });
+    function mostra(n) {
+      obra.setAttribute("data-etapa", n);
+      etapas.forEach(function (li, i) { li.classList.toggle("atual", i === n); });
+    }
+    mostra(0);
+
+    // No celular a cena ocupa o topo: a linha de leitura fica mais embaixo.
+    var linha = window.matchMedia("(max-width: 900px)").matches ? 72 : 55;
+    var obs = new IntersectionObserver(function (entradas) {
+      entradas.forEach(function (e) {
+        if (e.isIntersecting) mostra(etapas.indexOf(e.target));
+      });
+    }, { rootMargin: "-" + linha + "% 0px -" + (99 - linha) + "% 0px" });
+    etapas.forEach(function (li) { obs.observe(li); });
   })();
 
   /* ---------- Link ativo na navegação ---------- */
@@ -325,7 +208,9 @@ window.GM_PROJETOS = [
         entradas.forEach(function (e) {
           if (!e.isIntersecting) return;
           links.forEach(function (a) { a.classList.remove("ativo"); });
-          if (mapa[e.target.id]) mapa[e.target.id].classList.add("ativo");
+          // data-nav: seções sem link próprio acendem o link da seção a que pertencem.
+          var link = mapa[e.target.getAttribute("data-nav") || e.target.id];
+          if (link) link.classList.add("ativo");
         });
       },
       { rootMargin: "-45% 0px -50% 0px" }
@@ -334,6 +219,7 @@ window.GM_PROJETOS = [
     Object.keys(mapa).forEach(function (id) {
       obs.observe(document.getElementById(id));
     });
+    document.querySelectorAll("[data-nav]").forEach(function (s) { obs.observe(s); });
   })();
 
   /* ---------- Formulário → WhatsApp ----------
@@ -391,7 +277,6 @@ window.GM_PROJETOS = [
         contato: ehEmail ? contato.toLowerCase() : contato,
         ehEmail: ehEmail,
         tipo: linha("gfTipo"),
-        prazo: linha("gfPrazo"),
         mensagem: texto("gfMensagem"),
       };
     }
@@ -411,21 +296,20 @@ window.GM_PROJETOS = [
         }
       }
 
-      if (!d.mensagem) return { campo: "gfMensagem", msg: "Conte um pouco sobre o projeto." };
+      if (!d.mensagem) return { campo: "gfMensagem", msg: "Escreva sua mensagem." };
       return null;
     }
 
     function buildWhatsAppMessage(d) {
       var blocos = [
-        "🚀 *NOVO CONTATO — LANDING PAGE 6.0*",
+        "🚀 *NOVO CONTATO PELO SITE*",
         "👤 *Nome:*\n" + d.nome,
         d.ehEmail
           ? "📧 *E-mail:*\n" + d.contato
           : "📱 *Telefone:*\n" + formataTelefone(d.contato),
       ];
-      if (d.tipo) blocos.push("💻 *Tipo de projeto:*\n" + d.tipo);
-      if (d.prazo) blocos.push("⏰ *Prazo desejado:*\n" + d.prazo);
-      blocos.push("📝 *Sobre o projeto:*\n" + d.mensagem);
+      if (d.tipo) blocos.push("💡 *Assunto:*\n" + d.tipo);
+      blocos.push("📝 *Mensagem:*\n" + d.mensagem);
       return blocos.join("\n\n");
     }
 
@@ -523,287 +407,413 @@ window.GM_PROJETOS = [
     });
   })();
 
-  /* ---------- Carrossel de projetos ----------
-     Roda sozinho, mas nunca contra o usuário: pausa no hover, no foco,
-     quando a aba some, quando sai da tela e quando o lightbox abre. */
-  (function carrossel() {
-    var raiz = document.getElementById("pfCarousel");
-    var palco = document.getElementById("pfStage");
-    if (!raiz || !palco) return;
+  /* ---------- Cards de serviços ----------
+     O preenchimento azul nasce do ponto onde o mouse entra no card, e o
+     clique já deixa o assunto escolhido no formulário de contato. */
+  (function cardsServico() {
+    var cards = document.querySelectorAll(".svc");
+    if (!cards.length) return;
+    var tipo = document.getElementById("gfTipo");
 
-    var slides = Array.prototype.slice.call(palco.querySelectorAll(".pf-slide"));
-    var linhas = Array.prototype.slice.call(raiz.querySelectorAll(".pf-index-row"));
-    var contador = document.getElementById("pfAtual");
-    var btnPrev = document.getElementById("pfPrev");
-    var btnNext = document.getElementById("pfNext");
-    var btnPlay = document.getElementById("pfPlay");
-    var lista = document.getElementById("pfIndex");
-    if (slides.length < 2) return;
-
-    var DURACAO = 6000;
-    var atual = 0;
-    var timer = null;
-    var querRodar = !reduzido;
-    var travas = 0; // hover, foco, aba oculta, fora da tela, lightbox
-
-    palco.classList.add("pronto");
-    raiz.style.setProperty("--pf-dur", DURACAO / 1000 + "s");
-    if (reduzido) raiz.classList.add("sem-auto");
-
-    function pinta(i) {
-      atual = (i + slides.length) % slides.length;
-
-      slides.forEach(function (s, n) {
-        var on = n === atual;
-        s.classList.toggle("ativo", on);
-        if (on) s.removeAttribute("aria-hidden");
-        else s.setAttribute("aria-hidden", "true");
+    cards.forEach(function (card) {
+      card.addEventListener("pointerenter", function (e) {
+        var r = card.getBoundingClientRect();
+        card.style.setProperty("--mx", ((e.clientX - r.left) / r.width) * 100 + "%");
+        card.style.setProperty("--my", ((e.clientY - r.top) / r.height) * 100 + "%");
       });
-
-      linhas.forEach(function (l, n) {
-        l.classList.toggle("ativo", n === atual);
-        l.setAttribute("aria-current", n === atual ? "true" : "false");
-      });
-
-      if (contador) contador.textContent = String(atual + 1).padStart(2, "0");
-      rolaIndice();
-    }
-
-    // Mantém a linha ativa visível na lista (vertical no desktop, horizontal no mobile).
-    function rolaIndice() {
-      var linha = linhas[atual];
-      if (!lista || !linha) return;
-      var lr = lista.getBoundingClientRect();
-      var br = linha.getBoundingClientRect();
-      if (br.top < lr.top || br.bottom > lr.bottom) {
-        lista.scrollTop += br.top - lr.top - lr.height / 2 + br.height / 2;
+      var link = card.querySelector(".svc-cta");
+      if (link && tipo) {
+        link.addEventListener("click", function () {
+          var valor = card.getAttribute("data-tipo");
+          Array.prototype.forEach.call(tipo.options, function (o) {
+            if (o.text === valor) tipo.value = o.value || o.text;
+          });
+        });
       }
-      if (br.left < lr.left || br.right > lr.right) {
-        lista.scrollLeft += br.left - lr.left - lr.width / 2 + br.width / 2;
-      }
-    }
-
-    function agenda() {
-      cancela();
-      if (!querRodar || travas > 0) return;
-      timer = window.setTimeout(function () {
-        pinta(atual + 1);
-        agenda();
-      }, DURACAO);
-    }
-
-    function cancela() {
-      if (timer) {
-        window.clearTimeout(timer);
-        timer = null;
-      }
-    }
-
-    // Reinicia a barra de progresso do zero forçando um reflow na animação.
-    function reinicia() {
-      var barra = linhas[atual] && linhas[atual].querySelector(".pf-index-bar i");
-      if (!barra) return;
-      barra.style.animation = "none";
-      void barra.offsetWidth;
-      barra.style.animation = "";
-    }
-
-    function vaiPara(i, manual) {
-      pinta(i);
-      reinicia();
-      if (manual && querRodar) {
-        // Um toque do usuário não deve ser atropelado meio segundo depois.
-        cancela();
-        agenda();
-      } else {
-        agenda();
-      }
-    }
-
-    function trava(ligar) {
-      travas += ligar ? 1 : -1;
-      if (travas < 0) travas = 0;
-      raiz.classList.toggle("pausado", travas > 0 || !querRodar);
-      if (travas > 0) cancela();
-      else agenda();
-    }
-
-    // Expõe a trava para o lightbox pausar o carrossel enquanto estiver aberto.
-    window.GM_pausaCarrossel = trava;
-
-    btnPrev.addEventListener("click", function () { vaiPara(atual - 1, true); });
-    btnNext.addEventListener("click", function () { vaiPara(atual + 1, true); });
-
-    linhas.forEach(function (l, n) {
-      l.addEventListener("click", function () { vaiPara(n, true); });
     });
-
-    btnPlay.addEventListener("click", function () {
-      querRodar = !querRodar;
-      raiz.classList.toggle("sem-auto", !querRodar);
-      raiz.classList.toggle("pausado", !querRodar || travas > 0);
-      btnPlay.setAttribute("aria-pressed", querRodar ? "true" : "false");
-      btnPlay.setAttribute("aria-label", querRodar ? "Pausar rotação automática" : "Retomar rotação automática");
-      btnPlay.innerHTML = querRodar
-        ? '<span class="pf-ico-pause" aria-hidden="true"></span>'
-        : '<span class="pf-ico-play" aria-hidden="true"></span>';
-      if (querRodar) { reinicia(); agenda(); } else { cancela(); }
-    });
-
-    raiz.addEventListener("pointerenter", function () { trava(true); });
-    raiz.addEventListener("pointerleave", function () { trava(false); });
-    raiz.addEventListener("focusin", function () { trava(true); });
-    raiz.addEventListener("focusout", function (e) {
-      if (!raiz.contains(e.relatedTarget)) trava(false);
-    });
-
-    document.addEventListener("visibilitychange", function () {
-      trava(document.hidden);
-    });
-
-    if ("IntersectionObserver" in window) {
-      var visivel = true;
-      new IntersectionObserver(
-        function (entradas) {
-          var agora = entradas[0].isIntersecting;
-          if (agora === visivel) return;
-          visivel = agora;
-          trava(!agora);
-        },
-        { threshold: 0.2 }
-      ).observe(raiz);
-    }
-
-    raiz.addEventListener("keydown", function (e) {
-      if (e.key === "ArrowLeft") { e.preventDefault(); vaiPara(atual - 1, true); }
-      if (e.key === "ArrowRight") { e.preventDefault(); vaiPara(atual + 1, true); }
-    });
-
-    // Arrastar / deslizar no palco
-    var x0 = null;
-    palco.addEventListener("pointerdown", function (e) { x0 = e.clientX; });
-    palco.addEventListener("pointerup", function (e) {
-      if (x0 === null) return;
-      var d = e.clientX - x0;
-      x0 = null;
-      if (Math.abs(d) > 45) vaiPara(atual + (d < 0 ? 1 : -1), true);
-    });
-    palco.addEventListener("pointercancel", function () { x0 = null; });
-
-    pinta(0);
-    agenda();
   })();
 
-  /* ---------- Lightbox dos projetos ---------- */
-  (function lightbox() {
-    var caixa = document.getElementById("pfLightbox");
-    if (!caixa || !window.GM_PROJETOS) return;
+  /* ---------- Demonstrações das empresas ----------
+     Cada botão traz o pedido e a resposta (no HTML) e puxa para a frente a
+     tela de mesmo número. Dados fictícios, nada sai da página. */
+  (function demonstracoes() {
+    document.querySelectorAll("[data-demo]").forEach(function (caixa) {
+      var botoes = caixa.querySelectorAll("[data-pedido]");
+      var telas = caixa.querySelectorAll(".demo-palco img");
+      var pedido = caixa.querySelector(".demo-pedido");
+      var resposta = caixa.querySelector(".demo-resposta");
+      var espera = 0;
+      var obs = null;
 
-    var dados = window.GM_PROJETOS;
-    var atual = 0;
-    var ultimoFoco = null;
+      function roda(n) {
+        var texto = botoes[n].getAttribute("data-pedido");
+        var letras = reduzido ? texto.length : 0;
+        window.clearTimeout(espera);
+        botoes.forEach(function (b, i) { b.setAttribute("aria-pressed", i === n ? "true" : "false"); });
+        telas.forEach(function (t, i) { t.setAttribute("data-pos", (i - n + telas.length) % telas.length); });
+        resposta.textContent = "";
+        resposta.classList.remove("entra");
+        pedido.classList.add("digitando");
 
-    var els = {
-      imgs: document.getElementById("pfLbImages"),
-      cat: document.getElementById("pfLbCategory"),
-      titulo: document.getElementById("pfLbTitle"),
-      desc: document.getElementById("pfLbDesc"),
-      meta: document.getElementById("pfLbMeta"),
-      tags: document.getElementById("pfLbTags"),
-      acoes: document.getElementById("pfLbActions"),
-    };
-
-    function pintar(i) {
-      var p = dados[i];
-      if (!p) return;
-      atual = i;
-
-      els.imgs.innerHTML = (p.images || [])
-        .map(function (src) {
-          return '<img src="' + src + '" alt="' + p.title.replace(/"/g, "&quot;") + '" loading="lazy">';
-        })
-        .join("");
-
-      els.cat.textContent = p.category || "";
-      els.titulo.textContent = p.title || "";
-      els.desc.textContent = p.description || "";
-
-      var meta = "";
-      if (p.ano) meta += "<dt>Ano</dt><dd>" + p.ano + "</dd>";
-      if (p.cliente) meta += "<dt>Cliente</dt><dd>" + p.cliente + "</dd>";
-      if (p.papel) meta += "<dt>Papel</dt><dd>" + p.papel + "</dd>";
-      els.meta.innerHTML = meta;
-      els.meta.hidden = !meta;
-
-      els.tags.innerHTML = (p.tags || [])
-        .map(function (t) { return "<span>" + t.trim() + "</span>"; })
-        .join("");
-
-      var acoes = "";
-      if (p.url) {
-        acoes +=
-          '<a class="button button--acid" href="' + p.url +
-          '" target="_blank" rel="noopener">Ver online <span aria-hidden="true">↗</span></a>';
+        (function digita() {
+          pedido.textContent = texto.slice(0, letras);
+          if (letras < texto.length) {
+            letras++;
+            espera = window.setTimeout(digita, 28);
+            return;
+          }
+          espera = window.setTimeout(function () {
+            pedido.classList.remove("digitando");
+            resposta.textContent = botoes[n].getAttribute("data-resposta");
+            resposta.classList.add("entra");
+          }, reduzido ? 0 : 450);
+        })();
       }
-      if (p.repo) {
-        acoes +=
-          '<a class="button button--ghost" href="' + p.repo +
-          '" target="_blank" rel="noopener">Ver código <span aria-hidden="true">↗</span></a>';
+
+      function escolhe(n) {
+        if (obs) obs.disconnect();
+        roda(n);
       }
-      els.acoes.innerHTML = acoes;
-    }
+      botoes.forEach(function (b, i) { b.addEventListener("click", function () { escolhe(i); }); });
+      telas.forEach(function (t, i) { t.addEventListener("click", function () { escolhe(i); }); });
 
-    var pausado = false;
+      // O primeiro pedido roda sozinho quando a demonstração aparece.
+      if (reduzido || !("IntersectionObserver" in window)) return;
+      obs = new IntersectionObserver(function (entradas) {
+        if (entradas.some(function (e) { return e.isIntersecting; })) escolhe(0);
+      }, { threshold: 0.5 });
+      obs.observe(caixa);
+    });
+  })();
 
-    function abrir(i) {
-      ultimoFoco = document.activeElement;
-      pintar(i);
-      caixa.classList.add("aberto");
-      caixa.setAttribute("aria-hidden", "false");
-      document.body.classList.add("is-locked");
-      if (window.GM_pausaCarrossel && !pausado) {
-        window.GM_pausaCarrossel(true);
-        pausado = true;
-      }
-      var fechar = document.getElementById("pfLbClose");
-      if (fechar) fechar.focus();
-    }
+  /* ---------- Movimento: GSAP + ScrollTrigger + Lenis ----------
+     Só liga com as bibliotecas carregadas e sem "reduzir movimento".
+     É uma camada por cima: sem ela, o site continua completo. */
+  (function movimento() {
+    var gsap = window.gsap;
+    var ST = window.ScrollTrigger;
+    if (!gsap || !ST || reduzido) return;
 
-    function fechar() {
-      caixa.classList.remove("aberto");
-      caixa.setAttribute("aria-hidden", "true");
-      document.body.classList.remove("is-locked");
-      if (window.GM_pausaCarrossel && pausado) {
-        window.GM_pausaCarrossel(false);
-        pausado = false;
-      }
-      if (ultimoFoco) ultimoFoco.focus();
-    }
+    gsap.registerPlugin(ST);
+    document.documentElement.classList.add("gsap");
 
-    function mover(passo) {
-      pintar((atual + passo + dados.length) % dados.length);
-    }
+    var ponteiroFino = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 
-    document.querySelectorAll("[data-projeto]").forEach(function (el) {
-      el.addEventListener("click", function () {
-        abrir(parseInt(el.getAttribute("data-projeto"), 10) || 0);
+    // Quebra o texto em palavras (.w) e, se pedido, em letras (.c),
+    // preservando as tags internas (<em>, <i>, <br>…).
+    function quebra(el, letras) {
+      Array.prototype.slice.call(el.childNodes).forEach(function (no) {
+        if (no.nodeType === 1) {
+          quebra(no, letras);
+          return;
+        }
+        if (no.nodeType !== 3 || !no.textContent.trim()) return;
+        var frag = document.createDocumentFragment();
+        no.textContent.split(/(\s+)/).forEach(function (pedaco) {
+          if (!pedaco) return;
+          if (/^\s+$/.test(pedaco)) {
+            frag.appendChild(document.createTextNode(" "));
+            return;
+          }
+          var w = document.createElement("span");
+          w.className = "w";
+          if (letras) {
+            Array.from(pedaco).forEach(function (ch) {
+              var c = document.createElement("span");
+              c.className = "c";
+              c.textContent = ch;
+              w.appendChild(c);
+            });
+          } else {
+            w.textContent = pedaco;
+          }
+          frag.appendChild(w);
+        });
+        el.replaceChild(frag, no);
       });
+      return Array.prototype.slice.call(el.querySelectorAll(letras ? ".c" : ".w"));
+    }
+
+    /* --- Scroll suave (Lenis) sincronizado com o ScrollTrigger --- */
+    if (window.Lenis) {
+      var lenis = new window.Lenis({
+        duration: 1.15,
+        easing: function (t) { return Math.min(1, 1.001 - Math.pow(2, -10 * t)); },
+      });
+      lenis.on("scroll", ST.update);
+      gsap.ticker.add(function (t) { lenis.raf(t * 1000); });
+      gsap.ticker.lagSmoothing(0);
+
+      // Menu e loader travam o body com .is-locked: o Lenis acompanha.
+      var sincroniza = function () {
+        if (document.body.classList.contains("is-locked")) lenis.stop();
+        else lenis.start();
+      };
+      sincroniza();
+      new MutationObserver(sincroniza).observe(document.body, { attributes: true, attributeFilter: ["class"] });
+
+      // Âncoras internas rolam pelo Lenis (o "pular para o conteúdo" fica nativo, por causa do foco).
+      document.addEventListener("click", function (e) {
+        var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+        if (!a || e.defaultPrevented || a.classList.contains("skip-link")) return;
+        var id = a.getAttribute("href");
+        if (id.length < 2) return;
+        var alvo = document.querySelector(id);
+        if (!alvo) return;
+        e.preventDefault();
+        lenis.scrollTo(alvo, { offset: id === "#inicio" ? 0 : -90, duration: 1.4, force: true });
+        if (window.history && history.pushState) history.pushState(null, "", id);
+      });
+    }
+
+    /* --- Barra de progresso de leitura --- */
+    var barra = document.querySelector(".scroll-progress i");
+    if (barra) {
+      gsap.to(barra, { scaleX: 1, ease: "none", scrollTrigger: { start: 0, end: "max", scrub: 0.4 } });
+    }
+
+    /* --- Hero ---
+       Só a entrada (quando o loader sai) e a profundidade com o mouse.
+       Nada preso ao scroll: a passagem para a próxima seção é seca. */
+    (function hero() {
+      var secao = document.querySelector(".hero");
+      if (!secao) return;
+      var pin = secao.querySelector(".hero-pin");
+      var foto = secao.querySelector(".hero-pessoa img");
+      if (!pin || !foto) return;
+
+      var gigante = secao.querySelector(".hero-giant");
+      var selosIn = gsap.utils.toArray(".hero-badge-in", secao);
+
+      var letras = [];
+      gsap.utils.toArray(".hero-line", secao).forEach(function (l) {
+        letras = letras.concat(quebra(l.firstElementChild, true));
+        l.setAttribute("aria-hidden", "true"); // o <h1> já tem aria-label
+      });
+      var letrasGigantes = [];
+      gsap.utils.toArray(".hero-giant-line", secao).forEach(function (l) {
+        letrasGigantes = letrasGigantes.concat(quebra(l.firstElementChild, true));
+      });
+
+      // Entrada. Os .from() já deixam tudo no estado inicial enquanto o loader cobre a tela.
+      var intro = gsap.timeline({ paused: true, defaults: { ease: "expo.out" } });
+      intro.from(foto, { yPercent: 22, opacity: 0, duration: 1.6 }, 0)
+        .from(letrasGigantes, { yPercent: 105, duration: 1.3, stagger: 0.035 }, 0.05)
+        .from(letras, { yPercent: 118, rotate: 7, duration: 1.2, stagger: 0.016 }, 0.35)
+        .from(".hero-kicker span", { yPercent: 110, duration: 1 }, 0.35)
+        .from(".hero-topline > span", { y: 16, opacity: 0, duration: 0.9, stagger: 0.08 }, 0.3)
+        .from(".hero-intro, .hero-actions > *", { y: 24, opacity: 0, duration: 1, stagger: 0.07 }, 0.6)
+        .from(selosIn, { scale: 0, rotation: -30, opacity: 0, duration: 1.1, stagger: 0.12, ease: "back.out(1.8)" }, 0.8);
+
+      function toca() {
+        if (intro.progress() === 0 && !intro.isActive()) intro.play();
+      }
+      if (window.GM_PRONTO) gsap.delayedCall(0.1, toca);
+      else document.addEventListener("gm:pronto", function () { gsap.delayedCall(0.35, toca); }, { once: true });
+      gsap.delayedCall(5, toca); // trava de segurança
+
+      // Profundidade com o mouse: nome vai para um lado, foto e selos para o outro.
+      if (ponteiroFino) {
+        var camadas = [
+          { el: gigante, f: -26 },
+          { el: foto, f: 14 },
+        ].concat(selosIn.map(function (el, i) { return { el: el, f: [30, -24, 18][i] || 14 }; }));
+        var movers = camadas.filter(function (c) { return c.el; }).map(function (c) {
+          return {
+            x: gsap.quickTo(c.el, "x", { duration: 0.9, ease: "power3" }),
+            y: gsap.quickTo(c.el, "y", { duration: 0.9, ease: "power3" }),
+            f: c.f,
+          };
+        });
+        pin.addEventListener("pointermove", function (e) {
+          var nx = e.clientX / window.innerWidth - 0.5;
+          var ny = e.clientY / window.innerHeight - 0.5;
+          movers.forEach(function (m) {
+            m.x(nx * m.f);
+            m.y(ny * m.f * 0.5);
+          });
+        });
+      }
+    })();
+
+    /* --- Empresas: o primeiro card trava na tela e o segundo sobe por cima ---
+       Vem antes dos outros gatilhos porque aumenta a altura da página. */
+    (function pilha() {
+      var caixa = document.querySelector(".emp-pilha");
+      var cards = gsap.utils.toArray(".emp");
+      if (!caixa || cards.length !== 2) return;
+
+      var FOLGA = 0.35; // pausa antes e depois da troca, em alturas de tela
+      function topo() { return Math.max(88, (window.innerHeight - caixa.offsetHeight) / 2); }
+      function cabe() { return caixa.offsetHeight + 104 <= window.innerHeight; }
+      // Distância para o segundo card começar logo abaixo da tela.
+      function sobe() {
+        return 24 + (cabe() ? window.innerHeight - topo() : caixa.offsetHeight);
+      }
+      function pausa() { return window.innerHeight * FOLGA; }
+
+      var tl = gsap.timeline({
+        defaults: { ease: "none" },
+        scrollTrigger: {
+          trigger: caixa,
+          pin: true,
+          scrub: true,
+          invalidateOnRefresh: true,
+          // Card maior que a tela: só trava depois que ele foi lido até o fim.
+          start: function () { return cabe() ? "top " + topo() : "bottom bottom-=12"; },
+          end: function () { return "+=" + (sobe() + pausa() * 2); },
+        },
+      });
+      tl.fromTo(cards[1], { y: sobe }, { y: 0, duration: sobe(), immediateRender: true }, pausa())
+        .to(cards[0], { scale: 0.94, y: -26, transformOrigin: "50% 0%", duration: sobe() }, pausa())
+        .to({}, { duration: pausa() });
+
+      gsap.fromTo(cards[0], { rotationX: -16, opacity: 0.3, transformPerspective: 1400 }, {
+        rotationX: 0, opacity: 1, ease: "none",
+        scrollTrigger: { trigger: caixa, start: "top 95%", end: "top 35%", scrub: true },
+      });
+
+      // Teclado: se o foco cair no card escondido, a página vai até ele.
+      caixa.addEventListener("focusin", function (e) {
+        if (!e.target.matches(":focus-visible")) return;
+        var st = tl.scrollTrigger;
+        var segundo = cards[1].contains(e.target);
+        if (segundo && st.progress < 0.8) window.scrollTo({ top: st.end - 4, behavior: "instant" });
+        if (!segundo && st.progress > 0.25) window.scrollTo({ top: st.start, behavior: "instant" });
+      });
+    })();
+
+    /* --- Palavras em itálico dos títulos deslizam com o scroll --- */
+    gsap.utils.toArray(".section-em").forEach(function (em) {
+      gsap.fromTo(em,
+        { xPercent: 14 },
+        { xPercent: 0, ease: "none", scrollTrigger: { trigger: em, start: "top bottom", end: "top 40%", scrub: 1 } });
     });
 
-    document.getElementById("pfLbClose").addEventListener("click", fechar);
-    document.getElementById("pfLbPrev").addEventListener("click", function () { mover(-1); });
-    document.getElementById("pfLbNext").addEventListener("click", function () { mover(1); });
+    /* --- Sobre: os selos do fundador chegam e ficam flutuando --- */
+    var chipsSobre = gsap.utils.toArray(".about-chip");
+    if (chipsSobre.length) {
+      gsap.from(chipsSobre, {
+        scale: 0.6, opacity: 0, y: 30, duration: 1, stagger: 0.18, ease: "back.out(1.7)",
+        scrollTrigger: { trigger: ".about-visual", start: "top 70%" },
+      });
+      chipsSobre.forEach(function (c, i) {
+        gsap.to(c, { yPercent: i % 2 ? 18 : -18, duration: 2.4 + i * 0.4, ease: "sine.inOut", repeat: -1, yoyo: true });
+      });
+    }
 
-    caixa.addEventListener("click", function (e) {
-      if (e.target === caixa) fechar();
-    });
+    /* --- Como eu construo: mensagens soltas viram uma lista resolvida --- */
+    (function notas() {
+      var itens = gsap.utils.toArray(".notas li");
+      if (!itens.length) return;
+      var solto = [[-7, 30, -8], [5, -10, 6], [-9, 40, 9], [4, -20, -7], [-5, 10, 5]];
+      var tl = gsap.timeline({
+        scrollTrigger: { trigger: ".notas", start: "top 75%", end: "center 48%", scrub: 0.8 },
+      });
+      itens.forEach(function (li, i) {
+        var s = solto[i % solto.length];
+        tl.from(li, { xPercent: s[0], y: s[1], rotation: s[2], duration: 1, ease: "power2.inOut" }, i * 0.12);
+        tl.from(li.querySelector("span"), { scale: 0, opacity: 0, duration: 0.4, ease: "back.out(2)" }, 0.9 + i * 0.12);
+      });
+    })();
 
-    document.addEventListener("keydown", function (e) {
-      if (!caixa.classList.contains("aberto")) return;
-      if (e.key === "Escape") fechar();
-      if (e.key === "ArrowLeft") mover(-1);
-      if (e.key === "ArrowRight") mover(1);
-    });
+    /* --- Serviços: os cards sobem em lote, inclinados, conforme entram --- */
+    var servicos = gsap.utils.toArray(".svc");
+    if (servicos.length) {
+      gsap.set(servicos, { opacity: 0, y: 80, rotateX: -14, transformPerspective: 900, transformOrigin: "50% 100%" });
+      ST.batch(servicos, {
+        start: "top 90%",
+        once: true,
+        onEnter: function (lote) {
+          gsap.to(lote, { opacity: 1, y: 0, rotateX: 0, duration: 1.1, stagger: 0.1, ease: "expo.out" });
+        },
+      });
+    }
+
+    /* --- Sobre: o texto de abertura se "acende" palavra por palavra --- */
+    var lead = document.querySelector(".about-lead");
+    if (lead) {
+      gsap.fromTo(quebra(lead, false), { opacity: 0.14 }, {
+        opacity: 1, stagger: 0.08, ease: "none",
+        scrollTrigger: { trigger: lead, start: "top 85%", end: "bottom 45%", scrub: true },
+      });
+    }
+    var retrato = document.querySelector(".profile-card img");
+    if (retrato) {
+      gsap.fromTo(retrato, { yPercent: -7, scale: 1.16 }, {
+        yPercent: 7, scale: 1.16, ease: "none",
+        scrollTrigger: { trigger: ".profile-card", start: "top bottom", end: "bottom top", scrub: true },
+      });
+    }
+
+    /* --- Contato: o formulário sobe ao entrar --- */
+    var form = document.querySelector(".gf-form");
+    if (form) {
+      gsap.from(form, {
+        y: 90, rotation: -1.5, opacity: 0, duration: 1.2, ease: "expo.out",
+        scrollTrigger: { trigger: ".contact-section", start: "top 70%", toggleActions: "play none none reverse" },
+      });
+    }
+
+    /* --- Rodapé: assinatura gigante nasce letra a letra --- */
+    var assinatura = document.querySelector(".footer-word");
+    if (assinatura) {
+      gsap.from(quebra(assinatura, true), {
+        yPercent: 110, opacity: 0, stagger: 0.03, ease: "none",
+        scrollTrigger: { trigger: ".site-footer", start: "top 95%", end: "top 35%", scrub: 1 },
+      });
+    }
+
+    /* --- Botões magnéticos + cursor (só com mouse) --- */
+    if (ponteiroFino) {
+      document.querySelectorAll(".button, .nav-cta").forEach(function (b) {
+        var xTo = gsap.quickTo(b, "x", { duration: 0.6, ease: "power3" });
+        var yTo = gsap.quickTo(b, "y", { duration: 0.6, ease: "power3" });
+        b.addEventListener("pointermove", function (e) {
+          var r = b.getBoundingClientRect();
+          xTo((e.clientX - r.left - r.width / 2) * 0.28);
+          yTo((e.clientY - r.top - r.height / 2) * 0.4);
+        });
+        b.addEventListener("pointerleave", function () {
+          xTo(0);
+          yTo(0);
+        });
+      });
+
+      var anel = document.createElement("div");
+      var ponto = document.createElement("div");
+      anel.className = "cursor-ring";
+      ponto.className = "cursor-dot";
+      anel.setAttribute("aria-hidden", "true");
+      ponto.setAttribute("aria-hidden", "true");
+      document.body.appendChild(anel);
+      document.body.appendChild(ponto);
+
+      var anelX = gsap.quickTo(anel, "x", { duration: 0.45, ease: "power3" });
+      var anelY = gsap.quickTo(anel, "y", { duration: 0.45, ease: "power3" });
+      var pontoX = gsap.quickTo(ponto, "x", { duration: 0.08 });
+      var pontoY = gsap.quickTo(ponto, "y", { duration: 0.08 });
+      var CLICAVEL = "a, button, select, input, textarea, label, [role='button']";
+
+      window.addEventListener("pointermove", function (e) {
+        if (e.pointerType !== "mouse") return;
+        document.documentElement.classList.add("cursor-on");
+        anelX(e.clientX);
+        anelY(e.clientY);
+        pontoX(e.clientX);
+        pontoY(e.clientY);
+      }, { passive: true });
+      document.addEventListener("pointerover", function (e) {
+        anel.classList.toggle("grande", !!(e.target.closest && e.target.closest(CLICAVEL)));
+      });
+      document.documentElement.addEventListener("pointerleave", function () {
+        document.documentElement.classList.remove("cursor-on");
+      });
+    }
+
+    // Fontes e imagens mudam alturas: recalcula os gatilhos quando tudo assentar.
+    window.addEventListener("load", function () { ST.refresh(); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { ST.refresh(); });
   })();
 
   /* ---------- Ano no rodapé ---------- */
