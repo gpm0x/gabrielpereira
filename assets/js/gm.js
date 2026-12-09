@@ -486,6 +486,113 @@
     });
   })();
 
+  /* ---------- Portfólio pessoal de sites (filtro + lightbox) ---------- */
+  (function portfolioSites() {
+    var grid = document.querySelector(".pf-grid");
+    if (!grid) return;
+
+    var botoes = document.querySelectorAll(".pf-filtros button");
+    var cards = Array.prototype.slice.call(grid.querySelectorAll(".pf-card"));
+    var modal = document.getElementById("pfModal");
+    var img = document.getElementById("pfModalImg");
+    var cat = document.getElementById("pfModalCat");
+    var titulo = document.getElementById("pfModalTitulo");
+    var desc = document.getElementById("pfModalDesc");
+    var linkLive = document.getElementById("pfModalLive");
+    var linkWpp = document.getElementById("pfModalWpp");
+    var btnClose = modal ? modal.querySelector(".pf-modal-close") : null;
+    var btnPrev = modal ? modal.querySelector(".pf-modal-nav--prev") : null;
+    var btnNext = modal ? modal.querySelector(".pf-modal-nav--next") : null;
+    var atual = 0;
+
+    function visiveis() {
+      return cards.filter(function (c) { return !c.hidden; });
+    }
+
+    botoes.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var filtro = btn.getAttribute("data-filtro");
+        botoes.forEach(function (b) { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+        cards.forEach(function (c) {
+          var match = filtro === "todos" || c.getAttribute("data-cat") === filtro;
+          c.hidden = !match;
+          if (match) {
+            c.style.opacity = "";
+            c.style.transform = "";
+          }
+        });
+        document.dispatchEvent(new CustomEvent("gm:pf-filtro"));
+        if (window.ScrollTrigger) window.ScrollTrigger.refresh();
+      });
+    });
+
+    if (!modal || !img) return;
+
+    function preenche(card) {
+      var foto = card.querySelector(".pf-thumb img");
+      var nome = card.querySelector("h3").textContent;
+      var resumo = card.querySelector("p").textContent;
+      var categoria = card.querySelector(".pf-cat").textContent;
+      var url = card.getAttribute("data-url");
+
+      img.src = foto.getAttribute("src");
+      img.alt = foto.getAttribute("alt") || nome;
+      cat.textContent = categoria;
+      titulo.textContent = nome;
+      desc.textContent = resumo;
+
+      if (url) {
+        linkLive.href = url;
+        linkLive.hidden = false;
+      } else {
+        linkLive.hidden = true;
+      }
+      linkWpp.href = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" +
+        encodeURIComponent("Olá, Gabriel. Vi o site \"" + nome + "\" no seu portfólio e quero fazer um parecido.");
+    }
+
+    function abre(card) {
+      var lista = visiveis();
+      atual = Math.max(0, lista.indexOf(card));
+      preenche(lista[atual]);
+      modal.hidden = false;
+      document.body.classList.add("is-locked");
+      if (btnClose) btnClose.focus();
+    }
+
+    function fecha() {
+      if (modal.hidden) return;
+      modal.hidden = true;
+      document.body.classList.remove("is-locked");
+    }
+
+    function navega(delta) {
+      var lista = visiveis();
+      if (!lista.length) return;
+      atual = (atual + delta + lista.length) % lista.length;
+      preenche(lista[atual]);
+    }
+
+    cards.forEach(function (card) {
+      card.querySelectorAll(".pf-thumb, .pf-zoom").forEach(function (gatilho) {
+        gatilho.addEventListener("click", function () { abre(card); });
+      });
+    });
+
+    if (btnClose) btnClose.addEventListener("click", fecha);
+    if (btnPrev) btnPrev.addEventListener("click", function () { navega(-1); });
+    if (btnNext) btnNext.addEventListener("click", function () { navega(1); });
+    modal.addEventListener("click", function (e) {
+      if (e.target === modal) fecha();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (modal.hidden) return;
+      if (e.key === "Escape") fecha();
+      else if (e.key === "ArrowLeft") navega(-1);
+      else if (e.key === "ArrowRight") navega(1);
+    });
+  })();
+
   /* ---------- Movimento: GSAP + ScrollTrigger + Lenis ----------
      Só liga com as bibliotecas carregadas e sem "reduzir movimento".
      É uma camada por cima: sem ela, o site continua completo. */
@@ -680,6 +787,127 @@
         var segundo = cards[1].contains(e.target);
         if (segundo && st.progress < 0.8) window.scrollTo({ top: st.end - 4, behavior: "instant" });
         if (!segundo && st.progress > 0.25) window.scrollTo({ top: st.start, behavior: "instant" });
+      });
+    })();
+
+    /* --- Portfólio: galeria horizontal presa ao scroll do mouse (desktop) e parallax no mobile --- */
+    (function portfolioScroll() {
+      var palco = document.querySelector(".pf-palco");
+      var viewport = document.querySelector(".pf-viewport");
+      var grid = document.querySelector(".pf-grid");
+      if (!palco || !viewport || !grid) return;
+
+      var cards = Array.prototype.slice.call(grid.querySelectorAll(".pf-card"));
+      var barra = palco.querySelector(".pf-barra");
+      var prog = palco.querySelector(".pf-progress i");
+      var counter = palco.querySelector(".pf-counter");
+
+      function pad2(n) { return (n < 10 ? "0" : "") + n; }
+
+      var mm = gsap.matchMedia();
+
+      mm.add("(min-width: 901px)", function () {
+        var ctx = null;
+
+        function monta() {
+          if (ctx) ctx.revert();
+          ctx = gsap.context(function () {
+            var visiveis = cards.filter(function (c) { return !c.hidden; });
+            var dist = function () { return Math.max(0, grid.scrollWidth - viewport.clientWidth); };
+            if (counter) counter.textContent = pad2(visiveis.length ? 1 : 0) + " / " + pad2(visiveis.length);
+            if (prog) gsap.set(prog, { scaleX: 0 });
+
+            gsap.fromTo(palco, { rotationX: -8, opacity: 0.35, transformPerspective: 1400 }, {
+              rotationX: 0, opacity: 1, ease: "none",
+              scrollTrigger: { trigger: palco, start: "top 95%", end: "top 40%", scrub: true },
+            });
+
+            if (dist() <= 8) {
+              if (barra) barra.style.display = "none";
+              return;
+            }
+            if (barra) barra.style.display = "";
+
+            function topo() { return Math.max(84, (window.innerHeight - palco.offsetHeight) / 2); }
+
+            var hTween = gsap.to(grid, {
+              x: function () { return -dist(); },
+              ease: "none",
+              scrollTrigger: {
+                trigger: palco,
+                pin: true,
+                scrub: 0.8,
+                invalidateOnRefresh: true,
+                anticipatePin: 1,
+                start: function () { return "top " + topo(); },
+                end: function () { return "+=" + Math.max(300, dist()); },
+                onUpdate: function (self) {
+                  if (prog) gsap.set(prog, { scaleX: self.progress });
+                  if (counter && visiveis.length) {
+                    var idx = Math.min(visiveis.length, Math.max(1, Math.round(self.progress * (visiveis.length - 1)) + 1));
+                    counter.textContent = pad2(idx) + " / " + pad2(visiveis.length);
+                  }
+                },
+              },
+            });
+
+            visiveis.forEach(function (card) {
+              var foto = card.querySelector(".pf-thumb img");
+              if (!foto) return;
+              gsap.fromTo(foto, { scale: 1.08, xPercent: -3.5 }, {
+                scale: 1.08, xPercent: 3.5, ease: "none",
+                scrollTrigger: {
+                  trigger: card,
+                  containerAnimation: hTween,
+                  start: "left right",
+                  end: "right left",
+                  scrub: true,
+                },
+              });
+            });
+          }, palco);
+        }
+
+        monta();
+        var aoFiltrar = function () {
+          monta();
+          ST.refresh();
+        };
+        document.addEventListener("gm:pf-filtro", aoFiltrar);
+
+        return function () {
+          document.removeEventListener("gm:pf-filtro", aoFiltrar);
+          if (ctx) ctx.revert();
+        };
+      });
+
+      mm.add("(max-width: 900px)", function () {
+        var ctx = null;
+
+        function montaMobile() {
+          if (ctx) ctx.revert();
+          ctx = gsap.context(function () {
+            cards.forEach(function (card) {
+              if (card.hidden) return;
+              gsap.from(card, {
+                y: 48, opacity: 0.2, ease: "none",
+                scrollTrigger: { trigger: card, start: "top 95%", end: "top 68%", scrub: true },
+              });
+            });
+          }, palco);
+        }
+
+        montaMobile();
+        var aoFiltrar = function () {
+          montaMobile();
+          ST.refresh();
+        };
+        document.addEventListener("gm:pf-filtro", aoFiltrar);
+
+        return function () {
+          document.removeEventListener("gm:pf-filtro", aoFiltrar);
+          if (ctx) ctx.revert();
+        };
       });
     })();
 
