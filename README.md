@@ -2,7 +2,7 @@
 
 Site pessoal e portfólio de **Gabriel Mota**, desenvolvedor de sites com mais de 6 anos de experiência e 47+ projetos entregues.
 
-🔗 **[gabrielmota.dev](https://www.gabrielmota.dev)**
+🔗 **[gabrielmota.dev](https://www.gabrielmota.com.br)**
 
 ## O que tem no site
 
@@ -37,10 +37,6 @@ Não precisa instalar nada. Abra o `index.html` no navegador ou sirva a pasta co
 ```bash
 npx serve .
 ```
-
-## Configuração
-
-O número que recebe as mensagens do formulário fica no início do `assets/js/gm.js`:
 
 ```js
 var WHATSAPP_NUMBER = "5511966456376";
