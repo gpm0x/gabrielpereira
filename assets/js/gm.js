@@ -15,65 +15,6 @@
   // Avisa o trinco do <head> que o JS chegou — ele para de contar os 2,5s.
   document.documentElement.dataset.jsPronto = "1";
 
-  /* ---------- Loader ---------- */
-  (function loader() {
-    var el = document.getElementById("loader");
-    if (!el) return;
-    var barra = el.querySelector(".loader-bar span");
-    var pct = el.querySelector("[data-pct]");
-    var n = 0;
-    var fechou = false;
-
-    function fechar() {
-      if (fechou || !el.isConnected) return;
-      fechou = true;
-      document.body.classList.remove("is-locked");
-      var hero = document.querySelector(".hero");
-      if (hero) hero.classList.add("dentro");
-
-      // Avisa a camada de movimento que a Hero pode fazer a entrada.
-      window.GM_PRONTO = true;
-      document.dispatchEvent(new CustomEvent("gm:pronto"));
-
-      if (window.gsap && !reduzido) {
-        window.gsap.to(el, {
-          yPercent: -100,
-          duration: 1.1,
-          ease: "expo.inOut",
-          onComplete: function () { el.remove(); },
-        });
-        return;
-      }
-
-      el.classList.add("pronto");
-      window.setTimeout(function () {
-        el.remove();
-      }, 700);
-    }
-
-    if (reduzido) {
-      fechar();
-      return;
-    }
-
-    document.body.classList.add("is-locked");
-    var timer = window.setInterval(function () {
-      n = Math.min(100, n + Math.random() * 18);
-      if (barra) barra.style.width = n + "%";
-      if (pct) pct.textContent = String(Math.round(n));
-      if (n >= 100) {
-        window.clearInterval(timer);
-        window.setTimeout(fechar, 280);
-      }
-    }, 120);
-
-    // Trava de segurança: nunca deixa o loader preso.
-    window.setTimeout(function () {
-      window.clearInterval(timer);
-      fechar();
-    }, 3200);
-  })();
-
   /* ---------- Header: esconde ao descer, volta ao subir ---------- */
   (function header() {
     var head = document.querySelector(".site-header");
@@ -98,7 +39,10 @@
     if (!abre || !painel) return;
     var fecha = painel.querySelector(".drawer-close");
 
+    // Só mexe no body se o estado mudar: senão um Esc qualquer (ou um clique
+    // num link com o menu fechado) destravaria o scroll do lightbox.
     function alternar(estado) {
+      if (painel.classList.contains("aberto") === estado) return;
       painel.classList.toggle("aberto", estado);
       abre.setAttribute("aria-expanded", estado ? "true" : "false");
       document.body.classList.toggle("is-locked", estado);
@@ -408,12 +352,11 @@
   })();
 
   /* ---------- Cards de serviços ----------
-     O preenchimento azul nasce do ponto onde o mouse entra no card, e o
-     clique já deixa o assunto escolhido no formulário de contato. */
+     O preenchimento azul nasce do ponto onde o mouse entra no card.
+     O botão de cada card abre o WhatsApp direto (link no HTML). */
   (function cardsServico() {
     var cards = document.querySelectorAll(".svc");
     if (!cards.length) return;
-    var tipo = document.getElementById("gfTipo");
 
     cards.forEach(function (card) {
       card.addEventListener("pointerenter", function (e) {
@@ -421,68 +364,6 @@
         card.style.setProperty("--mx", ((e.clientX - r.left) / r.width) * 100 + "%");
         card.style.setProperty("--my", ((e.clientY - r.top) / r.height) * 100 + "%");
       });
-      var link = card.querySelector(".svc-cta");
-      if (link && tipo) {
-        link.addEventListener("click", function () {
-          var valor = card.getAttribute("data-tipo");
-          Array.prototype.forEach.call(tipo.options, function (o) {
-            if (o.text === valor) tipo.value = o.value || o.text;
-          });
-        });
-      }
-    });
-  })();
-
-  /* ---------- Demonstrações das empresas ----------
-     Cada botão traz o pedido e a resposta (no HTML) e puxa para a frente a
-     tela de mesmo número. Dados fictícios, nada sai da página. */
-  (function demonstracoes() {
-    document.querySelectorAll("[data-demo]").forEach(function (caixa) {
-      var botoes = caixa.querySelectorAll("[data-pedido]");
-      var telas = caixa.querySelectorAll(".demo-palco img");
-      var pedido = caixa.querySelector(".demo-pedido");
-      var resposta = caixa.querySelector(".demo-resposta");
-      var espera = 0;
-      var obs = null;
-
-      function roda(n) {
-        var texto = botoes[n].getAttribute("data-pedido");
-        var letras = reduzido ? texto.length : 0;
-        window.clearTimeout(espera);
-        botoes.forEach(function (b, i) { b.setAttribute("aria-pressed", i === n ? "true" : "false"); });
-        telas.forEach(function (t, i) { t.setAttribute("data-pos", (i - n + telas.length) % telas.length); });
-        resposta.textContent = "";
-        resposta.classList.remove("entra");
-        pedido.classList.add("digitando");
-
-        (function digita() {
-          pedido.textContent = texto.slice(0, letras);
-          if (letras < texto.length) {
-            letras++;
-            espera = window.setTimeout(digita, 28);
-            return;
-          }
-          espera = window.setTimeout(function () {
-            pedido.classList.remove("digitando");
-            resposta.textContent = botoes[n].getAttribute("data-resposta");
-            resposta.classList.add("entra");
-          }, reduzido ? 0 : 450);
-        })();
-      }
-
-      function escolhe(n) {
-        if (obs) obs.disconnect();
-        roda(n);
-      }
-      botoes.forEach(function (b, i) { b.addEventListener("click", function () { escolhe(i); }); });
-      telas.forEach(function (t, i) { t.addEventListener("click", function () { escolhe(i); }); });
-
-      // O primeiro pedido roda sozinho quando a demonstração aparece.
-      if (reduzido || !("IntersectionObserver" in window)) return;
-      obs = new IntersectionObserver(function (entradas) {
-        if (entradas.some(function (e) { return e.isIntersecting; })) escolhe(0);
-      }, { threshold: 0.5 });
-      obs.observe(caixa);
     });
   })();
 
@@ -504,6 +385,13 @@
     var btnPrev = modal ? modal.querySelector(".pf-modal-nav--prev") : null;
     var btnNext = modal ? modal.querySelector(".pf-modal-nav--next") : null;
     var atual = 0;
+    var origem = null; // quem abriu o lightbox recebe o foco de volta
+
+    // Contagem sempre fiel aos cards que existem no HTML.
+    var btnTodos = document.querySelector('.pf-filtros [data-filtro="todos"]');
+    if (btnTodos) btnTodos.textContent = "Todos (" + cards.length + ")";
+    var contador = document.querySelector(".pf-counter");
+    if (contador) contador.textContent = "01 / " + (cards.length < 10 ? "0" : "") + cards.length;
 
     function visiveis() {
       return cards.filter(function (c) { return !c.hidden; });
@@ -521,8 +409,8 @@
             c.style.transform = "";
           }
         });
+        // A camada de movimento remonta a galeria e dá o refresh do ScrollTrigger.
         document.dispatchEvent(new CustomEvent("gm:pf-filtro"));
-        if (window.ScrollTrigger) window.ScrollTrigger.refresh();
       });
     });
 
@@ -555,6 +443,7 @@
       var lista = visiveis();
       atual = Math.max(0, lista.indexOf(card));
       preenche(lista[atual]);
+      origem = document.activeElement;
       modal.hidden = false;
       document.body.classList.add("is-locked");
       if (btnClose) btnClose.focus();
@@ -564,6 +453,8 @@
       if (modal.hidden) return;
       modal.hidden = true;
       document.body.classList.remove("is-locked");
+      if (origem && origem.focus) origem.focus({ preventScroll: true });
+      origem = null;
     }
 
     function navega(delta) {
@@ -651,7 +542,7 @@
       gsap.ticker.add(function (t) { lenis.raf(t * 1000); });
       gsap.ticker.lagSmoothing(0);
 
-      // Menu e loader travam o body com .is-locked: o Lenis acompanha.
+      // Menu e lightbox travam o body com .is-locked: o Lenis acompanha.
       var sincroniza = function () {
         if (document.body.classList.contains("is-locked")) lenis.stop();
         else lenis.start();
@@ -680,7 +571,7 @@
     }
 
     /* --- Hero ---
-       Só a entrada (quando o loader sai) e a profundidade com o mouse.
+       Só a entrada (assim que a página fica pronta) e a profundidade com o mouse.
        Nada preso ao scroll: a passagem para a próxima seção é seca. */
     (function hero() {
       var secao = document.querySelector(".hero");
@@ -702,7 +593,7 @@
         letrasGigantes = letrasGigantes.concat(quebra(l.firstElementChild, true));
       });
 
-      // Entrada. Os .from() já deixam tudo no estado inicial enquanto o loader cobre a tela.
+      // Entrada. Os .from() já deixam tudo no estado inicial enquanto a Hero está invisível.
       var intro = gsap.timeline({ paused: true, defaults: { ease: "expo.out" } });
       intro.from(foto, { yPercent: 22, opacity: 0, duration: 1.6 }, 0)
         .from(letrasGigantes, { yPercent: 105, duration: 1.3, stagger: 0.035 }, 0.05)
@@ -716,7 +607,7 @@
         if (intro.progress() === 0 && !intro.isActive()) intro.play();
       }
       if (window.GM_PRONTO) gsap.delayedCall(0.1, toca);
-      else document.addEventListener("gm:pronto", function () { gsap.delayedCall(0.35, toca); }, { once: true });
+      else document.addEventListener("gm:pronto", function () { gsap.delayedCall(0.05, toca); }, { once: true });
       gsap.delayedCall(5, toca); // trava de segurança
 
       // Profundidade com o mouse: nome vai para um lado, foto e selos para o outro.
@@ -743,53 +634,6 @@
       }
     })();
 
-    /* --- Empresas: o primeiro card trava na tela e o segundo sobe por cima ---
-       Vem antes dos outros gatilhos porque aumenta a altura da página. */
-    (function pilha() {
-      var caixa = document.querySelector(".emp-pilha");
-      var cards = gsap.utils.toArray(".emp");
-      if (!caixa || cards.length !== 2) return;
-
-      var FOLGA = 0.35; // pausa antes e depois da troca, em alturas de tela
-      function topo() { return Math.max(88, (window.innerHeight - caixa.offsetHeight) / 2); }
-      function cabe() { return caixa.offsetHeight + 104 <= window.innerHeight; }
-      // Distância para o segundo card começar logo abaixo da tela.
-      function sobe() {
-        return 24 + (cabe() ? window.innerHeight - topo() : caixa.offsetHeight);
-      }
-      function pausa() { return window.innerHeight * FOLGA; }
-
-      var tl = gsap.timeline({
-        defaults: { ease: "none" },
-        scrollTrigger: {
-          trigger: caixa,
-          pin: true,
-          scrub: true,
-          invalidateOnRefresh: true,
-          // Card maior que a tela: só trava depois que ele foi lido até o fim.
-          start: function () { return cabe() ? "top " + topo() : "bottom bottom-=12"; },
-          end: function () { return "+=" + (sobe() + pausa() * 2); },
-        },
-      });
-      tl.fromTo(cards[1], { y: sobe }, { y: 0, duration: sobe(), immediateRender: true }, pausa())
-        .to(cards[0], { scale: 0.94, y: -26, transformOrigin: "50% 0%", duration: sobe() }, pausa())
-        .to({}, { duration: pausa() });
-
-      gsap.fromTo(cards[0], { rotationX: -16, opacity: 0.3, transformPerspective: 1400 }, {
-        rotationX: 0, opacity: 1, ease: "none",
-        scrollTrigger: { trigger: caixa, start: "top 95%", end: "top 35%", scrub: true },
-      });
-
-      // Teclado: se o foco cair no card escondido, a página vai até ele.
-      caixa.addEventListener("focusin", function (e) {
-        if (!e.target.matches(":focus-visible")) return;
-        var st = tl.scrollTrigger;
-        var segundo = cards[1].contains(e.target);
-        if (segundo && st.progress < 0.8) window.scrollTo({ top: st.end - 4, behavior: "instant" });
-        if (!segundo && st.progress > 0.25) window.scrollTo({ top: st.start, behavior: "instant" });
-      });
-    })();
-
     /* --- Portfólio: galeria horizontal presa ao scroll do mouse (desktop) e parallax no mobile --- */
     (function portfolioScroll() {
       var palco = document.querySelector(".pf-palco");
@@ -809,6 +653,16 @@
       mm.add("(min-width: 901px)", function () {
         var ctx = null;
 
+        // Entrada: a galeria chega inclinada UMA vez e fica assim. Antes era
+        // presa ao scroll e no .pf-palco (o mesmo elemento que o pin trava):
+        // ao voltar de baixo a galeria apagava para 35% e tombava para trás.
+        // Fica no .pf-viewport para nunca disputar o transform com o pin.
+        gsap.from(viewport, { // o gsap.matchMedia desfaz isso sozinho ao trocar de tamanho
+          rotationX: -8, opacity: 0.35, transformPerspective: 1400, transformOrigin: "50% 100%",
+          duration: 1.2, ease: "expo.out",
+          scrollTrigger: { trigger: palco, start: "top 85%", once: true },
+        });
+
         function monta() {
           if (ctx) ctx.revert();
           ctx = gsap.context(function () {
@@ -816,11 +670,6 @@
             var dist = function () { return Math.max(0, grid.scrollWidth - viewport.clientWidth); };
             if (counter) counter.textContent = pad2(visiveis.length ? 1 : 0) + " / " + pad2(visiveis.length);
             if (prog) gsap.set(prog, { scaleX: 0 });
-
-            gsap.fromTo(palco, { rotationX: -8, opacity: 0.35, transformPerspective: 1400 }, {
-              rotationX: 0, opacity: 1, ease: "none",
-              scrollTrigger: { trigger: palco, start: "top 95%", end: "top 40%", scrub: true },
-            });
 
             if (dist() <= 8) {
               if (barra) barra.style.display = "none";
@@ -838,7 +687,6 @@
                 pin: true,
                 scrub: 0.8,
                 invalidateOnRefresh: true,
-                anticipatePin: 1,
                 start: function () { return "top " + topo(); },
                 end: function () { return "+=" + Math.max(300, dist()); },
                 onUpdate: function (self) {
@@ -881,32 +729,19 @@
         };
       });
 
+      // Celular: cada card sobe uma vez ao entrar e não apaga ao voltar.
       mm.add("(max-width: 900px)", function () {
-        var ctx = null;
+        cards.forEach(function (card) {
+          gsap.from(card, {
+            y: 48, opacity: 0, duration: 0.9, ease: "expo.out",
+            scrollTrigger: { trigger: card, start: "top 92%", once: true },
+          });
+        });
 
-        function montaMobile() {
-          if (ctx) ctx.revert();
-          ctx = gsap.context(function () {
-            cards.forEach(function (card) {
-              if (card.hidden) return;
-              gsap.from(card, {
-                y: 48, opacity: 0.2, ease: "none",
-                scrollTrigger: { trigger: card, start: "top 95%", end: "top 68%", scrub: true },
-              });
-            });
-          }, palco);
-        }
-
-        montaMobile();
-        var aoFiltrar = function () {
-          montaMobile();
-          ST.refresh();
-        };
+        var aoFiltrar = function () { ST.refresh(); };
         document.addEventListener("gm:pf-filtro", aoFiltrar);
-
         return function () {
           document.removeEventListener("gm:pf-filtro", aoFiltrar);
-          if (ctx) ctx.revert();
         };
       });
     })();
@@ -1042,6 +877,16 @@
     // Fontes e imagens mudam alturas: recalcula os gatilhos quando tudo assentar.
     window.addEventListener("load", function () { ST.refresh(); });
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { ST.refresh(); });
+  })();
+
+  /* ---------- Hero pronta ----------
+     Roda por último: a camada de movimento já deixou a entrada no estado
+     inicial, então a Hero aparece e a animação começa sem piscar. */
+  (function heroPronta() {
+    var hero = document.querySelector(".hero");
+    if (hero) hero.classList.add("dentro");
+    window.GM_PRONTO = true;
+    document.dispatchEvent(new CustomEvent("gm:pronto"));
   })();
 
   /* ---------- Ano no rodapé ---------- */
